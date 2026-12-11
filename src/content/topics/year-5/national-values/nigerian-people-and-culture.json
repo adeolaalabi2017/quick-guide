@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Nigerian People and Culture",
+  "slug": "nigerian-people-and-culture",
+  "revisionSummary": "Nigeria has more than 250 ethnic groups. The three largest are the Hausa in the north, the Igbo in the south-east, and the Yoruba in the south-west, each with its own language, food, dress, and festivals.",
+  "flashcards": [
+    {
+      "id": "npac-1",
+      "front": "Name the three largest ethnic groups in Nigeria.",
+      "back": "Hausa (north), Igbo (south-east), and Yoruba (south-west).",
+      "tag": "Culture"
+    },
+    {
+      "id": "npac-2",
+      "front": "What is 'gele'?",
+      "back": "The colourful head-tie worn by Nigerian women, especially the Yoruba, with their traditional dress.",
+      "tag": "Culture"
+    },
+    {
+      "id": "npac-3",
+      "front": "Which festival celebrates the harvest of new yam?",
+      "back": "The New Yam Festival (Iwa Ji), celebrated mostly by the Igbo people.",
+      "tag": "Culture"
+    }
+  ],
+  "questions": [
+    {
+      "id": "npac-q1",
+      "prompt": "The Hausa people are found mainly in which part of Nigeria?",
+      "options": ["The north", "The south-east", "The south-west", "The oil delta only"],
+      "correctIndex": 0,
+      "explanation": "The Hausa (and Fulani) live mainly in the northern part of Nigeria, in cities like Kano, Katsina, and Sokoto."
+    },
+    {
+      "id": "npac-q2",
+      "prompt": "The Igbo people live mainly in the ___?",
+      "options": ["Far north", "South-east", "South-west", "Sahara desert"],
+      "correctIndex": 1,
+      "explanation": "The Igbo are mainly in the south-east, in states like Anambra, Enugu, and Abia."
+    },
+    {
+      "id": "npac-q3",
+      "prompt": "Which of these is spicy grilled meat popular in Northern Nigeria?",
+      "options": ["Amala", "Pounded yam", "Suya", "Abacha"],
+      "correctIndex": 2,
+      "explanation": "Suya is spicy grilled meat (beef or chicken) that started in the north and is now enjoyed all over Nigeria."
+    },
+    {
+      "id": "npac-q4",
+      "prompt": "The New Yam Festival (Iwa Ji) is celebrated mainly by the ___?",
+      "options": ["Hausa", "Efik", "Yoruba", "Igbo"],
+      "correctIndex": 3,
+      "explanation": "The New Yam Festival marks the harvest of new yam, and it is celebrated mainly by the Igbo with dance and feasting."
+    },
+    {
+      "id": "npac-q5",
+      "prompt": "The Durbar festival, with horsemen in colourful robes, is famous in ___?",
+      "options": ["Kano and other emirate cities in the north", "Onitsha", "Ibadan", "Warri"],
+      "correctIndex": 0,
+      "explanation": "The Durbar (Hawan Sallah) is a royal horse-riding parade held in northern emirate cities like Kano during Muslim festivals."
+    },
+    {
+      "id": "npac-q6",
+      "prompt": "'Gele' is a ___?",
+      "options": ["A man's cap", "A woman's head-tie", "A type of soup", "A drum"],
+      "correctIndex": 1,
+      "explanation": "Gele is the large, colourful head-tie women wear with buba and iro (wrapper) for special occasions."
+    },
+    {
+      "id": "npac-q7",
+      "prompt": "The Yoruba people are found mainly in the ___?",
+      "options": ["South-west", "South-east", "North", "Middle Belt only"],
+      "correctIndex": 2,
+      "explanation": "The Yoruba live mainly in the south-west, in states like Lagos, Oyo, and Ogun."
+    },
+    {
+      "id": "npac-q8",
+      "prompt": "Which greeting means 'good morning' in Yoruba?",
+      "options": ["Ndewo", "Sannu", "E kaaro", "Za mu tafi"],
+      "correctIndex": 3,
+      "explanation": "'E kaaro' is Yoruba for good morning (E kaasan is good afternoon). 'Sannu' is Hausa and 'Ndewo' is Igbo."
+    },
+    {
+      "id": "npac-q9",
+      "prompt": "Nigeria has about how many ethnic groups?",
+      "options": ["More than 250", "About 10", "Exactly 3", "Only 1"],
+      "correctIndex": 0,
+      "explanation": "Nigeria has over 250 ethnic groups and more than 500 languages. That is why it is called a multi-ethnic country."
+    },
+    {
+      "id": "npac-q10",
+      "prompt": "'Isiagu', the shirt with lion-head patterns, is traditional dress of the ___?",
+      "options": ["Igbo", "Hausa", "Kanuri", "Nupe"],
+      "correctIndex": 1,
+      "explanation": "Isiagu is the popular Igbo traditional shirt with bold patterns, often worn with a cap or wrapper."
+    },
+    {
+      "id": "npac-q11",
+      "prompt": "Which of these common Nigerian foods is made from cassava?",
+      "options": ["Tuwo shinkafa", "Masa", "Garri (eba)", "Fura da nono"],
+      "correctIndex": 2,
+      "explanation": "Garri (eba) is made from cassava. Tuwo shinkafa is from rice, while masa and fura da nono are northern foods."
+    },
+    {
+      "id": "npac-q12",
+      "prompt": "The flowing wide-sleeved gown worn by Nigerian men on special occasions is called ___?",
+      "options": ["Agbada", "Wrapper", "Skirt", "Trouser"],
+      "correctIndex": 0,
+      "explanation": "Agbada is the flowing wide-sleeved gown worn by men (especially Yoruba and Hausa) with a cap on big occasions."
+    }
+  ]
+}

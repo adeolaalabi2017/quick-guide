@@ -1,0 +1,58 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import TopicJsonLd from '../../../../components/static/TopicJsonLd.astro';
+
+export async function getStaticPaths() {
+  const topics = await getCollection('topics');
+  return topics.map((t) => ({
+    params: {
+      grade: t.data.grade,
+      subject: t.data.subject,
+      topic: t.data.slug,
+    },
+    props: { topic: t.data },
+  }));
+}
+
+const { topic } = Astro.props;
+---
+<BaseLayout title={topic.title} description={topic.revisionSummary}>
+  <TopicJsonLd
+    slot="head"
+    title={topic.title}
+    description={topic.revisionSummary}
+    grade={topic.grade}
+    subject={topic.subject}
+    slug={topic.slug}
+  />
+
+  <div class="mb-6">
+    <a href={`/${topic.grade}/${topic.subject}`} class="text-sm font-semibold text-[#009933] hover:underline">
+      ← Back to {topic.subject.replace('-', ' ')}
+    </a>
+  </div>
+
+  <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+    <div class="text-xs font-bold uppercase tracking-wide text-[#009933] mb-1">
+      {topic.grade.replace('-', ' ')} • {topic.term.replace('-', ' ')}
+    </div>
+    <h1 class="text-3xl font-extrabold text-slate-900 mb-4">{topic.title}</h1>
+    <p class="text-slate-700 leading-relaxed mb-8">{topic.revisionSummary}</p>
+
+    <div class="flex flex-wrap gap-3">
+      <a
+        href={`/${topic.grade}/${topic.subject}/${topic.slug}/cards`}
+        class="px-5 py-3 rounded-xl bg-[#009933] text-white font-semibold hover:bg-[#007A29] transition"
+      >
+        Study {topic.flashcards.length} Flashcards →
+      </a>
+      <a
+        href={`/${topic.grade}/${topic.subject}/${topic.slug}/cbt`}
+        class="px-5 py-3 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition"
+      >
+        Take {topic.questions.length}-Question CBT →
+      </a>
+    </div>
+  </article>
+</BaseLayout>

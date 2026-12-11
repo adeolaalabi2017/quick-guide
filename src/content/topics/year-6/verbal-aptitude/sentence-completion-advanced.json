@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Advanced Sentence Completion",
+  "slug": "sentence-completion-advanced",
+  "revisionSummary": "At NCEE level, the missing word must fit both the meaning and the grammar of the sentence. Read the whole sentence first, use signal words like 'although', 'because' and 'so', and test every option in the gap.",
+  "flashcards": [
+    {
+      "id": "sca-1",
+      "front": "What should you do when two options both seem to fit the gap?",
+      "back": "Read the sentence again with each word in the gap and choose the one that matches the sentence's meaning and grammar exactly.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sca-2",
+      "front": "What do signal words like 'although' and 'because' tell you?",
+      "back": "'Although' warns that a surprise or contrast follows; 'because' introduces the reason.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sca-3",
+      "front": "We had ___ money left, so we could not buy the ticket.",
+      "back": "Little — 'so we could not buy' shows the money was not enough.",
+      "tag": "Sentence Completion"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sca-q1",
+      "prompt": "Bola was dismissed from school because he was found ___ in the examination.",
+      "options": ["dancing", "cheating", "cooking", "trading"],
+      "correctIndex": 1,
+      "explanation": "Only cheating is an examination offence serious enough to lead to dismissal; the other actions do not fit an examination at all."
+    },
+    {
+      "id": "sca-q2",
+      "prompt": "The new road made the village ___, so more traders came to the market.",
+      "options": ["remote", "blocked", "accessible", "hidden"],
+      "correctIndex": 2,
+      "explanation": "Traders come more often when the village is easy to reach, and 'accessible' means easy to reach; the other words would drive traders away."
+    },
+    {
+      "id": "sca-q3",
+      "prompt": "Because it had not rained for months, the wells went ___.",
+      "options": ["deep", "dry", "wide", "cold"],
+      "correctIndex": 1,
+      "explanation": "Months without rain dry up the wells; 'went dry' is the natural outcome of the reason given."
+    },
+    {
+      "id": "sca-q4",
+      "prompt": "The referee ___ the match when it began to rain heavily.",
+      "options": ["abandoned", "completed", "celebrated", "won"],
+      "correctIndex": 0,
+      "explanation": "Heavy rain forces the referee to call the match off, and 'abandoned' means exactly that; a match cannot be completed, celebrated or won by rain."
+    },
+    {
+      "id": "sca-q5",
+      "prompt": "The chairman's speech was so ___ that many listeners fell asleep.",
+      "options": ["interesting", "short", "loud", "boring"],
+      "correctIndex": 3,
+      "explanation": "Falling asleep shows the speech was dull, so 'boring' fits; an interesting or short speech would keep listeners awake."
+    },
+    {
+      "id": "sca-q6",
+      "prompt": "Since she had practised for months, Chinaza was ___ about winning the trophy.",
+      "options": ["afraid", "doubtful", "confident", "careless"],
+      "correctIndex": 2,
+      "explanation": "Months of practice give confidence, and 'since' shows the practice is the reason; the other words do not follow from practising."
+    },
+    {
+      "id": "sca-q7",
+      "prompt": "The medicine brought quick ___ to the sick woman.",
+      "options": ["relief", "sorrow", "trouble", "doubt"],
+      "correctIndex": 0,
+      "explanation": "Good medicine eases sickness, and 'relief' means the easing of pain or discomfort."
+    },
+    {
+      "id": "sca-q8",
+      "prompt": "We had ___ money left, so we could not buy the ticket.",
+      "options": ["plenty", "much", "enough", "little"],
+      "correctIndex": 3,
+      "explanation": "'So we could not buy' shows the money was not enough, and 'little' means a very small amount."
+    },
+    {
+      "id": "sca-q9",
+      "prompt": "The ___ crowd fell silent when the president arrived.",
+      "options": ["noisy", "quiet", "tiny", "absent"],
+      "correctIndex": 0,
+      "explanation": "'Fell silent' only makes sense for a crowd that was making noise before, so 'noisy' fits; a quiet crowd was already silent."
+    },
+    {
+      "id": "sca-q10",
+      "prompt": "Good reading habits will ___ you to pass your examinations.",
+      "options": ["stop", "prevent", "enable", "discourage"],
+      "correctIndex": 2,
+      "explanation": "Good habits help rather than hinder, so 'enable' (make able) is the only word that fits the sentence's meaning."
+    },
+    {
+      "id": "sca-q11",
+      "prompt": "After listening to both sides, the judge gave his ___.",
+      "options": ["present", "judgement", "apology", "excuse"],
+      "correctIndex": 1,
+      "explanation": "A judge decides a case by giving a judgement; presents, apologies and excuses are not what a judge gives in court."
+    },
+    {
+      "id": "sca-q12",
+      "prompt": "Although Emeka was the smallest boy in the class, he was the ___ runner.",
+      "options": ["slowest", "weakest", "fastest", "laziest"],
+      "correctIndex": 2,
+      "explanation": "'Although' signals a surprise: being smallest did not stop Emeka from being the fastest, which is the opposite of what his size suggests."
+    }
+  ]
+}

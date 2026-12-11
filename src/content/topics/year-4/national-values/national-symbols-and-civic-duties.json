@@ -1,0 +1,52 @@
+{
+  "grade": "year-4",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "National Symbols and Civic Duties",
+  "slug": "national-symbols-and-civic-duties",
+  "revisionSummary": "Nigeria's national symbols include the flag (green-white-green), the naira (₦), the national anthem, and the coat of arms. A good citizen also performs civic duties like obeying the law and respecting others.",
+  "flashcards": [
+    {
+      "id": "nscd-1",
+      "front": "What do the colours of the Nigerian flag stand for?",
+      "back": "Green stands for the land and agriculture; white stands for peace and unity.",
+      "tag": "Symbols"
+    },
+    {
+      "id": "nscd-2",
+      "front": "What is Nigeria's currency?",
+      "back": "The Naira (₦), divided into 100 kobo.",
+      "tag": "Symbols"
+    },
+    {
+      "id": "nscd-3",
+      "front": "Name two duties of a good citizen.",
+      "back": "Obeying the law and paying taxes (also: respecting the flag and anthem, keeping the environment clean).",
+      "tag": "Duties"
+    }
+  ],
+  "questions": [
+    {
+      "id": "nscd-q1",
+      "prompt": "How are the colours arranged on the Nigerian flag?",
+      "options": ["Green, white, and green (vertical bands)", "White, green, and white (vertical bands)", "Green, white, and green (horizontal bands)", "Red, white, and blue (vertical bands)"],
+      "correctIndex": 0,
+      "explanation": "The Nigerian flag has three vertical bands: green, white, and green."
+    },
+    {
+      "id": "nscd-q2",
+      "prompt": "Which is a DUTY of a good citizen?",
+      "options": ["Free education", "Right to shelter", "Paying taxes", "Right to a fair hearing"],
+      "correctIndex": 2,
+      "explanation": "Paying taxes is something a citizen must do (a duty); the other options are rights citizens enjoy."
+    },
+    {
+      "id": "nscd-q3",
+      "prompt": "The Naira is divided into 100 equal parts called ___?",
+      "options": ["Cedis", "Kobo", "Shillings", "Pesewas"],
+      "correctIndex": 1,
+      "explanation": "100 kobo make 1 naira. The cedi is Ghana's currency and pesewa is its subdivision."
+    }
+  ]
+}

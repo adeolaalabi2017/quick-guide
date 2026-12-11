@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Multiplication and Division",
+  "slug": "multiplication-and-division",
+  "revisionSummary": "Multiplication is repeated addition and division is sharing equally. Multiplying by 10 simply adds a zero, and you can check a division answer by multiplying the quotient by the divisor.",
+  "flashcards": [
+    {
+      "id": "md-1",
+      "front": "What does division mean?",
+      "back": "Sharing equally into equal groups, or repeated subtraction",
+      "tag": "Division"
+    },
+    {
+      "id": "md-2",
+      "front": "How do you multiply a number by 10?",
+      "back": "Add a zero to the end: 34 × 10 = 340",
+      "tag": "Multiplication"
+    },
+    {
+      "id": "md-3",
+      "front": "How do you check a division answer?",
+      "back": "Multiply the answer by the divisor; you should get the starting number",
+      "tag": "Checking"
+    }
+  ],
+  "questions": [
+    {
+      "id": "md-q1",
+      "prompt": "What is 6 × 8?",
+      "options": ["42", "48", "54", "46"],
+      "correctIndex": 1,
+      "explanation": "6 × 8 = 48 (six added eight times, or 6 × 4 doubled)."
+    },
+    {
+      "id": "md-q2",
+      "prompt": "What is 7 × 9?",
+      "options": ["63", "54", "56", "72"],
+      "correctIndex": 0,
+      "explanation": "7 × 9 = 63 (7 × 10 = 70, then subtract 7)."
+    },
+    {
+      "id": "md-q3",
+      "prompt": "What is 24 ÷ 6?",
+      "options": ["3", "4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "6 × 4 = 24, so 24 ÷ 6 = 4."
+    },
+    {
+      "id": "md-q4",
+      "prompt": "What is 8 × 50?",
+      "options": ["40", "450", "400", "480"],
+      "correctIndex": 2,
+      "explanation": "8 × 5 = 40, so 8 × 50 = 400."
+    },
+    {
+      "id": "md-q5",
+      "prompt": "What is 56 ÷ 7?",
+      "options": ["6", "7", "8", "9"],
+      "correctIndex": 2,
+      "explanation": "7 × 8 = 56, so 56 ÷ 7 = 8."
+    },
+    {
+      "id": "md-q6",
+      "prompt": "What is 12 × 5?",
+      "options": ["50", "60", "55", "65"],
+      "correctIndex": 1,
+      "explanation": "12 × 5 = 60 (10 × 5 = 50 plus 2 × 5 = 10)."
+    },
+    {
+      "id": "md-q7",
+      "prompt": "What is 45 ÷ 9?",
+      "options": ["4", "6", "5", "45"],
+      "correctIndex": 2,
+      "explanation": "9 × 5 = 45, so 45 ÷ 9 = 5."
+    },
+    {
+      "id": "md-q8",
+      "prompt": "What is 3 × 250?",
+      "options": ["75", "250", "525", "750"],
+      "correctIndex": 3,
+      "explanation": "3 × 25 = 75, so 3 × 250 = 750."
+    },
+    {
+      "id": "md-q9",
+      "prompt": "What is 81 ÷ 9?",
+      "options": ["8", "18", "72", "9"],
+      "correctIndex": 3,
+      "explanation": "9 × 9 = 81, so 81 ÷ 9 = 9."
+    },
+    {
+      "id": "md-q10",
+      "prompt": "A story book has 8 chapters with 12 pages in each chapter. How many pages are in the book?",
+      "options": ["96", "86", "106", "20"],
+      "correctIndex": 0,
+      "explanation": "8 × 12 = 96 pages."
+    },
+    {
+      "id": "md-q11",
+      "prompt": "Musa shares 96 sweets equally among 8 children. How many sweets does each child get?",
+      "options": ["12", "14", "16", "20"],
+      "correctIndex": 0,
+      "explanation": "96 ÷ 8 = 12 sweets each."
+    },
+    {
+      "id": "md-q12",
+      "prompt": "A minibus has 14 rows with 4 seats in each row. How many passengers can it carry?",
+      "options": ["46", "54", "56", "64"],
+      "correctIndex": 2,
+      "explanation": "14 × 4 = 56 passengers."
+    }
+  ]
+}

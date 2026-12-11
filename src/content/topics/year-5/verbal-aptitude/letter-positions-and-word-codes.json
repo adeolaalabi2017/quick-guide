@@ -1,0 +1,52 @@
+{
+  "grade": "year-5",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Letter Positions and Word Codes",
+  "slug": "letter-positions-and-word-codes",
+  "revisionSummary": "Every letter has a position in the alphabet (A=1 to Z=26). Word codes replace letters with their positions or shift them to a neighbouring letter — count carefully and apply the same rule to every letter.",
+  "flashcards": [
+    {
+      "id": "lp-1",
+      "front": "What number does the letter D stand for in alphabet positions?",
+      "back": "4 — A=1, B=2, C=3, D=4.",
+      "tag": "Letter Positions"
+    },
+    {
+      "id": "lp-2",
+      "front": "How do you code a word using letter positions?",
+      "back": "Write each letter's position in the alphabet, separated by dashes — e.g., CAT = 3-1-20.",
+      "tag": "Word Codes"
+    },
+    {
+      "id": "lp-3",
+      "front": "In a code that shifts every letter forward by one, what does B become?",
+      "back": "C — each letter moves one step forward in the alphabet (A→B, B→C, C→D …).",
+      "tag": "Word Codes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lp-q1",
+      "prompt": "If BAG = 2-1-7, what is FED?",
+      "options": ["6-5-4", "6-4-5", "5-6-4", "6-5-5"],
+      "correctIndex": 0,
+      "explanation": "F is the 6th letter, E is the 5th, and D is the 4th, so FED = 6-5-4."
+    },
+    {
+      "id": "lp-q2",
+      "prompt": "What is the 10th letter of the alphabet?",
+      "options": ["H", "I", "J", "K"],
+      "correctIndex": 2,
+      "explanation": "Counting from A=1: H=8, I=9, J=10, K=11 — so the 10th letter is J."
+    },
+    {
+      "id": "lp-q3",
+      "prompt": "In a code where every letter is replaced by the letter after it (A becomes B), what does HID become?",
+      "options": ["IJE", "GHC", "HID", "JFE"],
+      "correctIndex": 0,
+      "explanation": "Each letter shifts forward by one: H→I, I→J, D→E, so HID becomes IJE."
+    }
+  ]
+}

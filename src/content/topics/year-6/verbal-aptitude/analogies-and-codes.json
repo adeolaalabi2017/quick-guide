@@ -1,0 +1,26 @@
+{
+  "grade": "year-6",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Analogies and Word Codes",
+  "slug": "analogies-and-codes",
+  "revisionSummary": "Verbal analogies test relationships (e.g., tool-to-user, part-to-whole, synonyms). Word codes map letters to numbers or shifted letters.",
+  "flashcards": [
+    {
+      "id": "va-1",
+      "front": "Doctor is to Hospital as Teacher is to ___?",
+      "back": "School",
+      "tag": "Analogies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "va-q1",
+      "prompt": "If CAT = 3-1-20, what is DOG?",
+      "options": ["4-15-7", "4-14-7", "5-15-7", "4-15-8"],
+      "correctIndex": 0,
+      "explanation": "D is the 4th letter, O is the 15th, and G is the 7th."
+    }
+  ]
+}

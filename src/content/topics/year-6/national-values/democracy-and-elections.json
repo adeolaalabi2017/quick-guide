@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Democracy and Elections",
+  "slug": "democracy-and-elections",
+  "revisionSummary": "Democracy is government of the people, by the people, and for the people. In Nigeria, citizens aged 18 and above choose their leaders through elections conducted by INEC every four years, using the Permanent Voter Card (PVC).",
+  "flashcards": [
+    {
+      "id": "dae-1",
+      "front": "Define democracy.",
+      "back": "Government of the people, by the people, and for the people — rule according to the will of the people.",
+      "tag": "Democracy"
+    },
+    {
+      "id": "dae-2",
+      "front": "What does INEC stand for and what does it do?",
+      "back": "Independent National Electoral Commission; it conducts federal elections (President and National Assembly) in Nigeria.",
+      "tag": "Elections"
+    },
+    {
+      "id": "dae-3",
+      "front": "When is Nigeria's Democracy Day?",
+      "back": "June 12, in honour of the June 12, 1993 presidential election won by Chief M.K.O. Abiola.",
+      "tag": "Democracy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "dae-q1",
+      "prompt": "Democracy is government of the people, by the people, and ___?",
+      "options": ["For the politicians", "For the army", "For the people", "For the rich only"],
+      "correctIndex": 0,
+      "explanation": "Abraham Lincoln defined democracy as 'government of the people, by the people, and for the people'."
+    },
+    {
+      "id": "dae-q2",
+      "prompt": "Which body conducts presidential elections in Nigeria?",
+      "options": ["The Nigeria Police", "The Judiciary", "INEC (Independent National Electoral Commission)", "The army"],
+      "correctIndex": 1,
+      "explanation": "The Independent National Electoral Commission (INEC) organises and conducts presidential and National Assembly elections in Nigeria."
+    },
+    {
+      "id": "dae-q3",
+      "prompt": "The minimum voting age in Nigeria is ___?",
+      "options": ["16 years", "18 years", "21 years", "25 years"],
+      "correctIndex": 2,
+      "explanation": "Only citizens who are 18 years or older may register and vote in Nigerian elections."
+    },
+    {
+      "id": "dae-q4",
+      "prompt": "The card used by eligible voters in Nigerian elections is called the ___?",
+      "options": ["ATM card", "Bank card", "School ID card", "Permanent Voter Card (PVC)"],
+      "correctIndex": 3,
+      "explanation": "The Permanent Voter Card (PVC) is issued by INEC to registered voters, and no one can vote without it."
+    },
+    {
+      "id": "dae-q5",
+      "prompt": "Nigeria returned to democratic (civilian) rule in ___?",
+      "options": ["May 1999", "1966", "1983", "1914"],
+      "correctIndex": 0,
+      "explanation": "After many years of military rule, Nigeria returned to democracy on May 29, 1999, beginning the Fourth Republic."
+    },
+    {
+      "id": "dae-q6",
+      "prompt": "Voting in an election is best described as a ___?",
+      "options": ["Punishment", "Duty and right of citizens", "Game", "Crime"],
+      "correctIndex": 1,
+      "explanation": "Voting is both a right and a civic duty. By voting, citizens choose leaders who will serve them."
+    },
+    {
+      "id": "dae-q7",
+      "prompt": "A place where voters go to cast their votes is called a ___?",
+      "options": ["Market", "Court", "Polling unit", "Garage"],
+      "correctIndex": 2,
+      "explanation": "A polling unit (polling station) is where registered voters queue, get accredited, and cast their votes."
+    },
+    {
+      "id": "dae-q8",
+      "prompt": "Nigeria's Democracy Day is celebrated on ___?",
+      "options": ["October 1", "May 29", "January 1", "June 12"],
+      "correctIndex": 3,
+      "explanation": "Democracy Day is June 12, honouring the annulled June 12, 1993 election won by Chief M.K.O. Abiola. October 1 is Independence Day."
+    },
+    {
+      "id": "dae-q9",
+      "prompt": "In Nigeria's democracy, citizens choose their leaders mainly by ___?",
+      "options": ["Voting in free and fair elections", "Fighting wars", "Inheriting thrones only", "Drawing lots"],
+      "correctIndex": 0,
+      "explanation": "Nigeria practises representative democracy: citizens vote freely in elections to choose their leaders."
+    },
+    {
+      "id": "dae-q10",
+      "prompt": "If Candidate A scores 60% of the votes and Candidate B scores 40%, who wins?",
+      "options": ["Candidate B", "Candidate A, the majority winner", "Both of them", "Nobody; the seat is kept empty"],
+      "correctIndex": 1,
+      "explanation": "The candidate with the majority (highest number) of valid votes wins a simple-majority election."
+    },
+    {
+      "id": "dae-q11",
+      "prompt": "A citizen who dislikes a leader's performance can express this by ___?",
+      "options": ["Violence and thuggery", "Burning ballot boxes", "Peaceful means, such as voting the leader out in the next election", "Leaving the country quietly"],
+      "correctIndex": 2,
+      "explanation": "In a democracy, people change leaders peacefully by voting in the next election. Violence has no place in democracy."
+    },
+    {
+      "id": "dae-q12",
+      "prompt": "The slogan 'one man, one vote' means ___?",
+      "options": ["Only men may vote", "Each eligible voter has one equal vote", "Rich people may vote twice", "Children may also vote"],
+      "correctIndex": 3,
+      "explanation": "'One person, one vote' means every eligible voter's vote counts equally, no matter how rich, poor, tall, or short they are."
+    }
+  ]
+}

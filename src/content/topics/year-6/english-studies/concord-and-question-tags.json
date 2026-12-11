@@ -1,0 +1,39 @@
+{
+  "grade": "year-6",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Concord and Question Tags",
+  "slug": "concord-and-question-tags",
+  "revisionSummary": "Subject-verb concord means singular subjects take singular verbs and plural subjects take plural verbs. Positive statements take negative question tags, and vice versa.",
+  "flashcards": [
+    {
+      "id": "cq-1",
+      "front": "What verb follows 'Neither the boy nor his friends...'?",
+      "back": "A plural verb (e.g., 'are'), because the verb agrees with the nearer subject ('friends').",
+      "tag": "Concord"
+    },
+    {
+      "id": "cq-2",
+      "front": "Complete the question tag: 'She plays football, ___?'",
+      "back": "doesn't she?",
+      "tag": "Question Tags"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cq-q1",
+      "prompt": "Each of the pupils ___ given a textbook.",
+      "options": ["were", "was", "are", "have"],
+      "correctIndex": 1,
+      "explanation": "'Each' is singular and always takes a singular verb ('was')."
+    },
+    {
+      "id": "cq-q2",
+      "prompt": "You haven't finished your homework, ___?",
+      "options": ["have you", "haven't you", "did you", "aren't you"],
+      "correctIndex": 0,
+      "explanation": "A negative statement ('haven't') takes a positive question tag ('have you')."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Leadership and Good Governance",
+  "slug": "leadership-and-good-governance",
+  "revisionSummary": "A leader guides and serves the people, and a good leader is honest, fair, hardworking, and accountable. Good governance gives people what they need: roads, schools, hospitals, and security.",
+  "flashcards": [
+    {
+      "id": "lagg-1",
+      "front": "Who is a leader?",
+      "back": "A person who guides and serves others, such as a class monitor, prefect, governor, or the President.",
+      "tag": "Leadership"
+    },
+    {
+      "id": "lagg-2",
+      "front": "Mention three qualities of a good leader.",
+      "back": "Honesty, fairness, and hard work (also: courage, humility, and accountability).",
+      "tag": "Leadership"
+    },
+    {
+      "id": "lagg-3",
+      "front": "What does accountability mean?",
+      "back": "Being ready to explain honestly what you did with your duties or with the people's money.",
+      "tag": "Governance"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lagg-q1",
+      "prompt": "A good leader should be ___?",
+      "options": ["Honest and fair", "Lazy", "Selfish", "Rude to followers"],
+      "correctIndex": 0,
+      "explanation": "Good leaders are honest, fair, and hardworking. They use their position to help others, not themselves."
+    },
+    {
+      "id": "lagg-q2",
+      "prompt": "Who is the leader of a state in Nigeria?",
+      "options": ["A local government chairman", "The governor", "The class prefect", "The market leader"],
+      "correctIndex": 1,
+      "explanation": "Each state is led by a governor. A local government area is led by a chairman, and the country is led by the President."
+    },
+    {
+      "id": "lagg-q3",
+      "prompt": "The leader of the Federal Government of Nigeria is the ___?",
+      "options": ["Chief Judge", "Senate leader", "President", "State governor"],
+      "correctIndex": 2,
+      "explanation": "The President is the head of the Federal Government of Nigeria and leads the whole country."
+    },
+    {
+      "id": "lagg-q4",
+      "prompt": "Good governance provides which of these for the people?",
+      "options": ["Only trouble", "Traffic hold-ups", "Nothing at all", "Roads, schools, and hospitals"],
+      "correctIndex": 3,
+      "explanation": "Good governance means serving the people by providing roads, schools, hospitals, clean water, and security."
+    },
+    {
+      "id": "lagg-q5",
+      "prompt": "A traditional ruler among the Yoruba is called an ___?",
+      "options": ["Oba", "Emir", "Eze", "President"],
+      "correctIndex": 0,
+      "explanation": "Yoruba kings are called Oba, Hausa/Fulani rulers are called Emir, and Igbo rulers are called Eze or Obi."
+    },
+    {
+      "id": "lagg-q6",
+      "prompt": "Which of these is a sign of BAD leadership?",
+      "options": ["Listening to people's advice", "Keeping promises", "Wasting public money", "Serving the people"],
+      "correctIndex": 1,
+      "explanation": "Wasting public money (and corruption) is bad leadership. Good leaders use public money carefully and honestly."
+    },
+    {
+      "id": "lagg-q7",
+      "prompt": "A class monitor should ___?",
+      "options": ["Use the position to punish enemies", "Help keep order and serve classmates", "Bully the smaller pupils", "Sleep in class"],
+      "correctIndex": 2,
+      "explanation": "A class monitor is a servant-leader: they help the teacher keep order and assist classmates, never bully anyone."
+    },
+    {
+      "id": "lagg-q8",
+      "prompt": "According to the rule of law, who is above the law?",
+      "options": ["The President", "The richest man", "The army", "No one"],
+      "correctIndex": 3,
+      "explanation": "The rule of law means nobody is above the law, not even the President or the richest person. The law is for everybody."
+    },
+    {
+      "id": "lagg-q9",
+      "prompt": "Corruption means ___?",
+      "options": ["Honest hard work", "Helping the poor", "Misusing public money or position for selfish gain", "Paying school fees"],
+      "correctIndex": 0,
+      "explanation": "Corruption is dishonestly using your office or public money for selfish gain. It slows down a country's development."
+    },
+    {
+      "id": "lagg-q10",
+      "prompt": "The traditional ruler of a Hausa/Fulani emirate is called an ___?",
+      "options": ["Oba", "Emir", "Obi", "Alkali judge"],
+      "correctIndex": 1,
+      "explanation": "Emirs lead the northern emirates, like the Emir of Kano. Obas are Yoruba rulers and Ezes are Igbo rulers."
+    },
+    {
+      "id": "lagg-q11",
+      "prompt": "Good leaders are chosen mainly by their ___?",
+      "options": ["Fighting and bullying", "Bribing people", "Good character and service to others", "Their height"],
+      "correctIndex": 2,
+      "explanation": "Good leaders are chosen for their good character, honesty, and service. In government, citizens also choose them through elections."
+    },
+    {
+      "id": "lagg-q12",
+      "prompt": "A leader who listens to people's complaints and admits his mistakes is ___?",
+      "options": ["Proud", "Wicked", "Humble", "Fearful"],
+      "correctIndex": 3,
+      "explanation": "Humility is a mark of good leadership. Humble leaders listen, learn, and admit when they are wrong."
+    }
+  ]
+}

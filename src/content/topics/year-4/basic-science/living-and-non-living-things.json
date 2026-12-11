@@ -1,0 +1,116 @@
+{
+  "grade": "year-4",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Living and Non-Living Things",
+  "slug": "living-and-non-living-things",
+  "revisionSummary": "Everything around us is grouped as living things (plants and animals) or non-living things (stones, water, cars). Living things move, breathe, feed, grow, excrete, respond to changes and reproduce.",
+  "flashcards": [
+    {
+      "id": "lnt-1",
+      "front": "List the characteristics of living things.",
+      "back": "Movement, respiration (breathing), feeding (nutrition), growth, excretion, reproduction, response to changes (irritability) and they eventually die.",
+      "hint": "Remember: living things M-R-F-G-E-R-R-D.",
+      "tag": "Living Things"
+    },
+    {
+      "id": "lnt-2",
+      "front": "Give three examples of non-living things found at home.",
+      "back": "Chair, table, cup, spoon, stone, bottle of water, car and plastic bucket.",
+      "tag": "Non-Living Things"
+    },
+    {
+      "id": "lnt-3",
+      "front": "What are the two main groups of things around us?",
+      "back": "Living things (plants and animals) and non-living things.",
+      "tag": "Classification"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lnt-q1",
+      "prompt": "Which of these is a living thing?",
+      "options": ["A mango tree", "A stone", "A plastic chair", "A bottle of water"],
+      "correctIndex": 0,
+      "explanation": "A mango tree is a plant, and plants are living things because they grow, breathe and make new plants."
+    },
+    {
+      "id": "lnt-q2",
+      "prompt": "Which group contains ONLY non-living things?",
+      "options": ["Goat, hen, man", "Car, stone, water", "Mango tree, grass, fish", "Snake, earthworm, mosquito"],
+      "correctIndex": 1,
+      "explanation": "A car, a stone and water do not feed, breathe, grow or reproduce, so they are all non-living."
+    },
+    {
+      "id": "lnt-q3",
+      "prompt": "Which life process means taking in food?",
+      "options": ["Respiration", "Excretion", "Feeding (nutrition)", "Death"],
+      "correctIndex": 2,
+      "explanation": "Feeding (nutrition) is the life process by which living things take in food for energy and growth."
+    },
+    {
+      "id": "lnt-q4",
+      "prompt": "A goat running from place to place shows which characteristic of living things?",
+      "options": ["It can grow", "It can breathe", "It can die", "It can move"],
+      "correctIndex": 3,
+      "explanation": "Movement is a characteristic of living things; animals move their whole bodies from one place to another."
+    },
+    {
+      "id": "lnt-q5",
+      "prompt": "Which of these can breathe?",
+      "options": ["A fish", "A table", "A stone", "A car"],
+      "correctIndex": 0,
+      "explanation": "A fish is a living thing that breathes by taking in oxygen from water through its gills."
+    },
+    {
+      "id": "lnt-q6",
+      "prompt": "Which non-living thing was once part of a living thing?",
+      "options": ["A stone", "Wooden furniture made from a tree", "A glass cup made from sand", "A plastic toy"],
+      "correctIndex": 1,
+      "explanation": "Wood comes from trees, which were living, but the cut and finished furniture is now a non-living thing."
+    },
+    {
+      "id": "lnt-q7",
+      "prompt": "Plants are living things because they can ___.",
+      "options": ["talk and sing", "walk around like animals", "grow, breathe and produce new plants", "eat rice and beans"],
+      "correctIndex": 2,
+      "explanation": "Plants grow, respire, feed (by making their own food), respond and reproduce, which shows they are living things."
+    },
+    {
+      "id": "lnt-q8",
+      "prompt": "Which characteristic do ALL living things show?",
+      "options": ["They can fly", "They can talk", "They can jump", "They can grow and reproduce"],
+      "correctIndex": 3,
+      "explanation": "Every living thing grows and can reproduce its own kind; not all living things can fly, talk or jump."
+    },
+    {
+      "id": "lnt-q9",
+      "prompt": "Which of these is NOT a living thing?",
+      "options": ["A mosquito", "An earthworm", "A river", "A hen"],
+      "correctIndex": 2,
+      "explanation": "A river does not feed, breathe, grow or reproduce by itself, so it is non-living."
+    },
+    {
+      "id": "lnt-q10",
+      "prompt": "The process by which living things remove waste from their bodies is called ___.",
+      "options": ["Respiration", "Excretion", "Reproduction", "Movement"],
+      "correctIndex": 1,
+      "explanation": "Excretion is the removal of waste products such as urine, sweat and carbon dioxide from the body."
+    },
+    {
+      "id": "lnt-q11",
+      "prompt": "Which plant responds to touch by folding its leaves?",
+      "options": ["Mimosa (touch-me-not) plant", "Mango tree", "Pawpaw tree", "Orange tree"],
+      "correctIndex": 0,
+      "explanation": "The mimosa (touch-me-not) plant quickly folds its leaves when touched, showing response to a change around it."
+    },
+    {
+      "id": "lnt-q12",
+      "prompt": "Why is a car NOT a living thing even though it moves and uses fuel?",
+      "options": ["It is too big", "It cannot grow, breathe or reproduce by itself", "It has wheels", "It moves too fast"],
+      "correctIndex": 3,
+      "explanation": "A car only moves because a person drives it; it cannot grow, breathe, feed or produce young cars, so it is non-living."
+    }
+  ]
+}

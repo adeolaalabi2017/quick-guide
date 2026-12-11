@@ -1,0 +1,52 @@
+{
+  "grade": "year-5",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Rights and Duties of a Citizen",
+  "slug": "rights-and-duties-of-citizens",
+  "revisionSummary": "Rights are the freedoms and entitlements every citizen enjoys (e.g., right to education), while duties are the obligations a citizen must perform (e.g., obeying the law, paying taxes).",
+  "flashcards": [
+    {
+      "id": "rd-1",
+      "front": "What is a right?",
+      "back": "A freedom or entitlement every citizen enjoys, such as the right to education or a fair hearing.",
+      "tag": "Rights"
+    },
+    {
+      "id": "rd-2",
+      "front": "What is a duty?",
+      "back": "An obligation a citizen must perform, such as obeying the law, paying taxes, or voting in elections.",
+      "tag": "Duties"
+    },
+    {
+      "id": "rd-3",
+      "front": "What is the difference between a right and a duty?",
+      "back": "A right is what the citizen receives from the state; a duty is what the citizen owes to the state.",
+      "tag": "Concepts"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rd-q1",
+      "prompt": "Which of these is a RIGHT of a Nigerian citizen?",
+      "options": ["Paying taxes", "Free basic education", "Obeying traffic laws", "Keeping the environment clean"],
+      "correctIndex": 1,
+      "explanation": "Free basic education is an entitlement citizens enjoy. The other three are obligations (duties)."
+    },
+    {
+      "id": "rd-q2",
+      "prompt": "Which of these is a DUTY of a citizen?",
+      "options": ["Right to life", "Right to shelter", "Voting in elections when qualified", "Right to freedom of speech"],
+      "correctIndex": 2,
+      "explanation": "Voting is an act the citizen performs; the other options are rights the citizen receives."
+    },
+    {
+      "id": "rd-q3",
+      "prompt": "Paying tax is a citizen's ___?",
+      "options": ["Right", "Reward", "Duty", "Choice"],
+      "correctIndex": 2,
+      "explanation": "Paying tax is an obligation the citizen owes to the state, which makes it a duty."
+    }
+  ]
+}

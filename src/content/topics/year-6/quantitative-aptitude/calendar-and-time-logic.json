@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Calendar and Time Logic",
+  "slug": "calendar-and-time-logic",
+  "revisionSummary": "NCEE calendar puzzles number the days (Monday = 1 ... Sunday = 7) or move a date forward and backward. Use the 7-day cycle: divide the number of days by 7, and the remainder tells you how many days the weekday moves.",
+  "flashcards": [
+    {
+      "id": "ct-1",
+      "front": "What are the day numbers if Monday = 1?",
+      "back": "Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5, Saturday 6, Sunday 7.",
+      "tag": "Basics"
+    },
+    {
+      "id": "ct-2",
+      "front": "Today is Saturday. What day is it after 10 days?",
+      "back": "Every 7 days the weekday repeats. 10 ÷ 7 leaves remainder 3, so move 3 days on: Sunday, Monday, Tuesday.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "ct-3",
+      "front": "What does '15 days ago' do to the weekday?",
+      "back": "Work backwards. 15 ÷ 7 leaves remainder 1, so the day moves back 1: from Wednesday, go to Tuesday.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ct-q1",
+      "prompt": "If Monday = 1, Tuesday = 2, ... Sunday = 7, what number is Friday?",
+      "options": ["4", "5", "6", "7"],
+      "correctIndex": 1,
+      "explanation": "Counting from Monday: Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5."
+    },
+    {
+      "id": "ct-q2",
+      "prompt": "Today is Saturday. What day will it be after 10 days?",
+      "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "correctIndex": 1,
+      "explanation": "10 ÷ 7 leaves remainder 3, so move 3 days on from Saturday: Sunday, Monday, Tuesday."
+    },
+    {
+      "id": "ct-q3",
+      "prompt": "If January = 1, February = 2, ..., December = 12, what number is June?",
+      "options": ["5", "6", "7", "30"],
+      "correctIndex": 1,
+      "explanation": "June is the 6th month, so June = 6."
+    },
+    {
+      "id": "ct-q4",
+      "prompt": "Today is Wednesday. What day was it 15 days ago?",
+      "options": ["Monday", "Tuesday", "Thursday", "Friday"],
+      "correctIndex": 1,
+      "explanation": "15 ÷ 7 leaves remainder 1, so move back 1 day from Wednesday: Tuesday."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Place Value and Rounding",
+  "slug": "place-value-and-rounding",
+  "revisionSummary": "In a 3-digit number, the digits stand for hundreds, tens and ones. To round a number, look at the digit to the right of the place you are rounding to: 5 or more rounds up, less than 5 rounds down.",
+  "flashcards": [
+    {
+      "id": "pvr-1",
+      "front": "What is the value of the digit 8 in 482?",
+      "back": "80 (it is in the tens place)",
+      "tag": "Place Value"
+    },
+    {
+      "id": "pvr-2",
+      "front": "How do you round a number to the nearest ten?",
+      "back": "Look at the ones digit: 5 or more rounds up, less than 5 rounds down",
+      "tag": "Rounding"
+    },
+    {
+      "id": "pvr-3",
+      "front": "Write 700 + 50 + 4 in figures",
+      "back": "754",
+      "tag": "Place Value"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pvr-q1",
+      "prompt": "In the number 973, what is the value of the digit 7?",
+      "options": ["7", "70", "700", "7000"],
+      "correctIndex": 1,
+      "explanation": "The 7 is in the tens place, so it stands for 70. (The 9 is in the hundreds place and stands for 900.)"
+    },
+    {
+      "id": "pvr-q2",
+      "prompt": "Round 486 to the nearest ten.",
+      "options": ["480", "485", "490", "500"],
+      "correctIndex": 2,
+      "explanation": "The ones digit is 6, which is 5 or more, so round up: 486 becomes 490."
+    },
+    {
+      "id": "pvr-q3",
+      "prompt": "Which number is written as \"seven hundred and five\" in figures?",
+      "options": ["750", "705", "715", "7,050"],
+      "correctIndex": 1,
+      "explanation": "Seven hundred and five means 7 hundreds, 0 tens and 5 ones, which is 705."
+    },
+    {
+      "id": "pvr-q4",
+      "prompt": "Round 349 to the nearest hundred.",
+      "options": ["300", "340", "350", "400"],
+      "correctIndex": 0,
+      "explanation": "The tens digit is 4, which is less than 5, so round down to 300."
+    },
+    {
+      "id": "pvr-q5",
+      "prompt": "In the number 548, what does the digit 4 stand for?",
+      "options": ["4", "40", "400", "404"],
+      "correctIndex": 1,
+      "explanation": "The 4 is in the tens place, so it stands for 40."
+    },
+    {
+      "id": "pvr-q6",
+      "prompt": "Round 855 to the nearest ten.",
+      "options": ["850", "860", "870", "900"],
+      "correctIndex": 1,
+      "explanation": "The ones digit is 5, so we round up: 855 becomes 860."
+    },
+    {
+      "id": "pvr-q7",
+      "prompt": "What is 600 + 40 + 7 in figures?",
+      "options": ["476", "607", "647", "674"],
+      "correctIndex": 2,
+      "explanation": "600 + 40 + 7 = 647."
+    },
+    {
+      "id": "pvr-q8",
+      "prompt": "Which digit is in the hundreds place in the number 291?",
+      "options": ["2", "9", "1", "29"],
+      "correctIndex": 0,
+      "explanation": "Reading from the right, 1 is ones, 9 is tens and 2 is hundreds."
+    },
+    {
+      "id": "pvr-q9",
+      "prompt": "Round 750 to the nearest hundred.",
+      "options": ["700", "750", "760", "800"],
+      "correctIndex": 3,
+      "explanation": "750 is exactly halfway between 700 and 800, and halfway numbers round up to 800."
+    },
+    {
+      "id": "pvr-q10",
+      "prompt": "Which number is 300 + 20 + 5?",
+      "options": ["325", "352", "305", "3,205"],
+      "correctIndex": 0,
+      "explanation": "3 hundreds, 2 tens and 5 ones make 325."
+    },
+    {
+      "id": "pvr-q11",
+      "prompt": "What is the smallest 3-digit number?",
+      "options": ["0", "1", "10", "100"],
+      "correctIndex": 3,
+      "explanation": "The smallest 3-digit number is 100; 10 has only two digits."
+    },
+    {
+      "id": "pvr-q12",
+      "prompt": "Round 405 to the nearest hundred.",
+      "options": ["410", "405", "450", "400"],
+      "correctIndex": 3,
+      "explanation": "405 is only 5 away from 400 but 95 away from 500, so it rounds to 400."
+    }
+  ]
+}

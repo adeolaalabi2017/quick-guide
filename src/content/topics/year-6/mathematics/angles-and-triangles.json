@@ -1,0 +1,44 @@
+{
+  "grade": "year-6",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Angles and Triangles",
+  "slug": "angles-and-triangles",
+  "revisionSummary": "The sum of angles in any triangle is 180°. An equilateral triangle has three equal 60° angles; an isosceles triangle has two equal sides and two equal base angles.",
+  "flashcards": [
+    {
+      "id": "at-1",
+      "front": "What is the sum of interior angles in any triangle?",
+      "back": "180°",
+      "tag": "Triangles"
+    },
+    {
+      "id": "at-2",
+      "front": "What is each angle in an equilateral triangle?",
+      "back": "60° (since 180° ÷ 3 = 60°)",
+      "tag": "Triangles"
+    }
+  ],
+  "questions": [
+    {
+      "id": "at-q1",
+      "prompt": "Find the missing angle x in the triangle shown.",
+      "options": ["45°", "55°", "65°", "75°"],
+      "correctIndex": 2,
+      "explanation": "Angles in a triangle add up to 180°. 180° - (60° + 55°) = 65°.",
+      "diagram": {
+        "type": "svg",
+        "alt": "Triangle with angles 60 degrees, 55 degrees, and x",
+        "svgInline": "<svg viewBox='0 0 220 140' class='w-48 h-32'><polygon points='20,120 200,120 110,20' fill='#eff6ff' stroke='#2563eb' stroke-width='2.5'/><text x='42' y='112' font-size='13' fill='#1e3a8a'>60°</text><text x='155' y='112' font-size='13' fill='#1e3a8a'>55°</text><text x='104' y='45' font-size='13' font-weight='bold' fill='#dc2626'>x</text></svg>"
+      }
+    },
+    {
+      "id": "at-q2",
+      "prompt": "An isosceles triangle has a vertex angle of 40°. What is each base angle?",
+      "options": ["40°", "60°", "70°", "80°"],
+      "correctIndex": 2,
+      "explanation": "(180° - 40°) ÷ 2 = 140° ÷ 2 = 70°."
+    }
+  ]
+}

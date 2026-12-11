@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReportViewer from '../components/islands/ReportViewer';
+---
+<BaseLayout title="Progress Report">
+  <div class="mb-6">
+    <a href="/" class="text-sm font-semibold text-[#009933] hover:underline">← Back to Dashboard</a>
+  </div>
+  <ReportViewer client:load />
+</BaseLayout>

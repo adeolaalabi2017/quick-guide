@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Riddles and Word Logic",
+  "slug": "riddles-and-word-logic",
+  "revisionSummary": "Riddles play on double meanings, so never take the words too literally — think of a second meaning for each key word. Phrases like 'all but nine' also hide traps: read them carefully before you answer.",
+  "flashcards": [
+    {
+      "id": "rwl-1",
+      "front": "What is the golden rule for riddles?",
+      "back": "Do not take the words too literally — riddles play on double meanings, so think of a second meaning for each key word.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "rwl-2",
+      "front": "The more you take from me, the bigger I get. What am I?",
+      "back": "A hole — every spadeful you take out makes the hole larger.",
+      "tag": "Riddles"
+    },
+    {
+      "id": "rwl-3",
+      "front": "A farmer had 17 goats. All but 9 ran away. How many are left?",
+      "back": "9 — 'all but 9' means 9 did NOT run away, so 9 are left.",
+      "tag": "Word Logic"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rwl-q1",
+      "prompt": "I have hands but cannot clap. What am I?",
+      "options": ["A tree", "A river", "A clock", "A drummer"],
+      "correctIndex": 2,
+      "explanation": "The hands of a clock are the pointers that show minutes and hours — 'hands' here has a second meaning, not the ones you clap with."
+    },
+    {
+      "id": "rwl-q2",
+      "prompt": "What gets wetter the more it dries?",
+      "options": ["The sun", "A stone", "A towel", "A fire"],
+      "correctIndex": 2,
+      "explanation": "A towel dries things by soaking up their water, so the towel itself becomes wetter as it dries you."
+    },
+    {
+      "id": "rwl-q3",
+      "prompt": "What goes up but never comes down?",
+      "options": ["The sun", "Your age", "Rain", "A ball"],
+      "correctIndex": 1,
+      "explanation": "Your age keeps rising every year and never decreases; the sun, rain and a ball all come back down."
+    },
+    {
+      "id": "rwl-q4",
+      "prompt": "The more you take from me, the bigger I get. What am I?",
+      "options": ["A hole", "A bag", "A heap", "A shadow"],
+      "correctIndex": 0,
+      "explanation": "Digging a hole means taking earth away, and each spadeful taken out makes the hole bigger."
+    },
+    {
+      "id": "rwl-q5",
+      "prompt": "I am full of holes but still hold water. What am I?",
+      "options": ["A sieve", "A sponge", "A basket", "A pot"],
+      "correctIndex": 1,
+      "explanation": "A sponge is full of tiny holes but soaks up and holds water; a sieve or basket with holes lets water pass straight through."
+    },
+    {
+      "id": "rwl-q6",
+      "prompt": "What has a neck but no head?",
+      "options": ["A shirt", "A cup", "A road", "A bottle"],
+      "correctIndex": 3,
+      "explanation": "The narrow top of a bottle is called its neck, and a bottle has no head; the other things have neither a neck nor a head."
+    },
+    {
+      "id": "rwl-q7",
+      "prompt": "If two's company and three's a crowd, what are four and five?",
+      "options": ["A crowd", "Four and five", "A party", "Nine"],
+      "correctIndex": 3,
+      "explanation": "This is a number joke: four and five added together make nine, so the answer is the number, not a description of a group."
+    },
+    {
+      "id": "rwl-q8",
+      "prompt": "Which letter of the alphabet can you drink?",
+      "options": ["T (tea)", "C (sea)", "P (pea)", "Y (why)"],
+      "correctIndex": 0,
+      "explanation": "The letter T sounds like 'tea', a drink; C sounds like 'sea' and P like 'pea', but you cannot drink a sea or a pea."
+    },
+    {
+      "id": "rwl-q9",
+      "prompt": "Mary's father has five daughters: Nana, Nene, Nini, Nono and ___? What is the fifth daughter called?",
+      "options": ["Nunu", "Mary", "Nana", "Maria"],
+      "correctIndex": 1,
+      "explanation": "The riddle tells you the answer at the start: she is Mary, the daughter of Mary's father. The names that rhyme are the trap."
+    },
+    {
+      "id": "rwl-q10",
+      "prompt": "A farmer had 17 goats. All but 9 ran away. How many goats are left?",
+      "options": ["9", "8", "17", "0"],
+      "correctIndex": 0,
+      "explanation": "'All but 9' means every goat except 9 ran away, so the 9 that stayed are all that are left."
+    },
+    {
+      "id": "rwl-q11",
+      "prompt": "What can you catch but never throw?",
+      "options": ["A ball", "A shadow", "A thief", "A cold"],
+      "correctIndex": 3,
+      "explanation": "You can 'catch' a cold, meaning fall ill with it, but a cold is not something you can throw; a ball, of course, can be thrown."
+    },
+    {
+      "id": "rwl-q12",
+      "prompt": "What word becomes shorter when you add two letters to it?",
+      "options": ["Tall", "Long", "Short", "Small"],
+      "correctIndex": 2,
+      "explanation": "Add the two letters 'er' to SHORT and it literally becomes the word 'shorter' — the riddle plays on the word itself."
+    }
+  ]
+}

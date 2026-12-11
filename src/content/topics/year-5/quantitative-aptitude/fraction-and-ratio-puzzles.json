@@ -1,0 +1,59 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Fraction and Ratio Puzzles",
+  "slug": "fraction-and-ratio-puzzles",
+  "revisionSummary": "Fractions and ratios both describe sharing. In NCEE Quantitative Aptitude, turn a ratio into parts, find the value of one part by dividing, and turn a fraction like 1/4 into a ratio like 1 : 3 to answer sharing questions.",
+  "flashcards": [
+    {
+      "id": "fr-1",
+      "front": "How do you share ₦600 in the ratio 2 : 3?",
+      "back": "Add the parts (2 + 3 = 5), divide to get one part (600 ÷ 5 = ₦120), then multiply each share (₦240 and ₦360).",
+      "tag": "Basics"
+    },
+    {
+      "id": "fr-2",
+      "front": "How do you turn a fraction into a ratio?",
+      "back": "The fraction shows one share; the ratio is that share to the rest. 1/4 girls means 1 part girls to 3 parts boys, so 1 : 3.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "fr-3",
+      "front": "What does 2/5 of 40 mean?",
+      "back": "Divide by the bottom, multiply by the top: 40 ÷ 5 = 8, then 8 × 2 = 16.",
+      "tag": "Basics"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fr-q1",
+      "prompt": "Share ₦600 between Tunde and Ada in the ratio 2 : 3. How much does Ada get?",
+      "options": ["₦240", "₦300", "₦360", "₦400"],
+      "correctIndex": 2,
+      "explanation": "The ratio has 5 parts in total. One part is ₦600 ÷ 5 = ₦120, so Ada gets 3 × ₦120 = ₦360."
+    },
+    {
+      "id": "fr-q2",
+      "prompt": "1/4 of the pupils in a class are girls. What is the ratio of boys to girls?",
+      "options": ["1 : 3", "2 : 3", "3 : 1", "4 : 1"],
+      "correctIndex": 2,
+      "explanation": "Girls are 1 part out of 4, so boys are 3 parts. Boys : girls = 3 : 1."
+    },
+    {
+      "id": "fr-q3",
+      "prompt": "What fraction of a day is 6 hours?",
+      "options": ["1/2", "1/3", "1/4", "1/6"],
+      "correctIndex": 2,
+      "explanation": "A day has 24 hours, so 6 hours = 6/24 = 1/4."
+    },
+    {
+      "id": "fr-q4",
+      "prompt": "A basket holds 40 mangoes. Emeka took 2/5 of them. How many mangoes did he take?",
+      "options": ["12", "14", "16", "18"],
+      "correctIndex": 2,
+      "explanation": "Divide by the bottom, multiply by the top: 40 ÷ 5 = 8, then 8 × 2 = 16 mangoes."
+    }
+  ]
+}

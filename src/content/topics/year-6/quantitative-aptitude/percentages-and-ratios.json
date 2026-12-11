@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Percentages and Ratios",
+  "slug": "percentages-and-ratios",
+  "revisionSummary": "A percentage is a part out of 100, and a ratio compares parts of a whole. In NCEE percentage and ratio puzzles, first find what one part or one per cent is worth, then scale up.",
+  "flashcards": [
+    {
+      "id": "par-1",
+      "front": "How do you find 10% of an amount quickly?",
+      "back": "Divide the amount by 10 (move the digits one place right). Then use that to build other percentages: 25% is a quarter, 50% is a half.",
+      "tag": "Percentages"
+    },
+    {
+      "id": "par-2",
+      "front": "How do you solve a ratio sharing puzzle like 2 : 3?",
+      "back": "Add the ratio numbers to get total parts, divide the amount by the total parts to find one part, then multiply for each share.",
+      "tag": "Ratios"
+    },
+    {
+      "id": "par-3",
+      "front": "How do you turn a mark like 45 out of 60 into a percentage?",
+      "back": "Divide the score by the total and multiply by 100: (45 ÷ 60) × 100 = 75%.",
+      "tag": "Percentages"
+    }
+  ],
+  "questions": [
+    {
+      "id": "par-q1",
+      "prompt": "What is 10% of ₦500?",
+      "options": ["₦5", "₦100", "₦50", "₦10"],
+      "correctIndex": 2,
+      "explanation": "10% means one tenth, so ₦500 ÷ 10 = ₦50."
+    },
+    {
+      "id": "par-q2",
+      "prompt": "25% of a basket of 200 mangoes are bad. How many mangoes are bad?",
+      "options": ["50", "25", "100", "75"],
+      "correctIndex": 0,
+      "explanation": "25% is one quarter, so 200 ÷ 4 = 50 mangoes."
+    },
+    {
+      "id": "par-q3",
+      "prompt": "Ada and Emeka share 20 sweets in the ratio 2 : 3. How many sweets does Ada get?",
+      "options": ["12", "8", "10", "6"],
+      "correctIndex": 1,
+      "explanation": "Total parts = 2 + 3 = 5, so one part = 20 ÷ 5 = 4. Ada gets 2 parts = 2 × 4 = 8 sweets."
+    },
+    {
+      "id": "par-q4",
+      "prompt": "Emeka scored 45 out of 60 in a test. What is his score as a percentage?",
+      "options": ["45%", "60%", "80%", "75%"],
+      "correctIndex": 3,
+      "explanation": "(45 ÷ 60) × 100 = 75%. Check: 45 is three quarters of 60."
+    },
+    {
+      "id": "par-q5",
+      "prompt": "A shirt costs ₦2,000. In a sale it is reduced by 20%. What is the new price?",
+      "options": ["₦1,600", "₦1,500", "₦1,800", "₦400"],
+      "correctIndex": 0,
+      "explanation": "20% of ₦2,000 = ₦400, so the new price is ₦2,000 − ₦400 = ₦1,600."
+    },
+    {
+      "id": "par-q6",
+      "prompt": "In a class of 30 pupils, the ratio of boys to girls is 3 : 2. How many boys are in the class?",
+      "options": ["12", "15", "18", "20"],
+      "correctIndex": 2,
+      "explanation": "Total parts = 3 + 2 = 5, so one part = 30 ÷ 5 = 6. Boys = 3 parts = 3 × 6 = 18."
+    },
+    {
+      "id": "par-q7",
+      "prompt": "50% of a number is 45. What is the number?",
+      "options": ["22.5", "90", "95", "100"],
+      "correctIndex": 1,
+      "explanation": "50% is one half, so the whole number is 45 × 2 = 90."
+    },
+    {
+      "id": "par-q8",
+      "prompt": "Ngozi saves 15% of her ₦800 allowance every week. How much does she save?",
+      "options": ["₦12", "₦80", "₦15", "₦120"],
+      "correctIndex": 3,
+      "explanation": "10% of ₦800 = ₦80 and 5% = ₦40, so 15% = ₦80 + ₦40 = ₦120."
+    },
+    {
+      "id": "par-q9",
+      "prompt": "₦900 is divided between Tunde and Musa in the ratio 1 : 2. How much does Musa get?",
+      "options": ["₦600", "₦300", "₦450", "₦200"],
+      "correctIndex": 0,
+      "explanation": "Total parts = 1 + 2 = 3, so one part = ₦900 ÷ 3 = ₦300. Musa gets 2 parts = ₦600."
+    },
+    {
+      "id": "par-q10",
+      "prompt": "A trader sells 80% of her 150 oranges. How many oranges does she sell?",
+      "options": ["30", "80", "120", "100"],
+      "correctIndex": 2,
+      "explanation": "10% of 150 = 15, so 80% = 15 × 8 = 120 oranges."
+    },
+    {
+      "id": "par-q11",
+      "prompt": "A number is increased by 25%. If the number is 40, what is it after the increase?",
+      "options": ["45", "50", "65", "15"],
+      "correctIndex": 1,
+      "explanation": "25% of 40 = 10, so 40 + 10 = 50."
+    },
+    {
+      "id": "par-q12",
+      "prompt": "Two sisters share ₦180 in the ratio 4 : 5. How much does the sister with the larger share get?",
+      "options": ["₦80", "₦90", "₦120", "₦100"],
+      "correctIndex": 3,
+      "explanation": "Total parts = 4 + 5 = 9, so one part = ₦180 ÷ 9 = ₦20. The larger share is 5 parts = 5 × ₦20 = ₦100."
+    }
+  ]
+}

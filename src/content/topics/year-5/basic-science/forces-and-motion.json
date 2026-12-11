@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Forces and Motion",
+  "slug": "forces-and-motion",
+  "revisionSummary": "A force is a push or a pull that can change the shape, speed or direction of an object, and it is measured in newtons with a spring balance. Gravity pulls objects towards the Earth while friction opposes motion between surfaces in contact.",
+  "flashcards": [
+    {
+      "id": "fam-1",
+      "front": "What is a force?",
+      "back": "A force is a push or a pull. It can change the shape, speed or direction of an object and is measured in newtons (N) with a spring balance.",
+      "tag": "Force"
+    },
+    {
+      "id": "fam-2",
+      "front": "Which force pulls objects towards the centre of the Earth?",
+      "back": "Gravity. It makes a mango fall from a tree straight to the ground.",
+      "tag": "Gravity"
+    },
+    {
+      "id": "fam-3",
+      "front": "What is friction and how can we reduce it?",
+      "back": "Friction is the force that opposes motion between two surfaces rubbing together. We reduce it by oiling (lubricating) or smoothing the surfaces.",
+      "tag": "Friction"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fam-q1",
+      "prompt": "A force can change the ___ of an object.",
+      "options": ["Colour and taste", "Name", "Shape, speed or direction of movement", "Sound and smell"],
+      "correctIndex": 2,
+      "explanation": "A push or pull can squash or bend an object (change shape), make it move faster or slower, or turn it in a new direction."
+    },
+    {
+      "id": "fam-q2",
+      "prompt": "The force that pulls objects towards the centre of the Earth is ___.",
+      "options": ["Magnetism", "Friction", "Electricity", "Gravity"],
+      "correctIndex": 3,
+      "explanation": "Gravity is the force of attraction that pulls everything towards the centre of the Earth."
+    },
+    {
+      "id": "fam-q3",
+      "prompt": "Which force slows down a moving bicycle when the brake pads rub the wheel?",
+      "options": ["Gravity", "Magnetic force", "Wind", "Friction"],
+      "correctIndex": 3,
+      "explanation": "Friction between the brake pads and the wheel rim opposes the motion and brings the bicycle to a stop."
+    },
+    {
+      "id": "fam-q4",
+      "prompt": "Force is measured with a ___.",
+      "options": ["Thermometer", "Spring balance (newton meter)", "Ruler", "Clock"],
+      "correctIndex": 1,
+      "explanation": "A spring balance, also called a newton meter, is used to measure force in newtons."
+    },
+    {
+      "id": "fam-q5",
+      "prompt": "The unit of force is the ___.",
+      "options": ["Newton", "Kilogram", "Metre", "Litre"],
+      "correctIndex": 0,
+      "explanation": "Force is measured in newtons (N), named after the scientist Isaac Newton."
+    },
+    {
+      "id": "fam-q6",
+      "prompt": "When you push a door open, you are applying a ___.",
+      "options": ["Pull", "Magnet", "Push (a force)", "Weight"],
+      "correctIndex": 2,
+      "explanation": "A push is one type of force; pushing the door moves it in the direction of your push."
+    },
+    {
+      "id": "fam-q7",
+      "prompt": "Which of these reduces friction?",
+      "options": ["A rough surface", "Oil (lubrication)", "Sand on the road", "Long grass"],
+      "correctIndex": 1,
+      "explanation": "Oil makes surfaces slippery so they slide over each other easily, reducing friction."
+    },
+    {
+      "id": "fam-q8",
+      "prompt": "Which force makes a ripe mango fall from the tree to the ground?",
+      "options": ["Friction", "Gravity", "Magnetism", "Tension"],
+      "correctIndex": 1,
+      "explanation": "Gravity pulls the mango downwards towards the centre of the Earth, so it falls to the ground."
+    },
+    {
+      "id": "fam-q9",
+      "prompt": "If the same force is applied to two objects, the lighter one will move ___.",
+      "options": ["Faster (more easily) than the heavier one", "Slower than the heavier one", "Not at all", "Backwards"],
+      "correctIndex": 0,
+      "explanation": "The lighter an object is, the easier it is to move, so the same force moves a light object faster than a heavy one."
+    },
+    {
+      "id": "fam-q10",
+      "prompt": "Which of these is an example of a pull?",
+      "options": ["Kicking a ball", "Pushing a wheelbarrow", "Hammering a nail", "Opening a drawer"],
+      "correctIndex": 3,
+      "explanation": "Opening a drawer towards you is a pull; kicking, pushing a wheelbarrow and hammering are pushes."
+    },
+    {
+      "id": "fam-q11",
+      "prompt": "Friction between a car's tyres and the road is useful because it ___.",
+      "options": ["Helps the tyres grip the road so the car does not slip", "Makes the car fly", "Uses up more petrol", "Makes the tyres smooth"],
+      "correctIndex": 0,
+      "explanation": "Without friction the tyres would slide on the road; the grip helps the car move and stop safely."
+    },
+    {
+      "id": "fam-q12",
+      "prompt": "An object at rest will start to move when ___.",
+      "options": ["It is left alone", "It becomes heavy", "A force acts on it", "The sun sets"],
+      "correctIndex": 2,
+      "explanation": "A force is needed to start motion; a resting object stays still until a push or pull acts on it."
+    }
+  ]
+}

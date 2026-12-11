@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Averages and Sharing",
+  "slug": "averages-and-sharing",
+  "revisionSummary": "The average (mean) is found by adding all the values and dividing by how many there are. Sharing puzzles split an amount into equal parts - turn both into 'total ÷ number of parts'.",
+  "flashcards": [
+    {
+      "id": "aas-1",
+      "front": "How do you find the average of a set of numbers?",
+      "back": "Add all the numbers together, then divide the total by how many numbers there are.",
+      "tag": "Averages"
+    },
+    {
+      "id": "aas-2",
+      "front": "How do you find a missing score when you know the average?",
+      "back": "Multiply the average by how many scores there are to get the total, then subtract the scores you know.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "aas-3",
+      "front": "What do you check first in a fair-sharing puzzle?",
+      "back": "Check how many people or parts are sharing, then divide the total amount by that number.",
+      "tag": "Sharing"
+    }
+  ],
+  "questions": [
+    {
+      "id": "aas-q1",
+      "prompt": "What is the average of 4, 8 and 12?",
+      "options": ["6", "10", "8", "12"],
+      "correctIndex": 2,
+      "explanation": "4 + 8 + 12 = 24, and 24 ÷ 3 = 8."
+    },
+    {
+      "id": "aas-q2",
+      "prompt": "Five friends share ₦250 equally. How much does each friend get?",
+      "options": ["₦50", "₦40", "₦60", "₦45"],
+      "correctIndex": 0,
+      "explanation": "₦250 ÷ 5 = ₦50 each."
+    },
+    {
+      "id": "aas-q3",
+      "prompt": "Ngozi's average mark for 3 tests is 10. Her first two scores are 8 and 12. What is her third score?",
+      "options": ["9", "10", "11", "12"],
+      "correctIndex": 1,
+      "explanation": "Average 10 × 3 tests = 30 total. She already has 8 + 12 = 20, so the third score is 30 − 20 = 10."
+    },
+    {
+      "id": "aas-q4",
+      "prompt": "12 oranges are shared equally among 4 children. How many oranges does each child get?",
+      "options": ["2", "4", "6", "3"],
+      "correctIndex": 3,
+      "explanation": "12 ÷ 4 = 3 oranges each."
+    },
+    {
+      "id": "aas-q5",
+      "prompt": "What is the average of 10, 20, 30 and 40?",
+      "options": ["25", "20", "30", "24"],
+      "correctIndex": 0,
+      "explanation": "10 + 20 + 30 + 40 = 100, and 100 ÷ 4 = 25."
+    },
+    {
+      "id": "aas-q6",
+      "prompt": "The average age of two boys is 9 years. One boy is 7 years old. How old is the other boy?",
+      "options": ["10", "16", "11", "9"],
+      "correctIndex": 2,
+      "explanation": "Average 9 × 2 boys = 18 years total. 18 − 7 = 11 years."
+    },
+    {
+      "id": "aas-q7",
+      "prompt": "Musa travelled 12 km in 3 hours, moving at the same speed the whole way. What was his average speed per hour?",
+      "options": ["3 km per hour", "4 km per hour", "6 km per hour", "36 km per hour"],
+      "correctIndex": 1,
+      "explanation": "12 km ÷ 3 hours = 4 km per hour."
+    },
+    {
+      "id": "aas-q8",
+      "prompt": "A football team's average goals over 4 matches is 2. They scored 1, 3 and 2 goals in the first three matches. How many goals did they score in the fourth match?",
+      "options": ["4", "3", "1", "2"],
+      "correctIndex": 3,
+      "explanation": "Average 2 × 4 matches = 8 goals in total. They have 1 + 3 + 2 = 6, so the fourth match needs 8 − 6 = 2 goals."
+    },
+    {
+      "id": "aas-q9",
+      "prompt": "₦100 is shared between Tunde and Ngozi so that Tunde gets ₦20 more than Ngozi. How much does Ngozi get?",
+      "options": ["₦40", "₦60", "₦50", "₦80"],
+      "correctIndex": 0,
+      "explanation": "Take away the extra ₦20 first: ₦100 − ₦20 = ₦80. Split equally: ₦80 ÷ 2 = ₦40 for Ngozi, and Tunde gets ₦60."
+    },
+    {
+      "id": "aas-q10",
+      "prompt": "The average of 7, 8 and 9 is 8. What is the average of 70, 80 and 90?",
+      "options": ["8", "70", "80", "90"],
+      "correctIndex": 2,
+      "explanation": "Each number is 10 times bigger, so the average is 10 times bigger too: 8 × 10 = 80."
+    },
+    {
+      "id": "aas-q11",
+      "prompt": "Emeka's average time for 2 jigsaw puzzles is 9 minutes. One puzzle took 8 minutes. How long did the other take?",
+      "options": ["8", "10", "9", "11"],
+      "correctIndex": 1,
+      "explanation": "Average 9 × 2 = 18 minutes total. 18 − 8 = 10 minutes."
+    },
+    {
+      "id": "aas-q12",
+      "prompt": "18 sweets are shared equally among 3 girls, and then each girl gets 2 more sweets from Ada. How many sweets does each girl have altogether?",
+      "options": ["6", "10", "12", "8"],
+      "correctIndex": 3,
+      "explanation": "18 ÷ 3 = 6 sweets each, then 6 + 2 = 8 sweets each."
+    }
+  ]
+}

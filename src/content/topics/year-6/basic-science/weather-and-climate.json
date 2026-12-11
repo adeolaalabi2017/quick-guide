@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Weather and Climate",
+  "slug": "weather-and-climate",
+  "revisionSummary": "Weather is the condition of the atmosphere of a place at a particular time, measured with instruments like the thermometer, rain gauge, anemometer, barometer and wind vane. Nigeria has two main seasons — the rainy season and the dry season, which the harmattan wind affects.",
+  "flashcards": [
+    {
+      "id": "wc-1",
+      "front": "What is the difference between weather and climate?",
+      "back": "Weather is the condition of the atmosphere of a place at a particular time (it changes daily); climate is the average weather of a place over many years.",
+      "tag": "Weather"
+    },
+    {
+      "id": "wc-2",
+      "front": "Name three weather instruments and what they measure.",
+      "back": "Thermometer — temperature; rain gauge — rainfall; anemometer — wind speed; (also barometer — air pressure and wind vane — wind direction).",
+      "tag": "Weather Instruments"
+    },
+    {
+      "id": "wc-3",
+      "front": "What is the harmattan?",
+      "back": "A dry, dusty wind from the Sahara Desert that blows over Nigeria during the dry season (about November to February), bringing cold mornings and hazy skies.",
+      "tag": "Nigerian Climate"
+    }
+  ],
+  "questions": [
+    {
+      "id": "wc-q1",
+      "prompt": "What is weather?",
+      "options": ["The condition of the atmosphere of a place at a particular time", "The food we eat", "The name of a country", "A type of soil"],
+      "correctIndex": 0,
+      "explanation": "Weather describes how hot, cold, rainy, cloudy or windy the air is in a place at a particular time, and it can change quickly."
+    },
+    {
+      "id": "wc-q2",
+      "prompt": "Which instrument is used to measure temperature?",
+      "options": ["Rain gauge", "Barometer", "Anemometer", "Thermometer"],
+      "correctIndex": 3,
+      "explanation": "A thermometer measures how hot or cold the air is (temperature) in degrees Celsius."
+    },
+    {
+      "id": "wc-q3",
+      "prompt": "Which instrument is used to measure rainfall?",
+      "options": ["Thermometer", "Anemometer", "Rain gauge", "Compass"],
+      "correctIndex": 2,
+      "explanation": "A rain gauge collects rain in an open container and measures the depth of the water that falls."
+    },
+    {
+      "id": "wc-q4",
+      "prompt": "Which instrument measures wind speed?",
+      "options": ["Rain gauge", "Anemometer", "Thermometer", "Hygrometer"],
+      "correctIndex": 1,
+      "explanation": "An anemometer has cups that spin in the wind; the faster they spin, the stronger the wind."
+    },
+    {
+      "id": "wc-q5",
+      "prompt": "During Nigeria's dry season, the dry, dusty wind that blows from the Sahara is called the ___.",
+      "options": ["Monsoon", "Harmattan", "Sea breeze", "Storm"],
+      "correctIndex": 1,
+      "explanation": "The harmattan is a cool, dry and dusty wind from the Sahara that blows across Nigeria from about November to February."
+    },
+    {
+      "id": "wc-q6",
+      "prompt": "The two main seasons in Nigeria are ___.",
+      "options": ["Summer and winter", "Spring and autumn", "Rainy season and dry season", "Harmattan and monsoon"],
+      "correctIndex": 2,
+      "explanation": "Nigeria, near the equator, has a rainy season and a dry season instead of the four seasons of temperate countries."
+    },
+    {
+      "id": "wc-q7",
+      "prompt": "The rainy season in most of Nigeria usually lasts from about ___.",
+      "options": ["January to March only", "December only", "Every day of the year", "April to October"],
+      "correctIndex": 3,
+      "explanation": "In most of Nigeria heavy rains fall between about April and October, while the dry season runs from about November to March."
+    },
+    {
+      "id": "wc-q8",
+      "prompt": "Which of these statements is about CLIMATE and not weather?",
+      "options": ["It is raining in Lagos right now", "The wind is blowing strongly today", "Tomorrow will be sunny", "Lagos usually has rain from April to October every year"],
+      "correctIndex": 0,
+      "explanation": "Climate is the pattern of weather of a place over many years, while the other statements describe today's or tomorrow's weather."
+    },
+    {
+      "id": "wc-q9",
+      "prompt": "Which of these does NOT affect the weather of a place?",
+      "options": ["Sunshine", "Wind", "Humidity", "The price of bread in the market"],
+      "correctIndex": 3,
+      "explanation": "Sunshine, wind, humidity, temperature and rainfall are the elements of weather; market prices do not affect it."
+    },
+    {
+      "id": "wc-q10",
+      "prompt": "During the harmattan, the air is usually ___.",
+      "options": ["Very wet and rainy", "Dry and dusty with cold mornings", "Full of thunderstorms", "Hot and humid"],
+      "correctIndex": 1,
+      "explanation": "The harmattan brings dry, dusty air and cold mornings, and it can dry the lips and skin."
+    },
+    {
+      "id": "wc-q11",
+      "prompt": "Which instrument measures air pressure?",
+      "options": ["Barometer", "Thermometer", "Rain gauge", "Wind vane"],
+      "correctIndex": 0,
+      "explanation": "A barometer measures air pressure; falling pressure often warns that rain is coming."
+    },
+    {
+      "id": "wc-q12",
+      "prompt": "A wind vane shows ___.",
+      "options": ["The speed of the wind", "The amount of rainfall", "The direction of the wind", "The temperature"],
+      "correctIndex": 2,
+      "explanation": "A wind vane has an arrow that points in the direction from which the wind is blowing, e.g. north or south."
+    }
+  ]
+}

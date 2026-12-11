@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Average and Mixed Puzzles",
+  "slug": "average-and-mixed-puzzles",
+  "revisionSummary": "NCEE mixed puzzles combine averages, number machines, ratios and age or money sharing. Find the key link - the total, one part, or one step of the rule - and work from there, checking your rule on the samples.",
+  "flashcards": [
+    {
+      "id": "amp-1",
+      "front": "How do you find the total when you know the average?",
+      "back": "Multiply the average by how many numbers there are. For example, an average of 12 for 5 numbers means the total is 60.",
+      "tag": "Averages"
+    },
+    {
+      "id": "amp-2",
+      "front": "How do you spot the middle value trick for an average?",
+      "back": "For an odd count of evenly spaced numbers, the average is simply the middle number - for 10, 20, 30, 40, 50 the average is 30.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "amp-3",
+      "front": "How do you solve an age puzzle like 'Tunde is 3 times Ada's age'?",
+      "back": "Use parts: Ada is 1 part and Tunde is 3 parts, so 4 parts = the given total. Find one part, then each age.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amp-q1",
+      "prompt": "The average of 5 numbers is 12. What is the sum of the 5 numbers?",
+      "options": ["12", "17", "60", "24"],
+      "correctIndex": 2,
+      "explanation": "Sum = average × how many = 12 × 5 = 60."
+    },
+    {
+      "id": "amp-q2",
+      "prompt": "Fatima's average for 4 tests is 15. Her first three scores are 12, 18 and 15. What is her fourth score?",
+      "options": ["15", "16", "14", "18"],
+      "correctIndex": 0,
+      "explanation": "Total needed = 15 × 4 = 60. First three add to 12 + 18 + 15 = 45, so the fourth score is 60 − 45 = 15."
+    },
+    {
+      "id": "amp-q3",
+      "prompt": "The average weight of 3 boys is 30 kg. Musa weighs 28 kg and Tunde weighs 32 kg. What does Emeka weigh?",
+      "options": ["28 kg", "30 kg", "34 kg", "32 kg"],
+      "correctIndex": 1,
+      "explanation": "Total = 30 × 3 = 90 kg. 28 + 32 = 60 kg, so Emeka weighs 90 − 60 = 30 kg."
+    },
+    {
+      "id": "amp-q4",
+      "prompt": "What is the average of 10, 20, 30, 40 and 50?",
+      "options": ["25", "20", "35", "30"],
+      "correctIndex": 3,
+      "explanation": "The numbers are evenly spaced, so the average is the middle number, 30. Check: 150 ÷ 5 = 30."
+    },
+    {
+      "id": "amp-q5",
+      "prompt": "A number machine multiplies by 5 and then subtracts 4. Sample: IN 3 → OUT 11. What is OUT for IN 6?",
+      "options": ["26", "34", "30", "22"],
+      "correctIndex": 0,
+      "explanation": "Multiply first: 6 × 5 = 30. Then subtract: 30 − 4 = 26."
+    },
+    {
+      "id": "amp-q6",
+      "prompt": "A number machine adds 7 and then doubles the result. Sample: IN 2 → OUT 18. What is OUT for IN 4?",
+      "options": ["11", "18", "22", "44"],
+      "correctIndex": 2,
+      "explanation": "Add first: 4 + 7 = 11. Then double: 11 × 2 = 22."
+    },
+    {
+      "id": "amp-q7",
+      "prompt": "Tunde is 3 times as old as Ada. Together their ages add up to 48 years. How old is Tunde?",
+      "options": ["12", "36", "16", "24"],
+      "correctIndex": 1,
+      "explanation": "Ada is 1 part and Tunde is 3 parts, so 4 parts = 48 and 1 part = 12. Tunde is 3 × 12 = 36 years old."
+    },
+    {
+      "id": "amp-q8",
+      "prompt": "The average of 6, 9 and a missing number is 8. What is the missing number?",
+      "options": ["7", "10", "8", "9"],
+      "correctIndex": 3,
+      "explanation": "Total = 8 × 3 = 24. 6 + 9 = 15, so the missing number is 24 − 15 = 9."
+    },
+    {
+      "id": "amp-q9",
+      "prompt": "₦720 is shared among three friends in the ratio 1 : 2 : 3. How much does the friend with the largest share get?",
+      "options": ["₦360", "₦120", "₦240", "₦480"],
+      "correctIndex": 0,
+      "explanation": "Total parts = 1 + 2 + 3 = 6, so one part = ₦720 ÷ 6 = ₦120. Largest share = 3 parts = ₦360."
+    },
+    {
+      "id": "amp-q10",
+      "prompt": "A car travels 100 km in 2 hours at a steady speed. What is its average speed?",
+      "options": ["200 km per hour", "25 km per hour", "50 km per hour", "40 km per hour"],
+      "correctIndex": 2,
+      "explanation": "Average speed = distance ÷ time = 100 ÷ 2 = 50 km per hour."
+    },
+    {
+      "id": "amp-q11",
+      "prompt": "Two numbers add up to 30, and their difference is 8. What is the larger number?",
+      "options": ["22", "19", "15", "11"],
+      "correctIndex": 1,
+      "explanation": "Larger = (30 + 8) ÷ 2 = 19. Check: 19 + 11 = 30 and 19 − 11 = 8."
+    },
+    {
+      "id": "amp-q12",
+      "prompt": "What is the average (mean) of 8, 12, 16 and 20?",
+      "options": ["12", "16", "15", "14"],
+      "correctIndex": 3,
+      "explanation": "8 + 12 + 16 + 20 = 56, and 56 ÷ 4 = 14."
+    }
+  ]
+}

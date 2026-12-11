@@ -1,0 +1,50 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "The Solar System and Earth's Movements",
+  "slug": "solar-system-and-earth",
+  "revisionSummary": "Earth rotates on its axis every 24 hours (causing day and night) and revolves around the Sun every 365¼ days (causing seasons due to axial tilt). The four inner rocky planets are Mercury, Venus, Earth, and Mars.",
+  "flashcards": [
+    {
+      "id": "ss-1",
+      "front": "What causes day and night on Earth?",
+      "back": "Earth's rotation on its axis once every 24 hours.",
+      "tag": "Earth"
+    },
+    {
+      "id": "ss-2",
+      "front": "What are the four inner (rocky) planets?",
+      "back": "Mercury, Venus, Earth, and Mars.",
+      "tag": "Solar System"
+    },
+    {
+      "id": "ss-3",
+      "front": "Which is the largest planet in our solar system?",
+      "back": "Jupiter (famous for its Great Red Spot).",
+      "tag": "Solar System"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ss-q1",
+      "prompt": "What causes the four seasons on Earth?",
+      "options": [
+        "Earth's rotation on its axis",
+        "Earth's axial tilt as it revolves around the Sun",
+        "The Moon's gravitational pull",
+        "Solar flares"
+      ],
+      "correctIndex": 1,
+      "explanation": "Earth's 23.5° axial tilt causes different hemispheres to receive more direct sunlight during its orbit around the Sun."
+    },
+    {
+      "id": "ss-q2",
+      "prompt": "Which of these is NOT an inner rocky planet?",
+      "options": ["Mercury", "Venus", "Mars", "Saturn"],
+      "correctIndex": 3,
+      "explanation": "Saturn is a gas giant (outer planet), while Mercury, Venus, Earth, and Mars are inner rocky planets."
+    }
+  ]
+}

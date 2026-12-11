@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Comparing and Ordering Numbers",
+  "slug": "comparing-and-ordering-numbers",
+  "revisionSummary": "To compare numbers, line up the digits and start from the left - the number with the bigger first digit is larger. Ordering puzzles ask you to arrange numbers from smallest to largest or the other way round.",
+  "flashcards": [
+    {
+      "id": "con-1",
+      "front": "How do you compare two numbers like 546 and 564?",
+      "back": "Compare the digits from left to right. Both start with 5, so compare the next digit: 6 > 4, so 564 is larger than 546.",
+      "tag": "Comparing"
+    },
+    {
+      "id": "con-2",
+      "front": "What does ascending order mean?",
+      "back": "Arranging numbers from the smallest to the largest. Descending order is from largest to smallest.",
+      "tag": "Ordering"
+    },
+    {
+      "id": "con-3",
+      "front": "What do you check first when ordering numbers?",
+      "back": "Count the digits first - a number with more digits is bigger. Then compare digits from the left when the numbers have the same number of digits.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "con-q1",
+      "prompt": "Which of these numbers is the largest? 546, 564, 465, 645.",
+      "options": ["546", "645", "564", "465"],
+      "correctIndex": 1,
+      "explanation": "645 starts with 6, which is bigger than 5 or 4, so 645 is the largest."
+    },
+    {
+      "id": "con-q2",
+      "prompt": "Which of these numbers is the smallest? 208, 280, 802, 820.",
+      "options": ["280", "802", "820", "208"],
+      "correctIndex": 3,
+      "explanation": "208 and 280 both start with 2, but 0 < 8 in the tens place, so 208 is the smallest."
+    },
+    {
+      "id": "con-q3",
+      "prompt": "Arrange in descending order (largest first): 34, 43, 33, 44.",
+      "options": ["44, 43, 34, 33", "43, 44, 33, 34", "34, 43, 33, 44", "33, 34, 43, 44"],
+      "correctIndex": 0,
+      "explanation": "Largest first: 44, then 43, then 34, then 33."
+    },
+    {
+      "id": "con-q4",
+      "prompt": "Arrange in ascending order (smallest first): 89, 98, 90, 80.",
+      "options": ["89, 80, 90, 98", "98, 90, 89, 80", "80, 89, 90, 98", "80, 90, 89, 98"],
+      "correctIndex": 2,
+      "explanation": "Smallest first: 80, then 89, then 90, then 98."
+    },
+    {
+      "id": "con-q5",
+      "prompt": "Which sign makes this statement true? 56 ___ 65.",
+      "options": [">", "<", "=", "+"],
+      "correctIndex": 1,
+      "explanation": "56 is smaller than 65, so the correct sign is < (less than)."
+    },
+    {
+      "id": "con-q6",
+      "prompt": "Emeka has ₦485 and Ada has ₦548. Who has more money?",
+      "options": ["Ada, because 548 > 485", "Emeka, because 485 > 548", "They have equal amounts", "Ada, because 485 > 548"],
+      "correctIndex": 0,
+      "explanation": "Compare 548 and 485: both start with 5, but 4 < 8 in the tens place, so 548 > 485. Ada has more."
+    },
+    {
+      "id": "con-q7",
+      "prompt": "Which number comes between 699 and 701?",
+      "options": ["698", "702", "690", "700"],
+      "correctIndex": 3,
+      "explanation": "Counting on from 699: the next number is 700, then 701."
+    },
+    {
+      "id": "con-q8",
+      "prompt": "Fatima counts in odd numbers: 21, 23, 25, ___. What comes next?",
+      "options": ["26", "29", "27", "28"],
+      "correctIndex": 2,
+      "explanation": "Odd numbers go up in 2s, so 25 + 2 = 27."
+    },
+    {
+      "id": "con-q9",
+      "prompt": "In a quiz, Musa scored 92 points, Fatima scored 89 and Tunde scored 95. Who came first (highest score)?",
+      "options": ["Musa", "Tunde", "Fatima", "They tied"],
+      "correctIndex": 1,
+      "explanation": "95 > 92 > 89, so Tunde with 95 points came first."
+    },
+    {
+      "id": "con-q10",
+      "prompt": "Put 105, 150 and 115 in order from smallest. Which number comes second?",
+      "options": ["115", "105", "150", "110"],
+      "correctIndex": 0,
+      "explanation": "In order: 105, 115, 150. The second number is 115."
+    },
+    {
+      "id": "con-q11",
+      "prompt": "Which number is 10 less than 300?",
+      "options": ["310", "299", "201", "290"],
+      "correctIndex": 3,
+      "explanation": "300 − 10 = 290."
+    },
+    {
+      "id": "con-q12",
+      "prompt": "Ngozi counts in 100s: 400, 500, 600, ___. What comes next?",
+      "options": ["610", "690", "700", "710"],
+      "correctIndex": 2,
+      "explanation": "Counting in 100s, 600 + 100 = 700."
+    }
+  ]
+}

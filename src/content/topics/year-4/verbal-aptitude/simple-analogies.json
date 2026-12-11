@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Simple Analogies",
+  "slug": "simple-analogies",
+  "revisionSummary": "An analogy shows how two pairs of words are related in the same way. Say the first pair as a short sentence, then choose the option that makes the same sentence true.",
+  "flashcards": [
+    {
+      "id": "sa-1",
+      "front": "How do you answer an analogy question?",
+      "back": "Say the first pair as a short sentence (e.g., 'A pen is used to write'), then choose the option that fits the same sentence.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sa-2",
+      "front": "Bird is to Nest as Bee is to ___?",
+      "back": "Hive — both pairs show an animal and the place it lives.",
+      "tag": "Analogies"
+    },
+    {
+      "id": "sa-3",
+      "front": "What kinds of relationships appear in simple analogies?",
+      "back": "Opposites, tool to use, animal to home, part to whole, and product to source.",
+      "tag": "Analogies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sa-q1",
+      "prompt": "Bird is to Nest as Bee is to ___?",
+      "options": ["Honey", "Hive", "Flower", "Sting"],
+      "correctIndex": 1,
+      "explanation": "A bird lives in a nest; a bee lives in a hive. The relationship is animal to home, so Hive is the answer."
+    },
+    {
+      "id": "sa-q2",
+      "prompt": "Pen is to Write as Knife is to ___?",
+      "options": ["Cut", "Sharp", "Kitchen", "Blade"],
+      "correctIndex": 0,
+      "explanation": "A pen is used to write; a knife is used to cut. Sharp and blade are parts or qualities of a knife, not its use."
+    },
+    {
+      "id": "sa-q3",
+      "prompt": "Hand is to Glove as Foot is to ___?",
+      "options": ["Shoe", "Leg", "Toe", "Walk"],
+      "correctIndex": 0,
+      "explanation": "A glove covers the hand; a shoe covers the foot. Toe is a part of the foot, so it does not match the relationship."
+    },
+    {
+      "id": "sa-q4",
+      "prompt": "Milk is to Cow as Egg is to ___?",
+      "options": ["Farm", "Wool", "Chick", "Hen"],
+      "correctIndex": 3,
+      "explanation": "Milk comes from a cow; an egg comes from a hen. A chick comes from an egg, which reverses the relationship."
+    },
+    {
+      "id": "sa-q5",
+      "prompt": "Puppy is to Dog as Kitten is to ___?",
+      "options": ["Mouse", "Pet", "Dog", "Cat"],
+      "correctIndex": 2,
+      "explanation": "A puppy is a young dog; a kitten is a young cat. Both pairs match a baby animal with its adult form."
+    },
+    {
+      "id": "sa-q6",
+      "prompt": "Teacher is to Pupil as Doctor is to ___?",
+      "options": ["Nurse", "Hospital", "Medicine", "Patient"],
+      "correctIndex": 3,
+      "explanation": "A teacher teaches a pupil; a doctor treats a patient. Both pairs show a worker and the person they serve."
+    },
+    {
+      "id": "sa-q7",
+      "prompt": "Wheel is to Car as Wing is to ___?",
+      "options": ["Feather", "Sky", "Aeroplane", "Fly"],
+      "correctIndex": 2,
+      "explanation": "A wheel is a part of a car; a wing is a part of an aeroplane. The relationship is part to whole."
+    },
+    {
+      "id": "sa-q8",
+      "prompt": "Sugar is to Sweet as Lemon is to ___?",
+      "options": ["Salt", "Bitter", "Water", "Sour"],
+      "correctIndex": 3,
+      "explanation": "Sugar has a sweet taste; a lemon has a sour taste. Both pairs match a thing with its taste."
+    },
+    {
+      "id": "sa-q9",
+      "prompt": "Book is to Read as Bicycle is to ___?",
+      "options": ["Wheel", "Ride", "Fast", "Pedal"],
+      "correctIndex": 1,
+      "explanation": "A book is used to read; a bicycle is used to ride. Wheel and pedal are parts of a bicycle, not its use."
+    },
+    {
+      "id": "sa-q10",
+      "prompt": "Tall is to Short as Wide is to ___?",
+      "options": ["Long", "Broad", "Narrow", "Big"],
+      "correctIndex": 2,
+      "explanation": "Tall and short are opposites, so the answer must be the opposite of wide, which is narrow."
+    },
+    {
+      "id": "sa-q11",
+      "prompt": "Finger is to Hand as Toe is to ___?",
+      "options": ["Foot", "Leg", "Nail", "Shoe"],
+      "correctIndex": 0,
+      "explanation": "A finger is a part of the hand; a toe is a part of the foot. The relationship is part to whole."
+    },
+    {
+      "id": "sa-q12",
+      "prompt": "Water is to Drink as Bread is to ___?",
+      "options": ["Bake", "Eat", "Wheat", "Buy"],
+      "correctIndex": 1,
+      "explanation": "Water is for drinking; bread is for eating. Both pairs match a thing with what we do to use or enjoy it."
+    }
+  ]
+}

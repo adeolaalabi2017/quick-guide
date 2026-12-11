@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Electricity and Magnetism",
+  "slug": "electricity-and-magnetism",
+  "revisionSummary": "Electricity flows in a closed (complete) circuit from a cell through wires to a bulb, and a switch opens or closes the circuit. Conductors like copper let electricity pass, insulators like rubber do not, and magnets attract iron with unlike poles attracting and like poles repelling.",
+  "flashcards": [
+    {
+      "id": "eam-1",
+      "front": "What is needed for a simple electric circuit to work?",
+      "back": "A source of energy (cell or battery), connecting wires and a bulb, all joined together in a closed (complete) loop.",
+      "tag": "Electricity"
+    },
+    {
+      "id": "eam-2",
+      "front": "What is the difference between a conductor and an insulator?",
+      "back": "A conductor (like copper and iron) allows electricity to pass through it; an insulator (like rubber and plastic) does not allow electricity to pass.",
+      "tag": "Electricity"
+    },
+    {
+      "id": "eam-3",
+      "front": "What happens when like poles of two magnets meet?",
+      "back": "They repel (push each other away). Unlike poles (north and south) attract each other.",
+      "tag": "Magnetism"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eam-q1",
+      "prompt": "Which of these materials conducts electricity?",
+      "options": ["Copper wire", "Rubber", "Plastic", "Dry wood"],
+      "correctIndex": 0,
+      "explanation": "Copper is a good conductor of electricity, which is why it is used for electric wires."
+    },
+    {
+      "id": "eam-q2",
+      "prompt": "For a bulb in a simple circuit to light up, the parts must be connected in a ___.",
+      "options": ["Straight line", "Broken path", "Triangle shape", "Closed (complete) loop"],
+      "correctIndex": 3,
+      "explanation": "Electricity can only flow round a closed (complete) loop; any break in the circuit stops the current and the bulb goes off."
+    },
+    {
+      "id": "eam-q3",
+      "prompt": "What supplies the electrical energy in a simple circuit?",
+      "options": ["A bulb", "A switch", "A cell (battery)", "The table"],
+      "correctIndex": 2,
+      "explanation": "The cell (battery) is the source that pushes the electric current round the circuit."
+    },
+    {
+      "id": "eam-q4",
+      "prompt": "What is the work of a switch in a circuit?",
+      "options": ["It makes light", "It stores electricity", "It opens and closes the circuit", "It makes a sound"],
+      "correctIndex": 2,
+      "explanation": "Closing a switch completes the circuit so current flows; opening it breaks the circuit so the current stops."
+    },
+    {
+      "id": "eam-q5",
+      "prompt": "Which of these is an insulator (does NOT conduct electricity)?",
+      "options": ["Iron rod", "Copper wire", "Aluminium foil", "Rubber band"],
+      "correctIndex": 3,
+      "explanation": "Rubber does not allow electricity to pass through it, so it is used to cover wires and keep us safe."
+    },
+    {
+      "id": "eam-q6",
+      "prompt": "A magnet can attract (pull) objects made of ___.",
+      "options": ["Wood", "Iron or steel", "Plastic", "Paper"],
+      "correctIndex": 1,
+      "explanation": "Magnets attract magnetic materials like iron and steel; wood, plastic and paper are not attracted."
+    },
+    {
+      "id": "eam-q7",
+      "prompt": "The two ends of a magnet are called the ___.",
+      "options": ["North and South poles", "East and West poles", "Top and bottom", "Front and back"],
+      "correctIndex": 0,
+      "explanation": "Every magnet has a north pole and a south pole, where its magnetic force is strongest."
+    },
+    {
+      "id": "eam-q8",
+      "prompt": "When two like poles of magnets (e.g. north and north) are brought together, they ___.",
+      "options": ["Attract each other", "Repel (push away from) each other", "Stick together tightly", "Break into two"],
+      "correctIndex": 1,
+      "explanation": "Like poles repel each other, while unlike poles (north and south) attract each other."
+    },
+    {
+      "id": "eam-q9",
+      "prompt": "Which of these appliances at home uses electricity?",
+      "options": ["Television", "Broom", "Mortar and pestle", "Bucket"],
+      "correctIndex": 0,
+      "explanation": "A television works with electricity; a broom, mortar and bucket are used by hand."
+    },
+    {
+      "id": "eam-q10",
+      "prompt": "Too much electric current flowing through a wire can cause ___.",
+      "options": ["Nothing at all", "A fire (danger)", "Cooling", "Rainfall"],
+      "correctIndex": 1,
+      "explanation": "Overloading a wire makes it very hot and can start a fire, so we must not join too many appliances to one socket."
+    },
+    {
+      "id": "eam-q11",
+      "prompt": "Which of these is a SAFE way of handling electricity at home?",
+      "options": ["Touching sockets with wet hands", "Putting a fork into a socket", "Playing near a fallen electric cable", "Keeping electrical appliances away from water"],
+      "correctIndex": 3,
+      "explanation": "Water conducts electricity, so appliances and sockets must be kept dry to avoid electric shock."
+    },
+    {
+      "id": "eam-q12",
+      "prompt": "The force with which a magnet attracts iron is called ___.",
+      "options": ["Gravity", "Friction", "Magnetic force", "Heat"],
+      "correctIndex": 2,
+      "explanation": "Magnetic force is the invisible pull of a magnet on magnetic materials like iron."
+    }
+  ]
+}

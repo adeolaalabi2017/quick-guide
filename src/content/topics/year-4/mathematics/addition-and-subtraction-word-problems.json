@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Addition and Subtraction Word Problems",
+  "slug": "addition-and-subtraction-word-problems",
+  "revisionSummary": "Words like \"altogether\", \"total\" and \"in all\" point to addition, while \"left\", \"remain\" and \"how many more\" point to subtraction. Always read the problem twice and write out the sum before working.",
+  "flashcards": [
+    {
+      "id": "asw-1",
+      "front": "Which clue words usually mean addition?",
+      "back": "Altogether, in all, sum, total",
+      "tag": "Word Problems"
+    },
+    {
+      "id": "asw-2",
+      "front": "Which clue words usually mean subtraction?",
+      "back": "Left, remain, how many more, difference, how much is left",
+      "tag": "Word Problems"
+    },
+    {
+      "id": "asw-3",
+      "front": "How do you check a subtraction answer?",
+      "back": "Add the answer to the smaller number; you should get the bigger number",
+      "tag": "Checking"
+    }
+  ],
+  "questions": [
+    {
+      "id": "asw-q1",
+      "prompt": "Ada saved ₦350 and her uncle gave her ₦175 more. How much money does she have now?",
+      "options": ["₦425", "₦515", "₦525", "₦535"],
+      "correctIndex": 2,
+      "explanation": "Add the two amounts: ₦350 + ₦175 = ₦525."
+    },
+    {
+      "id": "asw-q2",
+      "prompt": "A school has 420 boys and 385 girls. How many pupils are in the school altogether?",
+      "options": ["795", "805", "815", "705"],
+      "correctIndex": 1,
+      "explanation": "420 + 385 = 805 pupils."
+    },
+    {
+      "id": "asw-q3",
+      "prompt": "Emeka had ₦500 and spent ₦275 on school books. How much money is left?",
+      "options": ["₦225", "₦235", "₦275", "₦325"],
+      "correctIndex": 0,
+      "explanation": "Subtract what he spent: ₦500 - ₦275 = ₦225."
+    },
+    {
+      "id": "asw-q4",
+      "prompt": "Tunde collected 236 bottle tops in the first week and 189 in the second week. How many bottle tops has he collected in all?",
+      "options": ["425", "415", "435", "325"],
+      "correctIndex": 0,
+      "explanation": "236 + 189 = 425 bottle tops."
+    },
+    {
+      "id": "asw-q5",
+      "prompt": "A trader had 640 oranges and sold 355 of them. How many oranges are left?",
+      "options": ["285", "295", "315", "385"],
+      "correctIndex": 0,
+      "explanation": "640 - 355 = 285 oranges left."
+    },
+    {
+      "id": "asw-q6",
+      "prompt": "Bisi read 128 pages on Monday and 114 pages on Tuesday. If the book has 357 pages and she finished it on Wednesday, how many pages did she read on Wednesday?",
+      "options": ["105", "115", "125", "215"],
+      "correctIndex": 1,
+      "explanation": "Monday and Tuesday: 128 + 114 = 242 pages. Wednesday: 357 - 242 = 115 pages."
+    },
+    {
+      "id": "asw-q7",
+      "prompt": "Fatima walked 250 m to the mosque and then 340 m to the market. How far has she walked altogether?",
+      "options": ["490 m", "580 m", "590 m", "640 m"],
+      "correctIndex": 2,
+      "explanation": "250 + 340 = 590 metres."
+    },
+    {
+      "id": "asw-q8",
+      "prompt": "Chidi has 625 stamps and gives 240 of them to Musa. How many stamps does Chidi have left?",
+      "options": ["375", "385", "395", "465"],
+      "correctIndex": 1,
+      "explanation": "625 - 240 = 385 stamps left."
+    },
+    {
+      "id": "asw-q9",
+      "prompt": "A bus carried 275 passengers in the morning and 290 in the evening. How many passengers did it carry that day?",
+      "options": ["15", "515", "555", "565"],
+      "correctIndex": 3,
+      "explanation": "275 + 290 = 565 passengers."
+    },
+    {
+      "id": "asw-q10",
+      "prompt": "Ngozi bought rice for ₦420 and beans for ₦160. How much did she spend altogether?",
+      "options": ["₦560", "₦570", "₦580", "₦680"],
+      "correctIndex": 2,
+      "explanation": "₦420 + ₦160 = ₦580."
+    },
+    {
+      "id": "asw-q11",
+      "prompt": "A tank holds 900 litres of water. If 475 litres are used, how much water is left in the tank?",
+      "options": ["475 litres", "525 litres", "435 litres", "425 litres"],
+      "correctIndex": 3,
+      "explanation": "900 - 475 = 425 litres left."
+    },
+    {
+      "id": "asw-q12",
+      "prompt": "Three friends contributed ₦250, ₦180 and ₦120 to buy a parting gift. How much did they collect altogether?",
+      "options": ["₦500", "₦520", "₦540", "₦550"],
+      "correctIndex": 3,
+      "explanation": "₦250 + ₦180 = ₦430, then ₦430 + ₦120 = ₦550."
+    }
+  ]
+}

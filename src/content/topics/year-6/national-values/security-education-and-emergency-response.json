@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Security Education and Emergency Response",
+  "slug": "security-education-and-emergency-response",
+  "revisionSummary": "Nigeria has security agencies that protect us: the Police, Army, FRSC, NSCDC, Fire Service, NEMA, and NDLEA. In an emergency, call the national toll-free number 112, and respond safely: stop, drop, and roll if your clothes catch fire.",
+  "flashcards": [
+    {
+      "id": "seer-1",
+      "front": "What is Nigeria's national emergency toll-free number?",
+      "back": "112 — for police, fire, and medical emergencies.",
+      "tag": "Emergency"
+    },
+    {
+      "id": "seer-2",
+      "front": "What should you do if your clothes catch fire?",
+      "back": "STOP, DROP, and ROLL to put out the flames — never run.",
+      "tag": "Emergency"
+    },
+    {
+      "id": "seer-3",
+      "front": "What does NEMA stand for?",
+      "back": "National Emergency Management Agency, which coordinates the response to disasters in Nigeria.",
+      "tag": "Emergency"
+    }
+  ],
+  "questions": [
+    {
+      "id": "seer-q1",
+      "prompt": "The Nigeria Security and Civil Defence Corps (NSCDC) mainly helps to ___?",
+      "options": ["Protect critical infrastructure and guard against civil disorder", "Sell food items", "Build roads", "Fly aeroplanes"],
+      "correctIndex": 0,
+      "explanation": "The NSCDC protects government assets and infrastructure, and helps maintain peace during civil disorder."
+    },
+    {
+      "id": "seer-q2",
+      "prompt": "Which agency is responsible for safety on Nigerian roads?",
+      "options": ["The navy", "Federal Road Safety Corps (FRSC)", "The fire service", "The customs service"],
+      "correctIndex": 1,
+      "explanation": "The Federal Road Safety Corps (FRSC) controls traffic, checks drivers, and rescues accident victims on Nigerian roads."
+    },
+    {
+      "id": "seer-q3",
+      "prompt": "If your clothes catch fire, you should ___?",
+      "options": ["Run very fast", "Jump into a distant pool", "Stop, drop, and roll", "Wave your hands in the air"],
+      "correctIndex": 2,
+      "explanation": "Running feeds the flames with air. STOP, DROP (to the ground), and ROLL to smother the fire quickly."
+    },
+    {
+      "id": "seer-q4",
+      "prompt": "A fire outbreak should first be reported to ___?",
+      "options": ["The market", "Your classmate", "The bank", "The Nigeria Fire Service (and call 112)"],
+      "correctIndex": 3,
+      "explanation": "The Nigeria Fire Service fights fires. You can also call the national emergency number 112 for help."
+    },
+    {
+      "id": "seer-q5",
+      "prompt": "First aid means ___?",
+      "options": ["Immediate simple care given to an injured person before proper medical help arrives", "A very heavy surgery", "Buying drugs without a doctor", "Ignoring the injury till it heals"],
+      "correctIndex": 0,
+      "explanation": "First aid is the quick, simple help (like cleaning and covering a wound) given to a casualty before the doctor or hospital takes over."
+    },
+    {
+      "id": "seer-q6",
+      "prompt": "Which agency coordinates the management of disasters like floods in Nigeria?",
+      "options": ["NEMA (National Emergency Management Agency)", "NNPC", "The Senate", "The Central Bank"],
+      "correctIndex": 1,
+      "explanation": "NEMA (National Emergency Management Agency) coordinates relief and response during floods, fires, and other disasters."
+    },
+    {
+      "id": "seer-q7",
+      "prompt": "When there is a fire alarm in a building, you should ___?",
+      "options": ["Strike matches to check", "Walk calmly to the nearest exit or assembly point", "Hide under the bed", "Take the lift"],
+      "correctIndex": 2,
+      "explanation": "Leave calmly through the nearest exit to the assembly point. Never hide, and never use a lift during a fire."
+    },
+    {
+      "id": "seer-q8",
+      "prompt": "To raise an alarm when danger strikes at night, you can ___?",
+      "options": ["Sleep quietly", "Whistle, shout, or ring a bell", "Read a book", "Count to one hundred"],
+      "correctIndex": 1,
+      "explanation": "Noise attracts attention and brings help: shout, whistle, ring a bell, or bang on a door to alarm neighbours."
+    },
+    {
+      "id": "seer-q9",
+      "prompt": "Smoke is very dangerous in a fire because it ___?",
+      "options": ["Can choke and poison you quickly — keep low and cover your nose", "Is colourful", "Is cold", "Makes a lot of noise"],
+      "correctIndex": 0,
+      "explanation": "Smoke chokes and poisons quickly and kills more people than flames. Stay low to the floor and cover your nose and mouth."
+    },
+    {
+      "id": "seer-q10",
+      "prompt": "The National Drug Law Enforcement Agency (NDLEA) fights ___?",
+      "options": ["Road accidents", "Fire outbreaks", "Illegal drug trafficking and drug abuse", "Floods"],
+      "correctIndex": 2,
+      "explanation": "The NDLEA stops the trade and abuse of hard drugs. Drug abuse destroys health and future, so we must say NO to drugs."
+    },
+    {
+      "id": "seer-q11",
+      "prompt": "During an emergency phone call, you should give ___?",
+      "options": ["A riddle", "Only your tears", "Your bank PIN", "Your name, location, and what is happening, clearly"],
+      "correctIndex": 3,
+      "explanation": "Speak clearly and calmly: give your name, the exact location, and the type of emergency so responders can reach you fast."
+    },
+    {
+      "id": "seer-q12",
+      "prompt": "Which agency enforces the law and protects lives and property across Nigeria?",
+      "options": ["The stock exchange", "The Nigeria Police Force", "The weather office", "The railway museum"],
+      "correctIndex": 1,
+      "explanation": "The Nigeria Police Force enforces the law, prevents crime, and protects lives and property everywhere in Nigeria."
+    }
+  ]
+}

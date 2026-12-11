@@ -1,0 +1,59 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Speed and Work Basics",
+  "slug": "speed-and-work-basics",
+  "revisionSummary": "Speed and work questions use one fixed rate (how far in one hour, how much in one minute). In NCEE Quantitative Aptitude, find the rate from the example, then multiply for more time or more people.",
+  "flashcards": [
+    {
+      "id": "sw-1",
+      "front": "A cyclist rides 15 km in 1 hour. How far in 3 hours?",
+      "back": "Same speed means the distance multiplies with the time: 15 × 3 = 45 km.",
+      "tag": "Basics"
+    },
+    {
+      "id": "sw-2",
+      "front": "One boy cleans a desk in 8 minutes. How many desks can 4 boys clean in 8 minutes?",
+      "back": "In the same time, output scales with the number of workers: 4 boys clean 4 × 1 = 4 desks.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sw-3",
+      "front": "How do you find the time from speed and distance?",
+      "back": "Time = distance ÷ speed. If 60 km takes 1 hour, then 180 km takes 180 ÷ 60 = 3 hours.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sw-q1",
+      "prompt": "A cyclist rides 15 km in 1 hour. At the same speed, how far does she ride in 3 hours?",
+      "options": ["30 km", "40 km", "45 km", "60 km"],
+      "correctIndex": 2,
+      "explanation": "The rate is 15 km each hour, so 15 × 3 = 45 km."
+    },
+    {
+      "id": "sw-q2",
+      "prompt": "It takes one boy 8 minutes to clean a desk. How many desks can 4 boys clean in 32 minutes (working at the same speed)?",
+      "options": ["16", "24", "32", "36"],
+      "correctIndex": 0,
+      "explanation": "In 32 minutes each boy cleans 32 ÷ 8 = 4 desks, so 4 boys clean 4 × 4 = 16 desks."
+    },
+    {
+      "id": "sw-q3",
+      "prompt": "A car travels 60 km in 1 hour. At the same speed, how long does it take to travel 180 km?",
+      "options": ["2 hours", "3 hours", "4 hours", "6 hours"],
+      "correctIndex": 1,
+      "explanation": "180 ÷ 60 = 3 hours."
+    },
+    {
+      "id": "sw-q4",
+      "prompt": "2 boys paint 2 chairs in 10 minutes. How many chairs can 5 boys paint in 10 minutes?",
+      "options": ["4", "5", "10", "25"],
+      "correctIndex": 1,
+      "explanation": "In the same 10 minutes, more workers means more chairs in proportion: 5 boys paint 5 chairs."
+    }
+  ]
+}

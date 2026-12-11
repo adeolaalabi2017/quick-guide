@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Alphabetical Ordering",
+  "slug": "alphabetical-ordering",
+  "revisionSummary": "Words are arranged in alphabetical order letter by letter, from A to Z. Compare the first letters; when two words begin the same, move to the second letter, then the third, until one word comes first.",
+  "flashcards": [
+    {
+      "id": "ao-1",
+      "front": "How do you put words in alphabetical order?",
+      "back": "Compare the first letters; when they are the same, compare the second letters, then the third, until one word comes first.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "ao-2",
+      "front": "Which comes first: KETTLE or KEG?",
+      "back": "KEG — the letters K-E are the same in both words, then G comes before T.",
+      "tag": "Alphabet Order"
+    },
+    {
+      "id": "ao-3",
+      "front": "Does the shorter word always come first?",
+      "back": "No — compare letter by letter: KITCHEN comes before KITE even though KITE is shorter, because C comes before E.",
+      "tag": "Alphabet Order"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ao-q1",
+      "prompt": "Which of these words comes first in alphabetical order?",
+      "options": ["Mango", "Apple", "Orange", "Pear"],
+      "correctIndex": 1,
+      "explanation": "Compare the first letters: A comes before M, O and P, so Apple comes first."
+    },
+    {
+      "id": "ao-q2",
+      "prompt": "Which of these words comes last in alphabetical order?",
+      "options": ["Goat", "Cow", "Sheep", "Dog"],
+      "correctIndex": 2,
+      "explanation": "In order the words are Cow, Dog, Goat, Sheep. Sheep is last because S comes after C, D and G."
+    },
+    {
+      "id": "ao-q3",
+      "prompt": "Which of these animals is listed first in alphabetical order?",
+      "options": ["Elephant", "Cat", "Bird", "Ant"],
+      "correctIndex": 3,
+      "explanation": "Compare first letters: A comes before B, C and E, so Ant comes first."
+    },
+    {
+      "id": "ao-q4",
+      "prompt": "Which of these words comes first in alphabetical order?",
+      "options": ["Bank", "Bang", "Band", "Banjo"],
+      "correctIndex": 2,
+      "explanation": "All four begin with B-A-N, so compare the fourth letters: D, K, G, J. D comes first, so Band comes first."
+    },
+    {
+      "id": "ao-q5",
+      "prompt": "Which of these words comes last in alphabetical order?",
+      "options": ["Kite", "King", "Kitchen", "Kid"],
+      "correctIndex": 0,
+      "explanation": "In order they are Kid, King, Kitchen, Kite. Kite is last because in KI-T-E the E comes after the C in Kitchen."
+    },
+    {
+      "id": "ao-q6",
+      "prompt": "These fruits are written in alphabetical order: Grape, Lemon, Mango, Orange. Which fruit comes second?",
+      "options": ["Lemon", "Mango", "Grape", "Orange"],
+      "correctIndex": 0,
+      "explanation": "G comes first, so Grape is first and Lemon, which begins with L, is second."
+    },
+    {
+      "id": "ao-q7",
+      "prompt": "Which word comes between CUP and CUT in alphabetical order?",
+      "options": ["CURD", "COPE", "COT", "CAB"],
+      "correctIndex": 0,
+      "explanation": "CURD has C-U-R, and R comes between P and T. COPE, COT and CAB all begin with C-O, which is before CUP."
+    },
+    {
+      "id": "ao-q8",
+      "prompt": "Four pupils write their names in alphabetical order. Whose name comes first?",
+      "options": ["Bola", "Ada", "Chika", "Emeka"],
+      "correctIndex": 1,
+      "explanation": "Compare first letters: A comes before B, C and E, so Ada's name comes first."
+    },
+    {
+      "id": "ao-q9",
+      "prompt": "These foods are in alphabetical order: Beans, Corn, Rice, Yam. Which food comes third?",
+      "options": ["Beans", "Corn", "Yam", "Rice"],
+      "correctIndex": 3,
+      "explanation": "Beans and Corn take the first two places, so Rice, which begins with R, comes third."
+    },
+    {
+      "id": "ao-q10",
+      "prompt": "Which of these animals would you find first in a dictionary list?",
+      "options": ["Goat", "Camel", "Antelope", "Donkey"],
+      "correctIndex": 2,
+      "explanation": "Compare first letters: A comes before C, D and G, so Antelope is found first."
+    },
+    {
+      "id": "ao-q11",
+      "prompt": "Which pair of words is in the correct alphabetical order?",
+      "options": ["Ten, Tin", "Tin, Tan", "Ten, Tan", "Tin, Ten"],
+      "correctIndex": 0,
+      "explanation": "Compare the second letters of Ten and Tin: E comes before I, so Ten comes before Tin. Every other pair is reversed."
+    },
+    {
+      "id": "ao-q12",
+      "prompt": "Four friends line up alphabetically by name: Musa, Ngozi, Tunde, Bello. Who stands first?",
+      "options": ["Musa", "Ngozi", "Tunde", "Bello"],
+      "correctIndex": 3,
+      "explanation": "B is the earliest first letter among B, M, N and T, so Bello stands first in the line."
+    }
+  ]
+}

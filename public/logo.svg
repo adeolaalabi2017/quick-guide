@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64">
+  <rect x="0" y="6" width="52" height="52" rx="14" fill="#0B2117" />
+  <path d="M13 20 L26 32 L13 44" fill="none" stroke="#16A34A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 20 L38 32 L25 44" fill="none" stroke="#4ADE80" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 15 L41.5 19 L45.5 20.5 L41.5 22 L40 26 L38.5 22 L34.5 20.5 L38.5 19 Z" fill="#4ADE80" />
+  <text x="64" y="42" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.03em" fill="#0A1912">
+    Quick Guide<tspan fill="#16A34A">.</tspan>
+  </text>
+</svg>

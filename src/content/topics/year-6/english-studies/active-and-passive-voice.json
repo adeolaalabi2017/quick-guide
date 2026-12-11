@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Active and Passive Voice",
+  "slug": "active-and-passive-voice",
+  "revisionSummary": "In the active voice the subject does the action ('Ada wrote a letter'); in the passive voice the subject receives the action ('A letter was written by Ada'). The passive is formed with a 'be' verb plus the past participle, and it is most useful when the doer is unknown or unimportant.",
+  "flashcards": [
+    {
+      "id": "apv-1",
+      "front": "Change to passive voice: 'The boy kicked the ball.'",
+      "back": "The ball was kicked by the boy.",
+      "tag": "Passive Voice"
+    },
+    {
+      "id": "apv-2",
+      "front": "What happens to the object in the passive voice?",
+      "back": "It becomes the subject: 'The teacher marked the book' becomes 'The book was marked'.",
+      "tag": "Passive Voice"
+    },
+    {
+      "id": "apv-3",
+      "front": "Which verbs help to form the passive voice?",
+      "back": "Be verbs (is, am, are, was, were, being, been) plus the past participle.",
+      "tag": "Passive Voice"
+    }
+  ],
+  "questions": [
+    {
+      "id": "apv-q1",
+      "prompt": "Change to passive voice: 'Ada wrote a letter.'",
+      "options": ["A letter was written by Ada.", "A letter is written by Ada.", "A letter has written by Ada.", "Ada was written a letter."],
+      "correctIndex": 0,
+      "explanation": "The object 'a letter' becomes the subject, and the past tense 'wrote' becomes 'was written'."
+    },
+    {
+      "id": "apv-q2",
+      "prompt": "Which sentence is in the active voice?",
+      "options": ["The window was broken.", "The rice was cooked by Mama.", "The homework was finished by Tunde.", "Emeka kicked the ball."],
+      "correctIndex": 3,
+      "explanation": "In the active voice the subject does the action: Emeka is the doer of the kicking."
+    },
+    {
+      "id": "apv-q3",
+      "prompt": "Change to passive voice: 'The pupils clean the classroom every day.'",
+      "options": ["The classroom is cleaned by the pupils every day.", "The classroom cleaned the pupils every day.", "The classroom was cleaned by the pupils every day.", "The pupils are cleaned the classroom."],
+      "correctIndex": 0,
+      "explanation": "The simple present takes the present passive 'is cleaned'; the object becomes the subject."
+    },
+    {
+      "id": "apv-q4",
+      "prompt": "Change to active voice: 'The thief was caught by the police.'",
+      "options": ["The police catch the thief.", "The police caught the thief.", "The thief caught the police.", "The police catches the thief."],
+      "correctIndex": 1,
+      "explanation": "The doer 'the police' becomes the subject, and 'was caught' becomes the simple past 'caught'."
+    },
+    {
+      "id": "apv-q5",
+      "prompt": "Change to passive voice: 'The boy broke the window.'",
+      "options": ["The window is broken by the boy.", "The window broke by the boy.", "The boy was broken the window.", "The window was broken by the boy."],
+      "correctIndex": 3,
+      "explanation": "The simple past 'broke' becomes 'was broken' in the passive voice."
+    },
+    {
+      "id": "apv-q6",
+      "prompt": "Which sentence is in the passive voice?",
+      "options": ["A song was sung by Fatima.", "Fatima sang a song.", "Fatima sings a song.", "Fatima will sing a song."],
+      "correctIndex": 0,
+      "explanation": "The subject 'a song' receives the action, and the verb uses 'was' plus the past participle 'sung'."
+    },
+    {
+      "id": "apv-q7",
+      "prompt": "Change to passive voice: 'Mama will cook jollof rice.'",
+      "options": ["Jollof rice will cooked by Mama.", "Jollof rice is cooked by Mama.", "Jollof rice will be cooked by Mama.", "Jollof rice was cooked by Mama."],
+      "correctIndex": 2,
+      "explanation": "The future passive uses 'will be' plus the past participle: will be cooked."
+    },
+    {
+      "id": "apv-q8",
+      "prompt": "Change to active voice: 'The letters were delivered by the postman.'",
+      "options": ["The letters delivered the postman.", "The postman delivered the letters.", "The postman delivers the letters.", "The postman was delivering letters."],
+      "correctIndex": 1,
+      "explanation": "The doer 'the postman' becomes the subject, and 'were delivered' becomes the past tense 'delivered'."
+    },
+    {
+      "id": "apv-q9",
+      "prompt": "Change to passive voice: 'Someone has stolen my bag.'",
+      "options": ["My bag was stealing.", "My bag has stolen.", "My bag is stealing.", "My bag has been stolen."],
+      "correctIndex": 3,
+      "explanation": "The present perfect passive is 'has been' plus the past participle: has been stolen. Note that the doer 'someone' can be left out."
+    },
+    {
+      "id": "apv-q10",
+      "prompt": "In the sentence 'The goat was chased by the dog', what is the subject?",
+      "options": ["the dog", "was chased", "the goat", "by"],
+      "correctIndex": 2,
+      "explanation": "In a passive sentence, the subject is the receiver of the action: the goat receives the chasing."
+    },
+    {
+      "id": "apv-q11",
+      "prompt": "Change to passive voice: 'The teacher teaches English.'",
+      "options": ["English is taught by the teacher.", "English teaches the teacher.", "English is teaching the teacher.", "English was taught by the teacher."],
+      "correctIndex": 0,
+      "explanation": "The simple present takes the present passive 'is taught', from the participle 'taught'."
+    },
+    {
+      "id": "apv-q12",
+      "prompt": "When is the passive voice most useful?",
+      "options": ["When we want very short sentences.", "When the doer of the action is unknown or unimportant.", "When we write stories about heroes.", "When we speak to our friends."],
+      "correctIndex": 1,
+      "explanation": "We use the passive when we do not know who did the action, or when the doer does not matter, as in 'My bag was stolen'."
+    }
+  ]
+}

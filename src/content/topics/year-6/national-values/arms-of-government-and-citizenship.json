@@ -1,0 +1,26 @@
+{
+  "grade": "year-6",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Arms of Government and Citizenship",
+  "slug": "arms-of-government-and-citizenship",
+  "revisionSummary": "Nigeria's government has three arms: the Legislature (makes laws), the Executive (enforces laws), and the Judiciary (interprets laws).",
+  "flashcards": [
+    {
+      "id": "nv-1",
+      "front": "What are the three arms of government?",
+      "back": "Legislature, Executive, and Judiciary.",
+      "tag": "Government"
+    }
+  ],
+  "questions": [
+    {
+      "id": "nv-q1",
+      "prompt": "Which arm of government is responsible for interpreting the laws?",
+      "options": ["Executive", "Legislature", "Judiciary", "Senate"],
+      "correctIndex": 2,
+      "explanation": "The Judiciary (courts and judges) interprets the laws and settles disputes."
+    }
+  ]
+}

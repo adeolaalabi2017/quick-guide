@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Vocabulary Building",
+  "slug": "vocabulary-building",
+  "revisionSummary": "Building vocabulary means learning the meanings of new words and choosing the best word for each sentence. Good readers use the other words in a sentence to work out what a new word means.",
+  "flashcards": [
+    {
+      "id": "vb-1",
+      "front": "What does 'enormous' mean?",
+      "back": "Very big or huge (e.g., 'The enormous elephant filled the road.').",
+      "tag": "Word Meaning"
+    },
+    {
+      "id": "vb-2",
+      "front": "What is a synonym for 'happy'?",
+      "back": "Glad or joyful.",
+      "tag": "Vocabulary"
+    },
+    {
+      "id": "vb-3",
+      "front": "What does 'repair' mean?",
+      "back": "To fix something that is broken (e.g., 'Papa repaired the leaking roof.').",
+      "tag": "Word Meaning"
+    }
+  ],
+  "questions": [
+    {
+      "id": "vb-q1",
+      "prompt": "Choose the word that means the same as 'begin'.",
+      "options": ["finish", "start", "stop", "end"],
+      "correctIndex": 1,
+      "explanation": "To 'begin' something is to 'start' it; the other words mean to complete or end it."
+    },
+    {
+      "id": "vb-q2",
+      "prompt": "In the sentence 'The rice was delicious', the word 'delicious' means ___.",
+      "options": ["burnt", "cold", "unfinished", "very tasty"],
+      "correctIndex": 3,
+      "explanation": "'Delicious' describes food that tastes very good."
+    },
+    {
+      "id": "vb-q3",
+      "prompt": "Choose the word that best completes the sentence: 'The giant was very ___.",
+      "options": ["huge", "narrow", "tiny", "weak"],
+      "correctIndex": 0,
+      "explanation": "A giant is a very big creature, so 'huge' is the word that fits."
+    },
+    {
+      "id": "vb-q4",
+      "prompt": "What does 'rescue' mean?",
+      "options": ["to hide", "to buy", "to save from danger", "to lose"],
+      "correctIndex": 2,
+      "explanation": "To 'rescue' someone is to save them from danger or harm."
+    },
+    {
+      "id": "vb-q5",
+      "prompt": "Choose the word that means the opposite of 'ancient'.",
+      "options": ["very old", "modern", "broken", "heavy"],
+      "correctIndex": 1,
+      "explanation": "'Ancient' means very old, so its opposite is 'modern', which means new or up to date."
+    },
+    {
+      "id": "vb-q6",
+      "prompt": "In the sentence 'Fatima shared her lunch with Tunde', the word 'shared' means ___.",
+      "options": ["kept everything", "gave a part to others", "sold everything", "hid it"],
+      "correctIndex": 1,
+      "explanation": "To 'share' something is to give a part of it to other people."
+    },
+    {
+      "id": "vb-q7",
+      "prompt": "Choose the word that means the same as 'pretty'.",
+      "options": ["beautiful", "tall", "ugly", "dirty"],
+      "correctIndex": 0,
+      "explanation": "'Pretty' and 'beautiful' both describe someone or something lovely to look at."
+    },
+    {
+      "id": "vb-q8",
+      "prompt": "What does 'vacant' mean?",
+      "options": ["new", "full", "empty", "locked"],
+      "correctIndex": 2,
+      "explanation": "'Vacant' means empty or not being used, as in 'a vacant seat'."
+    },
+    {
+      "id": "vb-q9",
+      "prompt": "Choose the best word: 'The thirsty boy drank a ___ of water.'",
+      "options": ["bowl", "basket", "plate", "cup"],
+      "correctIndex": 3,
+      "explanation": "We drink water from a cup; a bowl, basket and plate are used for other things."
+    },
+    {
+      "id": "vb-q10",
+      "prompt": "What does 'depart' mean?",
+      "options": ["to leave", "to arrive", "to sleep", "to shout"],
+      "correctIndex": 0,
+      "explanation": "To 'depart' is to leave a place, for example when a bus departs from the park."
+    },
+    {
+      "id": "vb-q11",
+      "prompt": "Choose the word that best completes the sentence: 'We used a ___ to cut the paper.'",
+      "options": ["spoon", "broom", "scissors", "cup"],
+      "correctIndex": 2,
+      "explanation": "Scissors are the tool used for cutting paper."
+    },
+    {
+      "id": "vb-q12",
+      "prompt": "What does 'generous' mean?",
+      "options": ["lazy", "greedy", "quiet", "willing to give"],
+      "correctIndex": 3,
+      "explanation": "A 'generous' person happily gives things to others; a greedy person keeps everything."
+    }
+  ]
+}

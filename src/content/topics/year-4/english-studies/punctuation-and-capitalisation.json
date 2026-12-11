@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Punctuation and Capitalisation",
+  "slug": "punctuation-and-capitalisation",
+  "revisionSummary": "End marks finish sentences: a full stop (.) for statements and commands, a question mark (?) for questions, and an exclamation mark (!) for strong feeling. Capital letters begin every sentence and are used for names of people and places and for the pronoun 'I'.",
+  "flashcards": [
+    {
+      "id": "pc-1",
+      "front": "Which end mark finishes a question?",
+      "back": "A question mark (?) e.g., 'Where is my book?'",
+      "tag": "Punctuation"
+    },
+    {
+      "id": "pc-2",
+      "front": "When do we use a capital letter?",
+      "back": "At the start of a sentence, for the pronoun 'I', and for proper nouns like Emeka, Lagos and Nigeria.",
+      "tag": "Capitalisation"
+    },
+    {
+      "id": "pc-3",
+      "front": "Which mark shows excitement or strong feeling?",
+      "back": "An exclamation mark (!) e.g., 'What a lovely surprise!'",
+      "tag": "Punctuation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pc-q1",
+      "prompt": "Choose the correctly punctuated sentence.",
+      "options": ["where is my book", "Where is my book?", "Where is my book", "where Is my book?"],
+      "correctIndex": 1,
+      "explanation": "A question begins with a capital letter and ends with a question mark."
+    },
+    {
+      "id": "pc-q2",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": ["we travelled to kano.", "We Travelled to kano.", "we Travelled to Kano.", "We travelled to Kano."],
+      "correctIndex": 3,
+      "explanation": "A sentence begins with a capital letter, and the names of places (like Kano) are proper nouns that take capital letters."
+    },
+    {
+      "id": "pc-q3",
+      "prompt": "Which mark shows strong feeling in: 'What a lovely surprise!'",
+      "options": ["exclamation mark (!)", "full stop (.)", "question mark (?)", "comma (,)"],
+      "correctIndex": 0,
+      "explanation": "An exclamation mark (!) ends a sentence that shows surprise, joy or other strong feeling."
+    },
+    {
+      "id": "pc-q4",
+      "prompt": "Which mark correctly joins the list: 'I bought mangoes __ oranges and bananas.'",
+      "options": ["full stop (.)", "question mark (?)", "comma (,)", "exclamation mark (!)"],
+      "correctIndex": 2,
+      "explanation": "A comma separates items in a list of three or more things."
+    },
+    {
+      "id": "pc-q5",
+      "prompt": "Pick the correctly written sentence.",
+      "options": ["i am going to school.", "I am going to school.", "I Am going to school.", "i Am going to School."],
+      "correctIndex": 1,
+      "explanation": "The pronoun 'I' is always written as a capital letter, no matter where it appears in a sentence."
+    },
+    {
+      "id": "pc-q6",
+      "prompt": "Which sentence needs a question mark at the end?",
+      "options": ["Where is Fatima going", "Fatima is going home", "Fatima went home early", "Go home, Fatima"],
+      "correctIndex": 0,
+      "explanation": "'Where is Fatima going' asks a question, so it must end with a question mark."
+    },
+    {
+      "id": "pc-q7",
+      "prompt": "Which sentence is correct?",
+      "options": ["My brother lives in abuja.", "my brother lives in Abuja.", "My Brother lives in abuja.", "My brother lives in Abuja."],
+      "correctIndex": 3,
+      "explanation": "The sentence begins with a capital letter, and Abuja is the name of a place, so it takes a capital letter too."
+    },
+    {
+      "id": "pc-q8",
+      "prompt": "Choose the correctly punctuated command.",
+      "options": ["sit down", "Sit down?", "Sit down.", "sit Down!"],
+      "correctIndex": 2,
+      "explanation": "A command (an instruction) begins with a capital letter and usually ends with a full stop."
+    },
+    {
+      "id": "pc-q9",
+      "prompt": "Which end mark completes: 'What is the time, Musa'",
+      "options": ["full stop (.)", "question mark (?)", "exclamation mark (!)", "comma (,)"],
+      "correctIndex": 1,
+      "explanation": "The sentence asks a question, so it ends with a question mark."
+    },
+    {
+      "id": "pc-q10",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": ["The teacher is mrs okafor.", "the Teacher is Mrs Okafor.", "The teacher is Mrs okafor.", "The teacher is Mrs Okafor."],
+      "correctIndex": 3,
+      "explanation": "Names of people, like Mrs Okafor, are proper nouns and both words take capital letters."
+    },
+    {
+      "id": "pc-q11",
+      "prompt": "Which sentence is punctuated correctly?",
+      "options": ["I like rice, beans and yam.", "I like rice beans and yam.", "i like rice, beans and yam.", "I like rice; beans; and yam."],
+      "correctIndex": 0,
+      "explanation": "Commas separate the items in a list, and the sentence begins with a capital letter."
+    },
+    {
+      "id": "pc-q12",
+      "prompt": "Which word is a proper noun that needs a capital letter?",
+      "options": ["school", "girl", "Nigeria", "table"],
+      "correctIndex": 2,
+      "explanation": "'Nigeria' is the name of a country, a proper noun, so it always begins with a capital letter."
+    }
+  ]
+}

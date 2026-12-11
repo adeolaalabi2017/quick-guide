@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Prepositions and Conjunctions",
+  "slug": "prepositions-and-conjunctions",
+  "revisionSummary": "Prepositions such as on, in, under, beside and at show place or time, and link a noun to the rest of the sentence. Conjunctions such as and, but, or, because and so join words, phrases or sentences together.",
+  "flashcards": [
+    {
+      "id": "prc-1",
+      "front": "Fill in the preposition: 'The book is ___ the table.'",
+      "back": "On (the book is resting on top of the table).",
+      "tag": "Prepositions"
+    },
+    {
+      "id": "prc-2",
+      "front": "What do conjunctions do?",
+      "back": "They join words, phrases or sentences: and, but, or, because, so.",
+      "tag": "Conjunctions"
+    },
+    {
+      "id": "prc-3",
+      "front": "Fill in the preposition: 'We shall travel ___ Monday.'",
+      "back": "On. We use 'on' for days, 'in' for months and years, and 'at' for exact times.",
+      "tag": "Prepositions"
+    }
+  ],
+  "questions": [
+    {
+      "id": "prc-q1",
+      "prompt": "Choose the best preposition: 'The cat is hiding ___ the bed.'",
+      "options": ["at", "between", "under", "into"],
+      "correctIndex": 2,
+      "explanation": "The cat is beneath the bed, so the place preposition 'under' fits best."
+    },
+    {
+      "id": "prc-q2",
+      "prompt": "Choose the correct conjunction: 'Tunde was tired, ___ he finished his homework.'",
+      "options": ["or", "but", "so", "because"],
+      "correctIndex": 1,
+      "explanation": "'But' joins two ideas that contrast: he was tired, yet he still finished."
+    },
+    {
+      "id": "prc-q3",
+      "prompt": "Choose the correct preposition: 'We are travelling to Abuja ___ December.'",
+      "options": ["on", "at", "by", "in"],
+      "correctIndex": 3,
+      "explanation": "We use 'in' for months and years: in December, in 2026."
+    },
+    {
+      "id": "prc-q4",
+      "prompt": "Choose the correct conjunction: 'Do you want rice ___ beans?'",
+      "options": ["or", "but", "so", "because"],
+      "correctIndex": 0,
+      "explanation": "'Or' offers a choice between two things."
+    },
+    {
+      "id": "prc-q5",
+      "prompt": "Choose the correct preposition: 'The book is ___ the shelf.'",
+      "options": ["in", "at", "on", "between"],
+      "correctIndex": 2,
+      "explanation": "Something resting on top of a flat surface is 'on' it: on the shelf, on the table."
+    },
+    {
+      "id": "prc-q6",
+      "prompt": "Choose the correct preposition: 'Ada was absent ___ school yesterday.'",
+      "options": ["to", "at", "for", "from"],
+      "correctIndex": 3,
+      "explanation": "The fixed expression is 'absent from school'."
+    },
+    {
+      "id": "prc-q7",
+      "prompt": "Choose the correct conjunction: 'Emeka studies hard ___ he wants a scholarship.'",
+      "options": ["but", "because", "or", "although"],
+      "correctIndex": 1,
+      "explanation": "'Because' gives the reason for something: he studies hard for a reason."
+    },
+    {
+      "id": "prc-q8",
+      "prompt": "Choose the correct preposition: 'The party starts ___ 4 o'clock.'",
+      "options": ["at", "on", "in", "since"],
+      "correctIndex": 0,
+      "explanation": "We use 'at' for exact clock times: at 4 o'clock, at noon."
+    },
+    {
+      "id": "prc-q9",
+      "prompt": "Choose the best preposition: 'Fatima sat ___ her best friend in class.'",
+      "options": ["along", "off", "beside", "among"],
+      "correctIndex": 2,
+      "explanation": "'Beside' means next to one person; 'among' is used for more than two people."
+    },
+    {
+      "id": "prc-q10",
+      "prompt": "Choose the correct conjunction: 'The boy is small ___ strong.'",
+      "options": ["but", "and", "or", "so"],
+      "correctIndex": 0,
+      "explanation": "'But' shows contrast: the two ideas are opposite in meaning."
+    },
+    {
+      "id": "prc-q11",
+      "prompt": "Choose the best preposition: 'He jumped ___ the fence and ran away.'",
+      "options": ["above", "over", "on", "at"],
+      "correctIndex": 1,
+      "explanation": "'Over' shows movement from one side of something to the other."
+    },
+    {
+      "id": "prc-q12",
+      "prompt": "Choose the correct conjunction: 'Hurry up, ___ we shall miss the bus.'",
+      "options": ["but", "because", "or", "so"],
+      "correctIndex": 2,
+      "explanation": "'Or' shows what will happen if we do not act: otherwise."
+    }
+  ]
+}

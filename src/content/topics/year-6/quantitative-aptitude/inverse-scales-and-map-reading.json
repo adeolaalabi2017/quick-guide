@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Inverse Scales and Map Reading",
+  "slug": "inverse-scales-and-map-reading",
+  "revisionSummary": "A map scale says how many real kilometres one centimetre on the map stands for, like 1 cm : 20 km. In NCEE Quantitative Aptitude, multiply map length by the scale to find real distance, or divide real distance by the scale to find map length.",
+  "flashcards": [
+    {
+      "id": "is-1",
+      "front": "What does the scale 1 cm : 10 km mean?",
+      "back": "Every 1 cm on the map stands for 10 km in real life.",
+      "tag": "Basics"
+    },
+    {
+      "id": "is-2",
+      "front": "How do you find the real distance from a map length?",
+      "back": "Multiply the map length by the scale: 3.5 cm on a 1 cm : 10 km map is 3.5 × 10 = 35 km.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "is-3",
+      "front": "How do you find the map length from a real distance?",
+      "back": "Divide the real distance by the scale: 90 km on a 1 cm : 20 km map is 90 ÷ 20 = 4.5 cm.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "is-q1",
+      "prompt": "A map scale is 1 cm : 10 km. What real distance does 3.5 cm represent?",
+      "options": ["13.5 km", "30 km", "35 km", "350 km"],
+      "correctIndex": 2,
+      "explanation": "Multiply by the scale: 3.5 × 10 = 35 km."
+    },
+    {
+      "id": "is-q2",
+      "prompt": "A map scale is 1 cm : 20 km. A river is 90 km long. How long is it on the map?",
+      "options": ["4.5 cm", "5 cm", "9 cm", "18 cm"],
+      "correctIndex": 0,
+      "explanation": "Divide by the scale: 90 ÷ 20 = 4.5 cm."
+    },
+    {
+      "id": "is-q3",
+      "prompt": "On a plan the scale is 1 cm : 50,000 cm. What real distance does 3 cm represent?",
+      "options": ["150 m", "1.5 km", "15 km", "150 km"],
+      "correctIndex": 1,
+      "explanation": "3 × 50,000 = 150,000 cm, and 100,000 cm = 1 km, so it is 1.5 km."
+    },
+    {
+      "id": "is-q4",
+      "prompt": "A map scale is 1 cm : 25 km. Two cities are 5 cm apart on the map. What is the real distance between them?",
+      "options": ["100 km", "110 km", "125 km", "150 km"],
+      "correctIndex": 2,
+      "explanation": "5 × 25 = 125 km."
+    }
+  ]
+}

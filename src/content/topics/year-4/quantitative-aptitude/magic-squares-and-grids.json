@@ -1,0 +1,59 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Magic Squares and Grids",
+  "slug": "magic-squares-and-grids",
+  "revisionSummary": "In a magic square, every row, column and diagonal adds up to the same total. In NCEE Quantitative Aptitude, first find the magic total from a complete row, then use the total to find the missing number in any row or column.",
+  "flashcards": [
+    {
+      "id": "ms-1",
+      "front": "What is a magic square?",
+      "back": "A square grid of numbers where every row, every column and both diagonals add up to the same total.",
+      "tag": "Basics"
+    },
+    {
+      "id": "ms-2",
+      "front": "How do you find the magic total?",
+      "back": "Add up any complete row, column or diagonal - that sum is the magic total.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "ms-3",
+      "front": "How do you find a missing number in a row?",
+      "back": "Subtract the known numbers from the magic total, e.g. total 15 with 8 and 1 filled in: 15 − 8 − 1 = 6.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ms-q1",
+      "prompt": "In this magic square, every row, column and diagonal adds to the same number. What is the missing number?\n\n| 8 | 1 | ? |\n| 3 | 5 | 7 |\n| 4 | 9 | 2 |",
+      "options": ["0", "4", "6", "9"],
+      "correctIndex": 2,
+      "explanation": "The middle row is complete: 3 + 5 + 7 = 15, so the magic total is 15. Then 15 − 8 − 1 = 6."
+    },
+    {
+      "id": "ms-q2",
+      "prompt": "A magic square has magic total 15. One row reads 7, ?, 5. What is the missing number?",
+      "options": ["2", "3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "15 − 7 − 5 = 3."
+    },
+    {
+      "id": "ms-q3",
+      "prompt": "In a magic square, one row reads 6, 1, 8. What is every row's magic total?",
+      "options": ["12", "13", "15", "16"],
+      "correctIndex": 2,
+      "explanation": "Add the complete row: 6 + 1 + 8 = 15."
+    },
+    {
+      "id": "ms-q4",
+      "prompt": "In this grid, every column adds up to 6. What is the missing number?\n\n| 4 | ? |\n| 2 | 3 |",
+      "options": ["1", "2", "3", "4"],
+      "correctIndex": 2,
+      "explanation": "The first column is 4 + 2 = 6, so each column totals 6. Then 6 − 3 = 3."
+    }
+  ]
+}

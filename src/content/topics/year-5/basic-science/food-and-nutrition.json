@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Food and Nutrition",
+  "slug": "food-and-nutrition",
+  "revisionSummary": "A balanced diet contains all the classes of food — carbohydrates, proteins, fats and oils, vitamins, minerals, water and roughage — in the right amounts. Each class has its own work: carbohydrates give energy, proteins build the body, and vitamins and minerals protect it.",
+  "flashcards": [
+    {
+      "id": "fan-1",
+      "front": "Name the classes of food and their work.",
+      "back": "Carbohydrates give energy; proteins build and repair the body; fats and oils give energy and warmth; vitamins and minerals protect the body; water and roughage help digestion.",
+      "tag": "Classes of Food"
+    },
+    {
+      "id": "fan-2",
+      "front": "What is a balanced diet?",
+      "back": "A meal that contains all the classes of food (carbohydrates, proteins, fats and oils, vitamins, minerals and water) in the right amounts.",
+      "tag": "Balanced Diet"
+    },
+    {
+      "id": "fan-3",
+      "front": "Which mineral builds strong bones and teeth, and where do we get it?",
+      "back": "Calcium — from milk, cheese, fish and green vegetables.",
+      "tag": "Minerals"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fan-q1",
+      "prompt": "Which class of food gives the body energy for work and play?",
+      "options": ["Proteins", "Carbohydrates such as rice, yam and garri", "Vitamins", "Water"],
+      "correctIndex": 1,
+      "explanation": "Carbohydrates like rice, yam, garri and bread are energy-giving foods that fuel the body."
+    },
+    {
+      "id": "fan-q2",
+      "prompt": "Which food class builds new tissues and repairs worn-out parts of the body?",
+      "options": ["Carbohydrates", "Fats", "Proteins such as fish, beans and eggs", "Sugar"],
+      "correctIndex": 2,
+      "explanation": "Proteins are body-building foods; children need them to grow and to repair injuries."
+    },
+    {
+      "id": "fan-q3",
+      "prompt": "Which vitamin, got from citrus fruits, protects the body against diseases?",
+      "options": ["Vitamin Z", "Vitamin found in stones", "Vitamin K from petrol", "Vitamin C from oranges"],
+      "correctIndex": 3,
+      "explanation": "Vitamin C from oranges, grape and other citrus fruits protects the body and prevents scurvy."
+    },
+    {
+      "id": "fan-q4",
+      "prompt": "Which mineral helps to build strong bones and teeth?",
+      "options": ["Calcium", "Iron", "Iodine", "Salt"],
+      "correctIndex": 0,
+      "explanation": "Calcium, found in milk, fish and green vegetables, builds strong bones and teeth."
+    },
+    {
+      "id": "fan-q5",
+      "prompt": "Which mineral makes the blood strong and prevents anaemia?",
+      "options": ["Calcium", "Iron", "Iodine", "Fluoride"],
+      "correctIndex": 1,
+      "explanation": "Iron helps the blood carry oxygen; foods like green vegetables and liver supply iron and prevent anaemia."
+    },
+    {
+      "id": "fan-q6",
+      "prompt": "Lack of vitamin A can cause ___.",
+      "options": ["Rickets", "Scurvy", "Night blindness", "Goitre"],
+      "correctIndex": 2,
+      "explanation": "Vitamin A keeps the eyes healthy; without it a person cannot see well in dim light (night blindness)."
+    },
+    {
+      "id": "fan-q7",
+      "prompt": "Which is the most important nutrient of all, and we should drink plenty of it?",
+      "options": ["Soft drinks", "Water", "Palm wine", "Sugary juice"],
+      "correctIndex": 1,
+      "explanation": "Water is needed by every part of the body for digestion, cooling and removing waste; we should drink clean water every day."
+    },
+    {
+      "id": "fan-q8",
+      "prompt": "A balanced diet is a meal that contains ___.",
+      "options": ["All the classes of food in the right amounts", "Only rice", "Only meat", "Only fruits"],
+      "correctIndex": 0,
+      "explanation": "A balanced diet has energy-giving, body-building and protective foods together in the right amounts."
+    },
+    {
+      "id": "fan-q9",
+      "prompt": "Which of these Nigerian foods is a good source of protein?",
+      "options": ["Garri", "Yam", "Groundnut oil", "Beans (cowpea)"],
+      "correctIndex": 3,
+      "explanation": "Beans (cowpea) is rich in protein, which builds the body; garri and yam are carbohydrates and oil is a fat."
+    },
+    {
+      "id": "fan-q10",
+      "prompt": "Eating too many sweets and sugary foods can cause ___.",
+      "options": ["Tooth decay", "Better eyesight", "Stronger bones", "Longer hair"],
+      "correctIndex": 0,
+      "explanation": "Sugar left on the teeth feeds germs that make holes (cavities) in the teeth, causing toothache and decay."
+    },
+    {
+      "id": "fan-q11",
+      "prompt": "Roughage (fibre from vegetables and fruits) helps the body to ___.",
+      "options": ["Grow tall quickly", "See in the dark", "Pass out waste easily (prevents constipation)", "Sleep longer"],
+      "correctIndex": 2,
+      "explanation": "Roughage adds bulk to the food waste so it moves out easily, preventing constipation."
+    },
+    {
+      "id": "fan-q12",
+      "prompt": "Which of these meals is a balanced diet?",
+      "options": ["Only eba", "Only sweets", "Only dry garri", "Rice, beans, fish, orange and water"],
+      "correctIndex": 3,
+      "explanation": "Rice gives energy, beans and fish give protein, orange gives vitamins, and water completes a balanced meal."
+    }
+  ]
+}

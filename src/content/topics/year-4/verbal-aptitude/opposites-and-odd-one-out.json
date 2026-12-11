@@ -1,0 +1,52 @@
+{
+  "grade": "year-4",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Opposites and Odd One Out",
+  "slug": "opposites-and-odd-one-out",
+  "revisionSummary": "Opposite (antonym) questions ask for the word that means the reverse of a given word. Odd-one-out questions list four words where three belong to one category and one does not.",
+  "flashcards": [
+    {
+      "id": "ooo-1",
+      "front": "How do you find the odd one out?",
+      "back": "Find the category shared by three of the words (e.g., fruits, colours, animals) — the word outside that category is the odd one.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "ooo-2",
+      "front": "Up is to Down as Hot is to ___?",
+      "back": "Cold — opposites come in pairs, so match the relationship exactly.",
+      "tag": "Opposites"
+    },
+    {
+      "id": "ooo-3",
+      "front": "What should you do before choosing in an odd-one-out question?",
+      "back": "Read all four options first — a wrong choice often looks odd until you check the other three.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ooo-q1",
+      "prompt": "Choose the odd one out.",
+      "options": ["Banana", "Orange", "Carrot", "Mango"],
+      "correctIndex": 2,
+      "explanation": "Banana, orange, and mango are fruits; a carrot is a vegetable, so it is the odd one out."
+    },
+    {
+      "id": "ooo-q2",
+      "prompt": "Choose the word that is opposite in meaning to 'empty'.",
+      "options": ["Full", "Open", "Light", "Big"],
+      "correctIndex": 0,
+      "explanation": "Empty means containing nothing; full means filled, so they are opposites."
+    },
+    {
+      "id": "ooo-q3",
+      "prompt": "Big is to Small as Fast is to ___?",
+      "options": ["Quick", "Slow", "Run", "Speedy"],
+      "correctIndex": 1,
+      "explanation": "Big and small are opposites, so the answer must be the opposite of fast, which is slow."
+    }
+  ]
+}

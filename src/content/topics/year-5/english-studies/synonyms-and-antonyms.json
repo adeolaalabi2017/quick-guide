@@ -1,0 +1,58 @@
+{
+  "grade": "year-5",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Synonyms and Antonyms",
+  "slug": "synonyms-and-antonyms",
+  "revisionSummary": "A synonym is a word with a similar meaning to another word (e.g., happy/glad), while an antonym is a word with the opposite meaning (e.g., happy/sad). Recognising synonyms and antonyms widens vocabulary for comprehension and word-choice questions.",
+  "flashcards": [
+    {
+      "id": "sa-1",
+      "front": "What is a synonym?",
+      "back": "A word that has the same or nearly the same meaning as another word — e.g., 'begin' and 'start'.",
+      "tag": "Synonyms"
+    },
+    {
+      "id": "sa-2",
+      "front": "What is an antonym?",
+      "back": "A word that means the opposite of another word — e.g., 'ancient' and 'modern'.",
+      "tag": "Antonyms"
+    },
+    {
+      "id": "sa-3",
+      "front": "Give a synonym for 'brave'.",
+      "back": "Courageous (also accepted: fearless, bold, valiant).",
+      "tag": "Synonyms"
+    },
+    {
+      "id": "sa-4",
+      "front": "Give the antonym of 'temporary'.",
+      "back": "Permanent — temporary means lasting for a short time; permanent means lasting forever.",
+      "tag": "Antonyms"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sa-q1",
+      "prompt": "Choose the word that is nearest in meaning to 'abandon'.",
+      "options": ["desert", "return", "protect", "finish"],
+      "correctIndex": 0,
+      "explanation": "'Abandon' means to leave something completely, so 'desert' is its synonym. The other options are the opposite or unrelated in meaning."
+    },
+    {
+      "id": "sa-q2",
+      "prompt": "Choose the word that is opposite in meaning to 'generous'.",
+      "options": ["kind", "wealthy", "stingy", "gentle"],
+      "correctIndex": 2,
+      "explanation": "A generous person gives freely; a stingy person refuses to give. 'Stingy' is therefore the antonym of 'generous'."
+    },
+    {
+      "id": "sa-q3",
+      "prompt": "Which pair of words are synonyms?",
+      "options": ["ancient — modern", "vacant — empty", "arrive — depart", "sorrow — joy"],
+      "correctIndex": 1,
+      "explanation": "'Vacant' and 'empty' both mean containing nothing, so they are synonyms. The other three pairs are antonyms."
+    }
+  ]
+}

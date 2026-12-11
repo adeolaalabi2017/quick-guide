@@ -1,0 +1,39 @@
+{
+  "grade": "year-4",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Parts of Speech and Plurals",
+  "slug": "parts-of-speech-and-plurals",
+  "revisionSummary": "Nouns name people, places, or things; verbs show action; adjectives describe nouns; adverbs modify verbs. Irregular plurals change spelling (e.g., child → children).",
+  "flashcards": [
+    {
+      "id": "psp-1",
+      "front": "What is the plural of 'ox'?",
+      "back": "Oxen",
+      "tag": "Plurals"
+    },
+    {
+      "id": "psp-2",
+      "front": "What part of speech describes a noun?",
+      "back": "An adjective (e.g., 'tall' boy).",
+      "tag": "Parts of Speech"
+    }
+  ],
+  "questions": [
+    {
+      "id": "psp-q1",
+      "prompt": "What is the plural form of 'child'?",
+      "options": ["Childs", "Childrens", "Children", "Childes"],
+      "correctIndex": 2,
+      "explanation": "'Child' has an irregular plural: 'children'."
+    },
+    {
+      "id": "psp-q2",
+      "prompt": "Identify the adverb in: 'The pupil ran quickly to school.'",
+      "options": ["pupil", "ran", "quickly", "school"],
+      "correctIndex": 2,
+      "explanation": "'Quickly' modifies the verb 'ran', telling us how the pupil ran."
+    }
+  ]
+}

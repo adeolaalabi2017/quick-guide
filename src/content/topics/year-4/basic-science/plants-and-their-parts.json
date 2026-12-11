@@ -1,0 +1,116 @@
+{
+  "grade": "year-4",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Plants and Their Parts",
+  "slug": "plants-and-their-parts",
+  "revisionSummary": "A plant has roots, a stem, leaves, flowers, fruits and seeds, and each part does its own work. Roots absorb water and hold the plant in the soil, leaves make food using sunlight, and the stem carries water to the leaves.",
+  "flashcards": [
+    {
+      "id": "ptp-1",
+      "front": "What are the main parts of a plant?",
+      "back": "Roots, stem, leaves, flowers, fruits and seeds.",
+      "hint": "Think from under the ground up to the fruit.",
+      "tag": "Plant Parts"
+    },
+    {
+      "id": "ptp-2",
+      "front": "Which plant part makes food for the plant?",
+      "back": "The leaf. It uses sunlight, air (carbon dioxide) and water to make food in a process called photosynthesis.",
+      "tag": "Photosynthesis"
+    },
+    {
+      "id": "ptp-3",
+      "front": "Name two plants whose roots we eat.",
+      "back": "Cassava and carrot. Their roots store food, and the tuber of yam also stores food underground.",
+      "tag": "Plant Uses"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ptp-q1",
+      "prompt": "Which part of a plant absorbs water and minerals from the soil?",
+      "options": ["Leaf", "Root", "Flower", "Fruit"],
+      "correctIndex": 1,
+      "explanation": "The roots grow into the soil and absorb water and dissolved minerals for the whole plant."
+    },
+    {
+      "id": "ptp-q2",
+      "prompt": "Which plant part makes food using sunlight?",
+      "options": ["Leaf", "Root", "Seed", "Stem"],
+      "correctIndex": 0,
+      "explanation": "Green leaves make food for the plant using sunlight, carbon dioxide and water (photosynthesis)."
+    },
+    {
+      "id": "ptp-q3",
+      "prompt": "Which part carries water and minerals from the roots to the leaves?",
+      "options": ["Flower", "Stem", "Fruit", "Soil"],
+      "correctIndex": 1,
+      "explanation": "The stem carries water and dissolved minerals from the roots up to the leaves and holds the plant upright."
+    },
+    {
+      "id": "ptp-q4",
+      "prompt": "The colourful part of a plant that attracts insects for pollination is the ___.",
+      "options": ["Root", "Stem", "Flower", "Bark"],
+      "correctIndex": 2,
+      "explanation": "Brightly coloured flowers attract insects like bees, which carry pollen from flower to flower for pollination."
+    },
+    {
+      "id": "ptp-q5",
+      "prompt": "Which part of the plant protects the seed?",
+      "options": ["Root", "Fruit", "Leaf", "Stem"],
+      "correctIndex": 1,
+      "explanation": "The fruit covers and protects the seed, and animals that eat the fruit help to spread the seeds."
+    },
+    {
+      "id": "ptp-q6",
+      "prompt": "Which Nigerian plant is grown mainly for its leaves?",
+      "options": ["Fluted pumpkin (ugwu)", "Mango", "Groundnut", "Cocoa"],
+      "correctIndex": 0,
+      "explanation": "Fluted pumpkin (ugwu) is grown in Nigeria mainly for its tender leaves, which are used to cook soup."
+    },
+    {
+      "id": "ptp-q7",
+      "prompt": "New mango and orange plants grow from their ___.",
+      "options": ["Leaves", "Roots", "Seeds", "Thorns"],
+      "correctIndex": 2,
+      "explanation": "The seeds inside the fruit germinate (sprout) and grow into new plants."
+    },
+    {
+      "id": "ptp-q8",
+      "prompt": "Which plant part anchors the plant and stores food in cassava and carrot?",
+      "options": ["Leaf", "Stem", "Flower", "Root"],
+      "correctIndex": 3,
+      "explanation": "The roots of cassava and carrot store extra food, which is why we eat them, and they also anchor the plant in the soil."
+    },
+    {
+      "id": "ptp-q9",
+      "prompt": "Which part of the plant holds the leaves up to the sunlight?",
+      "options": ["Stem", "Root", "Seed", "Soil"],
+      "correctIndex": 0,
+      "explanation": "The stem stands upright and holds the leaves high so they can receive plenty of sunlight."
+    },
+    {
+      "id": "ptp-q10",
+      "prompt": "Which part of the maize plant do we mostly eat?",
+      "options": ["Root", "Leaf", "Seed (the grains)", "Flower"],
+      "correctIndex": 2,
+      "explanation": "The maize grains that we boil or roast are the seeds of the maize plant."
+    },
+    {
+      "id": "ptp-q11",
+      "prompt": "Tiny openings on leaves through which plants breathe are called ___.",
+      "options": ["Roots", "Seeds", "Petals", "Stomata"],
+      "correctIndex": 3,
+      "explanation": "Stomata are tiny openings on the surface of leaves that let air (carbon dioxide and oxygen) pass in and out."
+    },
+    {
+      "id": "ptp-q12",
+      "prompt": "Which of these is NOT a part of a typical plant?",
+      "options": ["Root", "Stem", "Leaf", "Horn"],
+      "correctIndex": 3,
+      "explanation": "A horn grows on animals like goats and cows, not on plants."
+    }
+  ]
+}

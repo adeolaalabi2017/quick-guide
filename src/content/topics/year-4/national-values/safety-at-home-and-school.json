@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Safety at Home and School",
+  "slug": "safety-at-home-and-school",
+  "revisionSummary": "Safety rules keep us from accidents at home and in school: never play with fire, knives, or electrical sockets, and always tell a trusted adult about danger. On the road, look left, right, and left again before crossing.",
+  "flashcards": [
+    {
+      "id": "sahas-1",
+      "front": "What should you do before eating?",
+      "back": "Wash your hands with soap and water.",
+      "tag": "Safety"
+    },
+    {
+      "id": "sahas-2",
+      "front": "Name three things you must NOT play with at home.",
+      "back": "Matches or a lighter, knives and other sharp objects, and medicines or chemicals.",
+      "tag": "Safety"
+    },
+    {
+      "id": "sahas-3",
+      "front": "How do you cross a busy road safely?",
+      "back": "Look left, right, and left again, then cross quickly at the zebra crossing if there is one.",
+      "tag": "Safety"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sahas-q1",
+      "prompt": "If you see fire at home, what should you do?",
+      "options": ["Call a trusted adult immediately", "Try to put it out alone", "Run away and hide quietly", "Take photos of it"],
+      "correctIndex": 0,
+      "explanation": "A child should never fight a fire alone. Shout for help and call a trusted adult immediately."
+    },
+    {
+      "id": "sahas-q2",
+      "prompt": "Medicines at home should be taken only when ___?",
+      "options": ["When you feel like it", "An adult gives them to you", "Your friend shares theirs with you", "They taste sweet"],
+      "correctIndex": 1,
+      "explanation": "Never take medicine by yourself. Wrong medicine or wrong amount can poison a child, so only take what an adult gives you."
+    },
+    {
+      "id": "sahas-q3",
+      "prompt": "Playing with matches and lighters is ___?",
+      "options": ["Fun", "A way to learn cooking", "Very dangerous", "Allowed in the kitchen"],
+      "correctIndex": 2,
+      "explanation": "A single matchstick can start a big fire that burns houses and people. Never play with matches or lighters."
+    },
+    {
+      "id": "sahas-q4",
+      "prompt": "Before cutting anything with a sharp knife, you should ___?",
+      "options": ["Ask an adult to help or watch you", "Play with it first", "Hide it under your bed", "Lick the blade to test it"],
+      "correctIndex": 3,
+      "explanation": "Sharp objects like knives and blades can cut you badly. Always ask an adult for help before using them."
+    },
+    {
+      "id": "sahas-q5",
+      "prompt": "When using the staircase, you should ___?",
+      "options": ["Run as fast as you can", "Push other pupils", "Jump three steps at a time", "Walk carefully holding the rail"],
+      "correctIndex": 0,
+      "explanation": "Running or jumping on stairs causes dangerous falls. Walk carefully and hold the handrail."
+    },
+    {
+      "id": "sahas-q6",
+      "prompt": "What is the right thing to do with electrical sockets at home?",
+      "options": ["Push pins into them", "Pour water on them", "Never touch or play with them", "Open them to look inside"],
+      "correctIndex": 1,
+      "explanation": "Electricity can shock and kill. Never poke objects into a socket or touch it with wet hands."
+    },
+    {
+      "id": "sahas-q7",
+      "prompt": "When crossing the road, which way do you look FIRST?",
+      "options": ["Right", "Behind", "Left", "Up"],
+      "correctIndex": 2,
+      "explanation": "Look LEFT first for oncoming traffic, then RIGHT, then LEFT again before crossing quickly and safely."
+    },
+    {
+      "id": "sahas-q8",
+      "prompt": "Should you accept sweets or a ride from a stranger?",
+      "options": ["Yes, if they look kind", "Only after school", "Yes, if nobody is watching", "No, never"],
+      "correctIndex": 3,
+      "explanation": "Never accept gifts or rides from strangers. A kind face does not make a stranger safe; report them to a trusted adult."
+    },
+    {
+      "id": "sahas-q9",
+      "prompt": "Spilled water or oil on the floor is dangerous because ___?",
+      "options": ["It can make someone slip and fall", "It makes the floor smell", "It makes the floor colourful", "It attracts mosquitoes"],
+      "correctIndex": 0,
+      "explanation": "Wet and oily floors are slippery and cause falls. Clean spills at once and walk carefully."
+    },
+    {
+      "id": "sahas-q10",
+      "prompt": "If you find a strange bottle of liquid at home, you should ___?",
+      "options": ["Drink it quickly", "Taste it to check what it is", "Leave it alone and show an adult", "Mix it with your food"],
+      "correctIndex": 1,
+      "explanation": "Unknown liquids may be poison, kerosene, or chemicals. Never taste them; leave them alone and tell an adult."
+    },
+    {
+      "id": "sahas-q11",
+      "prompt": "Where is the best place to play during school break?",
+      "options": ["On the road", "In the laboratory alone", "In the school playground", "Behind parked cars"],
+      "correctIndex": 2,
+      "explanation": "Play only in the playground where teachers can see you. Roads, laboratories, and car parks are dangerous places to play."
+    },
+    {
+      "id": "sahas-q12",
+      "prompt": "You notice smoke coming from the kitchen. What should you do first?",
+      "options": ["Go inside and check with your face close", "Ignore it and continue playing", "Take a photo of it", "Shout for help and tell an adult at once"],
+      "correctIndex": 3,
+      "explanation": "Smoke means fire may be starting. Raise an alarm and tell an adult immediately so help can come early."
+    }
+  ]
+}

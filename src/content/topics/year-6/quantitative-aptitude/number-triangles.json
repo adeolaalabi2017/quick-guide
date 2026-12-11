@@ -1,0 +1,31 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Number Triangles",
+  "slug": "number-triangles",
+  "revisionSummary": "In NCEE Quantitative Aptitude number triangles, look for a consistent arithmetic rule linking the outer numbers to the center or top number.",
+  "flashcards": [
+    {
+      "id": "nt-1",
+      "front": "How do you solve a Number Triangle puzzle?",
+      "back": "Test addition, subtraction, multiplication, or division on the given sample triangles until one rule works for all samples.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "nt-q1",
+      "prompt": "Sample: Top = (Left × Right) + 2. If Left = 4 and Right = 5, what is Top?",
+      "options": ["18", "20", "22", "24"],
+      "correctIndex": 2,
+      "explanation": "(4 × 5) + 2 = 20 + 2 = 22.",
+      "diagram": {
+        "type": "svg",
+        "alt": "Number triangle with 4, 5 at base and ? at top",
+        "svgInline": "<svg viewBox='0 0 180 130' class='w-40 h-28'><polygon points='90,15 25,115 155,115' fill='#fff1f2' stroke='#e11d48' stroke-width='2.5'/><text x='85' y='45' font-size='16' font-weight='bold' fill='#be123c'>?</text><text x='42' y='105' font-size='15' fill='#1e293b'>4</text><text x='130' y='105' font-size='15' fill='#1e293b'>5</text></svg>"
+      }
+    }
+  ]
+}

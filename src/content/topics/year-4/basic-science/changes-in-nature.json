@@ -1,0 +1,26 @@
+{
+  "grade": "year-4",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Changes in Nature",
+  "slug": "changes-in-nature",
+  "revisionSummary": "Changes in nature can be temporary (reversible, like melting ice) or permanent (irreversible, like burning wood or rusting iron).",
+  "flashcards": [
+    {
+      "id": "cn-1",
+      "front": "Give one example of a reversible (temporary) change.",
+      "back": "Melting ice into water (it can be frozen back into ice).",
+      "tag": "Changes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cn-q1",
+      "prompt": "Which of the following is a permanent (irreversible) change?",
+      "options": ["Melting butter", "Dissolving salt in water", "Burning paper", "Freezing water"],
+      "correctIndex": 2,
+      "explanation": "Burning paper produces ash and smoke and cannot be reversed."
+    }
+  ]
+}

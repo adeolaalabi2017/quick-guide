@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Logical Reasoning Basics",
+  "slug": "logical-reasoning-basics",
+  "revisionSummary": "Logic questions ask what must follow from given facts. Compare things in a chain, count positions carefully, and remember that a rule like 'all A are B' works one way only — you cannot turn it backwards.",
+  "flashcards": [
+    {
+      "id": "lrb-1",
+      "front": "If ALL A are B, and X is A, what must be true?",
+      "back": "X is B. But if you only know that X is B, you cannot be sure X is A — the rule works one way only.",
+      "tag": "Logic Rule"
+    },
+    {
+      "id": "lrb-2",
+      "front": "Bola is taller than Musa, and Musa is taller than Tunde. Who is the shortest?",
+      "back": "Tunde — line the names up from tallest to shortest and read off the answer.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "lrb-3",
+      "front": "If it rains, the ground gets wet. The ground is NOT wet. What follows?",
+      "back": "It did not rain — the only way for the ground to stay dry is for the rain not to fall.",
+      "tag": "Logic Rule"
+    }
+  ],
+  "questions": [
+    {
+      "id": "lrb-q1",
+      "prompt": "All pupils in Primary 5 wear blue shirts. Ada wears a blue shirt. What can we be sure of?",
+      "options": ["Ada is in Primary 5", "Ada may or may not be in Primary 5", "Ada is a teacher", "Ada does not like blue"],
+      "correctIndex": 1,
+      "explanation": "The rule says every Primary 5 pupil wears blue, but it does not say that only they do. Other people could also wear blue shirts, so we cannot be sure where Ada is."
+    },
+    {
+      "id": "lrb-q2",
+      "prompt": "Bola is taller than Musa, and Musa is taller than Tunde. Who is the shortest?",
+      "options": ["Bola", "Musa", "Tunde", "Cannot tell"],
+      "correctIndex": 2,
+      "explanation": "From tallest to shortest the order is Bola, Musa, Tunde, so Tunde is the shortest."
+    },
+    {
+      "id": "lrb-q3",
+      "prompt": "If today is Friday, what day will it be the day after tomorrow?",
+      "options": ["Sunday", "Saturday", "Monday", "Thursday"],
+      "correctIndex": 0,
+      "explanation": "Tomorrow is Saturday and the day after tomorrow is Sunday, counting two days on from Friday."
+    },
+    {
+      "id": "lrb-q4",
+      "prompt": "Every bird has feathers. A bat has no feathers. What can we conclude?",
+      "options": ["A bat may be a bird", "Bats can fly, so they are birds", "A bat is not a bird", "Some birds have no feathers"],
+      "correctIndex": 2,
+      "explanation": "Since every bird must have feathers, anything without feathers cannot be a bird. Flying does not make an animal a bird."
+    },
+    {
+      "id": "lrb-q5",
+      "prompt": "In a race, Chidi finished before Ngozi, and Ngozi finished before Emeka. Who finished second?",
+      "options": ["Chidi", "Emeka", "Cannot tell", "Ngozi"],
+      "correctIndex": 3,
+      "explanation": "The finishing order is Chidi, then Ngozi, then Emeka, so Ngozi came second."
+    },
+    {
+      "id": "lrb-q6",
+      "prompt": "Ola is older than Kemi but younger than Femi. Who is the oldest?",
+      "options": ["Ola", "Kemi", "Cannot tell", "Femi"],
+      "correctIndex": 3,
+      "explanation": "From oldest to youngest the order is Femi, Ola, Kemi, so Femi is the oldest."
+    },
+    {
+      "id": "lrb-q7",
+      "prompt": "If it rains, the ground gets wet. The ground is NOT wet. What can we conclude?",
+      "options": ["It is raining", "We cannot tell", "The ground will dry", "It is not raining"],
+      "correctIndex": 3,
+      "explanation": "Rain always makes the ground wet, so if the ground is not wet, the rain did not fall."
+    },
+    {
+      "id": "lrb-q8",
+      "prompt": "Three friends — Ada, Bola and Chika — sit in a row. Ada is not at either end. Where does she sit?",
+      "options": ["First", "Last", "Middle", "Cannot tell"],
+      "correctIndex": 2,
+      "explanation": "A row of three has only three places: first, middle and last. If Ada is not at either end, she must be in the middle."
+    },
+    {
+      "id": "lrb-q9",
+      "prompt": "My mother's brother is my ___.",
+      "options": ["uncle", "cousin", "nephew", "grandfather"],
+      "correctIndex": 0,
+      "explanation": "The brother of your mother or father is your uncle; his children would be your cousins."
+    },
+    {
+      "id": "lrb-q10",
+      "prompt": "Only pupils with library cards may borrow books. Tunde may borrow books. What do we know for sure?",
+      "options": ["Tunde has a library card", "Tunde has no library card", "Tunde is the librarian", "Only librarians may borrow books"],
+      "correctIndex": 0,
+      "explanation": "The rule says a library card is needed to borrow, so anyone who borrows books must have a card."
+    },
+    {
+      "id": "lrb-q11",
+      "prompt": "Musa is first in a queue and Bello is last, with exactly two people between them. How many people are in the queue?",
+      "options": ["3", "4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "Count Musa (1st), two people between (2nd and 3rd), and Bello (4th) — four people altogether."
+    },
+    {
+      "id": "lrb-q12",
+      "prompt": "All the flowers in the garden are red. Nkechi picked a yellow flower. Where did she pick it?",
+      "options": ["In the garden", "Outside the garden", "From the market", "From her friend's house"],
+      "correctIndex": 1,
+      "explanation": "Every flower in the garden is red, so a yellow flower cannot have come from the garden — it came from somewhere else."
+    }
+  ]
+}

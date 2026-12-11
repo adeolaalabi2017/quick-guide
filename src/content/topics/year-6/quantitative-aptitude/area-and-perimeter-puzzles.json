@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Area and Perimeter Puzzles",
+  "slug": "area-and-perimeter-puzzles",
+  "revisionSummary": "Perimeter is the distance all round a shape; area is the space inside it. NCEE area and perimeter puzzles often give you one measure and ask for the other - work out the missing side first.",
+  "flashcards": [
+    {
+      "id": "app-1",
+      "front": "How do you find the perimeter of a rectangle?",
+      "back": "Add all four sides, or use 2 × (length + width). For a square, perimeter = 4 × side.",
+      "tag": "Perimeter"
+    },
+    {
+      "id": "app-2",
+      "front": "How do you find the area of a rectangle or square?",
+      "back": "Rectangle: area = length × width. Square: area = side × side.",
+      "tag": "Area"
+    },
+    {
+      "id": "app-3",
+      "front": "What do you check first in an area or perimeter puzzle?",
+      "back": "Find the side lengths first. If you know the perimeter or area of a square, divide to get the side, then use the side for the other measure.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "app-q1",
+      "prompt": "A rectangle is 8 cm long and 5 cm wide. What is its perimeter?",
+      "options": ["40 cm", "26 cm", "13 cm", "16 cm"],
+      "correctIndex": 1,
+      "explanation": "Perimeter = 2 × (8 + 5) = 2 × 13 = 26 cm."
+    },
+    {
+      "id": "app-q2",
+      "prompt": "A square has sides of 6 cm. What is its area?",
+      "options": ["24 cm²", "12 cm²", "18 cm²", "36 cm²"],
+      "correctIndex": 3,
+      "explanation": "Area of a square = side × side = 6 × 6 = 36 cm²."
+    },
+    {
+      "id": "app-q3",
+      "prompt": "A rectangle has an area of 24 cm². Its length is 6 cm. What is its width?",
+      "options": ["4 cm", "18 cm", "2 cm", "30 cm"],
+      "correctIndex": 0,
+      "explanation": "Area = length × width, so width = 24 ÷ 6 = 4 cm."
+    },
+    {
+      "id": "app-q4",
+      "prompt": "A square has a perimeter of 20 cm. What is its area?",
+      "options": ["20 cm²", "10 cm²", "25 cm²", "100 cm²"],
+      "correctIndex": 2,
+      "explanation": "Side = 20 ÷ 4 = 5 cm, so area = 5 × 5 = 25 cm²."
+    },
+    {
+      "id": "app-q5",
+      "prompt": "Tunde's garden measures 12 m by 8 m. Inside it is a square flower bed 2 m by 2 m. What is the area of the garden left for grass?",
+      "options": ["96 m²", "92 m²", "88 m²", "16 m²"],
+      "correctIndex": 1,
+      "explanation": "Garden area = 12 × 8 = 96 m². Flower bed = 2 × 2 = 4 m². Grass = 96 − 4 = 92 m²."
+    },
+    {
+      "id": "app-q6",
+      "prompt": "The perimeter of a square field is 36 m. How long is each side?",
+      "options": ["9 m", "6 m", "12 m", "81 m"],
+      "correctIndex": 0,
+      "explanation": "A square has 4 equal sides, so side = 36 ÷ 4 = 9 m."
+    },
+    {
+      "id": "app-q7",
+      "prompt": "Musa wants to fence a rectangular farm 15 m long and 10 m wide. How many metres of fence does he need?",
+      "options": ["150 m", "25 m", "40 m", "50 m"],
+      "correctIndex": 3,
+      "explanation": "The fence goes all the way round: perimeter = 2 × (15 + 10) = 2 × 25 = 50 m."
+    },
+    {
+      "id": "app-q8",
+      "prompt": "A square has an area of 16 cm². If each side is doubled in length, what is the new area?",
+      "options": ["32 cm²", "20 cm²", "64 cm²", "48 cm²"],
+      "correctIndex": 2,
+      "explanation": "Side = 4 cm (4 × 4 = 16). Doubled side = 8 cm, so new area = 8 × 8 = 64 cm² (four times bigger)."
+    },
+    {
+      "id": "app-q9",
+      "prompt": "A floor measures 6 m by 4 m. How many 1 m by 1 m square tiles are needed to cover it completely?",
+      "options": ["10", "24", "20", "48"],
+      "correctIndex": 1,
+      "explanation": "Each tile covers 1 m², and the floor area is 6 × 4 = 24 m², so 24 tiles are needed."
+    },
+    {
+      "id": "app-q10",
+      "prompt": "A rectangle has a perimeter of 24 cm and a width of 4 cm. What is its length?",
+      "options": ["8 cm", "16 cm", "20 cm", "12 cm"],
+      "correctIndex": 0,
+      "explanation": "Length + width = 24 ÷ 2 = 12 cm, so length = 12 − 4 = 8 cm."
+    },
+    {
+      "id": "app-q11",
+      "prompt": "Two identical rectangles, each 5 cm by 3 cm, are joined along their 5 cm sides to make one long rectangle. What is the area of the new shape?",
+      "options": ["15 cm²", "16 cm²", "25 cm²", "30 cm²"],
+      "correctIndex": 3,
+      "explanation": "The new rectangle is 10 cm by 3 cm, so area = 10 × 3 = 30 cm² (or 15 + 15 = 30 cm²)."
+    },
+    {
+      "id": "app-q12",
+      "prompt": "A square has an area of 49 cm². What is its perimeter?",
+      "options": ["14 cm", "49 cm", "28 cm", "24 cm"],
+      "correctIndex": 2,
+      "explanation": "Side = 7 cm because 7 × 7 = 49, so perimeter = 4 × 7 = 28 cm."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Factors, Multiples and Primes",
+  "slug": "factors-multiples-and-primes",
+  "revisionSummary": "A factor divides a number exactly, while a multiple is the answer when you multiply a number by 1, 2, 3 and so on. A prime number has exactly two factors: 1 and itself. The HCF is the biggest common factor and the LCM is the smallest common multiple.",
+  "flashcards": [
+    {
+      "id": "fmp-1",
+      "front": "What is a prime number?",
+      "back": "A number with exactly two factors: 1 and itself (e.g. 2, 3, 5, 7, 11)",
+      "tag": "Primes"
+    },
+    {
+      "id": "fmp-2",
+      "front": "What does HCF mean?",
+      "back": "Highest Common Factor — the biggest number that divides both numbers exactly",
+      "tag": "Factors"
+    },
+    {
+      "id": "fmp-3",
+      "front": "How do you find multiples of a number?",
+      "back": "Multiply it by 1, 2, 3, ... — multiples of 4 are 4, 8, 12, 16, ...",
+      "tag": "Multiples"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fmp-q1",
+      "prompt": "Which of these numbers is a prime number?",
+      "options": ["21", "27", "29", "33"],
+      "correctIndex": 2,
+      "explanation": "29 has only two factors, 1 and 29. The others share out: 21 = 3 × 7, 27 = 3 × 9, 33 = 3 × 11."
+    },
+    {
+      "id": "fmp-q2",
+      "prompt": "Which list shows ALL the factors of 12?",
+      "options": ["1, 2, 3, 4, 6, 12", "1, 2, 3, 4, 12", "1, 2, 4, 6, 12", "1, 3, 5, 6, 12"],
+      "correctIndex": 0,
+      "explanation": "The numbers that divide 12 exactly are 1, 2, 3, 4, 6 and 12."
+    },
+    {
+      "id": "fmp-q3",
+      "prompt": "Which list shows the first five multiples of 7?",
+      "options": ["7, 17, 21, 28, 35", "7, 14, 21, 28, 35", "7, 14, 21, 27, 35", "14, 21, 28, 35, 42"],
+      "correctIndex": 1,
+      "explanation": "Multiples of 7 come from 7 × 1, 7 × 2, ... which gives 7, 14, 21, 28, 35."
+    },
+    {
+      "id": "fmp-q4",
+      "prompt": "What is the highest common factor (HCF) of 12 and 18?",
+      "options": ["2", "3", "6", "9"],
+      "correctIndex": 2,
+      "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. The biggest shared factor is 6."
+    },
+    {
+      "id": "fmp-q5",
+      "prompt": "What is the lowest common multiple (LCM) of 4 and 6?",
+      "options": ["2", "12", "24", "10"],
+      "correctIndex": 1,
+      "explanation": "Multiples of 4: 4, 8, 12, ... Multiples of 6: 6, 12, ... The first multiple they share is 12."
+    },
+    {
+      "id": "fmp-q6",
+      "prompt": "Which of these numbers is a multiple of 9?",
+      "options": ["23", "34", "36", "43"],
+      "correctIndex": 2,
+      "explanation": "36 ÷ 9 = 4 exactly, so 36 is a multiple of 9. The others leave remainders."
+    },
+    {
+      "id": "fmp-q7",
+      "prompt": "Which of these is the only even prime number?",
+      "options": ["0", "2", "4", "6"],
+      "correctIndex": 1,
+      "explanation": "2 has only the factors 1 and 2. Every other even number also has 2 as a factor, so none of them is prime."
+    },
+    {
+      "id": "fmp-q8",
+      "prompt": "Which pair of numbers are both factors of 15?",
+      "options": ["3 and 4", "2 and 8", "4 and 6", "3 and 5"],
+      "correctIndex": 3,
+      "explanation": "15 = 3 × 5, so 3 and 5 are factors of 15."
+    },
+    {
+      "id": "fmp-q9",
+      "prompt": "Which list shows the prime factors of 12?",
+      "options": ["2 and 3", "2 and 6", "3 and 4", "2, 3 and 12"],
+      "correctIndex": 0,
+      "explanation": "12 = 2 × 2 × 3, and the distinct prime factors are 2 and 3 (6 and 4 are not prime)."
+    },
+    {
+      "id": "fmp-q10",
+      "prompt": "Which of these numbers is NOT a multiple of 6?",
+      "options": ["18", "24", "30", "34"],
+      "correctIndex": 3,
+      "explanation": "34 ÷ 6 = 5 remainder 4, so 34 is not a multiple of 6. 18, 24 and 30 all divide by 6 exactly."
+    },
+    {
+      "id": "fmp-q11",
+      "prompt": "Which of these numbers is a composite number (not prime)?",
+      "options": ["15", "11", "13", "17"],
+      "correctIndex": 0,
+      "explanation": "15 = 3 × 5 has more than two factors, so it is composite. 11, 13 and 17 are prime."
+    },
+    {
+      "id": "fmp-q12",
+      "prompt": "What is the lowest common multiple (LCM) of 3 and 5?",
+      "options": ["5", "8", "10", "15"],
+      "correctIndex": 3,
+      "explanation": "Multiples of 3: 3, 6, 9, 12, 15, ... Multiples of 5: 5, 10, 15, ... The first shared multiple is 15."
+    }
+  ]
+}

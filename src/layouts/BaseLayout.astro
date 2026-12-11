@@ -1,0 +1,67 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  showAds?: boolean;
+}
+
+const {
+  title,
+  description = 'Quick Guide — Free interactive flashcards and CBT practice for Year 4, 5 & 6 pupils in Nigeria.',
+  showAds = true,
+  landing = false,
+} = Astro.props;
+const isInteractiveRoute = Astro.url.pathname.endsWith('/cards') || Astro.url.pathname.endsWith('/cbt');
+const renderAds = showAds && !isInteractiveRoute;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | Quick Guide</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <slot name="head" />
+  </head>
+  <body class="bg-[#F4FAF6] text-[#0D1F17] min-h-screen flex flex-col antialiased">
+    {landing ? (
+      <main class="flex-1 w-full">
+        <slot />
+      </main>
+    ) : (
+      <>
+        <header class="bg-white/95 backdrop-blur border-b border-emerald-100 sticky top-0 z-30">
+          <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center">
+              <img src="/logo.svg" alt="Quick Guide." class="h-9 w-auto" />
+            </a>
+            <nav class="flex items-center gap-5 text-sm font-semibold text-slate-600">
+              <a href="/mock-exam/ncee" class="hover:text-[#009933] transition">Mock Exam</a>
+              <a href="/review-queue" class="hover:text-[#009933] transition">Review Queue</a>
+              <a href="/progress" class="px-3.5 py-1.5 rounded-full bg-[#009933] text-white hover:bg-[#007A29] transition">Report</a>
+            </nav>
+          </div>
+        </header>
+
+        <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8">
+          <slot />
+          {renderAds && (
+            <aside aria-label="Advertisement" class="mt-10 p-4 rounded-xl border border-dashed border-slate-300 bg-slate-100 text-center text-xs text-slate-400">
+              AdSense Slot (Static Content Pages Only — Hidden on /cards &amp; /cbt)
+            </aside>
+          )}
+        </main>
+      </>
+    )}
+
+    <footer class="bg-brand-forest text-emerald-100/70 py-8 text-center text-xs">
+      <div class="max-w-5xl mx-auto px-4 flex flex-col items-center gap-3">
+        <img src="/logo-dark.svg" alt="Quick Guide." class="h-8 w-auto" />
+        <div>Year 4–6 Common Entrance Revision • Built for Pupils, Parents &amp; Teachers</div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MockExamSimulator from '../../components/islands/MockExamSimulator';
+
+const allTopics = await getCollection('topics');
+const paper1Questions = allTopics
+  .filter((t) => t.data.paper === 'paper-1')
+  .flatMap((t) => t.data.questions);
+const paper2Questions = allTopics
+  .filter((t) => t.data.paper === 'paper-2')
+  .flatMap((t) => t.data.questions);
+---
+<BaseLayout title="NCEE Mock Exam">
+  <div class="mb-6">
+    <a href="/" class="text-sm font-semibold text-[#009933] hover:underline">← Back to Dashboard</a>
+  </div>
+  <h1 class="text-3xl font-extrabold text-slate-900 mb-2 text-center">NCEE Mock Exam Simulator</h1>
+  <p class="text-slate-600 text-center mb-8">
+    Practice with pooled Paper I and Paper II questions across Year 4–6.
+  </p>
+  <MockExamSimulator
+    client:load
+    paper1Questions={paper1Questions}
+    paper2Questions={paper2Questions}
+  />
+</BaseLayout>

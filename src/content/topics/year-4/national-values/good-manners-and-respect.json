@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Good Manners and Respect",
+  "slug": "good-manners-and-respect",
+  "revisionSummary": "Good manners are polite ways of behaving, like greeting elders and using the magic words: please, thank you, sorry, and excuse me. Respect means honouring elders, listening to them, and being kind to everyone.",
+  "flashcards": [
+    {
+      "id": "gmr-1",
+      "front": "What are the magic words of politeness?",
+      "back": "Please, thank you, sorry, and excuse me.",
+      "tag": "Manners"
+    },
+    {
+      "id": "gmr-2",
+      "front": "How do girls and boys greet elders among the Yoruba?",
+      "back": "Girls kneel down to greet, and boys prostrate (lie flat on the ground).",
+      "tag": "Respect"
+    },
+    {
+      "id": "gmr-3",
+      "front": "How should you receive something from an elder?",
+      "back": "With both hands or the right hand, and say 'thank you'. Receiving with the left hand is considered rude.",
+      "tag": "Manners"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gmr-q1",
+      "prompt": "Which word do you use when asking for something politely?",
+      "options": ["Please", "Give me that", "I want it now", "You must give me"],
+      "correctIndex": 0,
+      "explanation": "Saying 'please' makes a request polite. We never demand things rudely from other people."
+    },
+    {
+      "id": "gmr-q2",
+      "prompt": "If you accidentally step on your classmate's foot, what should you say?",
+      "options": ["Say nothing", "Sorry", "Thank you", "You did it too"],
+      "correctIndex": 1,
+      "explanation": "Saying 'sorry' shows that you feel bad about hurting someone, and it calms the person down."
+    },
+    {
+      "id": "gmr-q3",
+      "prompt": "Among the Yoruba, how does a boy greet an elder?",
+      "options": ["He waves at the elder", "He claps his hands from a distance", "He prostrates (lies flat on the ground)", "He shouts from far away"],
+      "correctIndex": 2,
+      "explanation": "A Yoruba boy prostrates (called 'dobale') when greeting an elder, while a girl kneels down. Both show respect."
+    },
+    {
+      "id": "gmr-q4",
+      "prompt": "What is the polite way to interrupt a conversation?",
+      "options": ["Shout loudly", "Pull the person's cloth", "Start talking louder than them", "Say 'Excuse me'"],
+      "correctIndex": 3,
+      "explanation": "'Excuse me' politely gets someone's attention before you speak, especially when they are already talking."
+    },
+    {
+      "id": "gmr-q5",
+      "prompt": "When you meet an elder, what is the respectful thing to do?",
+      "options": ["Greet the elder first", "Wait for the elder to greet you", "Walk past quietly", "Turn your face away"],
+      "correctIndex": 0,
+      "explanation": "It is good manners to greet elders first whenever you meet them. Greeting shows respect and good upbringing."
+    },
+    {
+      "id": "gmr-q6",
+      "prompt": "Words like 'please', 'thank you', and 'sorry' are called ___?",
+      "options": ["Hard words", "Magic words", "Long words", "New words"],
+      "correctIndex": 1,
+      "explanation": "They are called magic words because they open doors of kindness, just like magic. Polite children use them every day."
+    },
+    {
+      "id": "gmr-q7",
+      "prompt": "When receiving a gift, how should you take it?",
+      "options": ["With your left hand only", "With your back turned", "With both hands or your right hand", "With your eyes closed"],
+      "correctIndex": 2,
+      "explanation": "Receiving things with both hands, or with the right hand, shows respect. Using only the left hand is considered rude in Nigerian culture."
+    },
+    {
+      "id": "gmr-q8",
+      "prompt": "You did not hear what your teacher said. What should you politely say?",
+      "options": ["'What!'", "'Repeat it now'", "Nothing at all", "'Pardon me, Ma/Sir'"],
+      "correctIndex": 3,
+      "explanation": "'Pardon me' (or 'Please, can you repeat that?') politely asks someone to say it again. Shouting 'What!' is rude."
+    },
+    {
+      "id": "gmr-q9",
+      "prompt": "Which of these is a good table manner?",
+      "options": ["Talking with your mouth full", "Eating with dirty hands", "Washing your hands before eating", "Fighting over food"],
+      "correctIndex": 0,
+      "explanation": "Washing your hands before eating keeps you healthy and is good manners. Never talk with food in your mouth."
+    },
+    {
+      "id": "gmr-q10",
+      "prompt": "While your teacher or an elder is talking, you should ___?",
+      "options": ["Interrupt quickly", "Listen attentively without interrupting", "Walk away", "Laugh at them"],
+      "correctIndex": 1,
+      "explanation": "Listening quietly without interrupting shows respect. Wait for them to finish before you speak."
+    },
+    {
+      "id": "gmr-q11",
+      "prompt": "What is the polite way to address your teacher?",
+      "options": ["Hey, you", "By calling 'Ma' or 'Sir'", "By their first name only", "By whistling at them"],
+      "correctIndex": 2,
+      "explanation": "We address elders and teachers with 'Ma' or 'Sir'. Calling elders by their first names or whistling at them is disrespectful."
+    },
+    {
+      "id": "gmr-q12",
+      "prompt": "A visitor comes to your home. What is the good-manner thing to do?",
+      "options": ["Hide from the visitor", "Frown at the visitor", "Collect a gift and run away", "Greet the visitor warmly and welcome them"],
+      "correctIndex": 3,
+      "explanation": "Nigerians welcome visitors warmly with a greeting, a seat, and sometimes water. Welcoming guests is a sign of good manners."
+    }
+  ]
+}

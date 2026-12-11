@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Data Tables and Averages",
+  "slug": "data-tables-and-averages",
+  "revisionSummary": "NCEE data questions give a table with one missing entry plus a clue like the average or the total. Remember: average × number of entries = total. Use the total to find the missing value, and range = biggest − smallest.",
+  "flashcards": [
+    {
+      "id": "dt-1",
+      "front": "How do you find the total from an average?",
+      "back": "Total = average × number of entries. An average of 70 over 4 scores means the total is 280.",
+      "tag": "Basics"
+    },
+    {
+      "id": "dt-2",
+      "front": "How do you find a missing score when you know the total?",
+      "back": "Add the known scores, then subtract from the total: 280 − 210 = 70.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "dt-3",
+      "front": "What is the range of a set of numbers?",
+      "back": "Biggest minus smallest: for scores 60, 70, 70, 80 the range is 80 − 60 = 20.",
+      "tag": "Basics"
+    }
+  ],
+  "questions": [
+    {
+      "id": "dt-q1",
+      "prompt": "The table shows Ali 70, Bola 60, Chika 80, Dele ?. The average of the four scores is 70. What is Dele's score?",
+      "options": ["60", "70", "75", "80"],
+      "correctIndex": 1,
+      "explanation": "Total = 70 × 4 = 280. The known scores add to 70 + 60 + 80 = 210, so Dele scored 280 − 210 = 70."
+    },
+    {
+      "id": "dt-q2",
+      "prompt": "In the same table, Dele scored 70 (Ali 70, Bola 60, Chika 80). What is the range of the four scores?",
+      "options": ["10", "15", "20", "25"],
+      "correctIndex": 2,
+      "explanation": "Range = biggest − smallest = 80 − 60 = 20."
+    },
+    {
+      "id": "dt-q3",
+      "prompt": "What is the average of 5, 10, 15 and 20?",
+      "options": ["10", "11.5", "12.5", "13"],
+      "correctIndex": 2,
+      "explanation": "Add them: 5 + 10 + 15 + 20 = 50. Divide by 4: 50 ÷ 4 = 12.5."
+    },
+    {
+      "id": "dt-q4",
+      "prompt": "A fruit table shows: Mon 20, Tue 25, Wed 30, Thu ?, Fri 25. The total for the five days is 150. How many fruits were sold on Thursday?",
+      "options": ["40", "45", "50", "55"],
+      "correctIndex": 2,
+      "explanation": "Known days: 20 + 25 + 30 + 25 = 100, so Thursday = 150 − 100 = 50."
+    }
+  ]
+}

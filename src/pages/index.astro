@@ -1,0 +1,123 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HomeDashboard from '../components/islands/HomeDashboard';
+
+const allTopics = await getCollection('topics');
+const topicSummaries = allTopics.map((t) => ({
+  grade: t.data.grade,
+  subject: t.data.subject,
+  slug: t.data.slug,
+  title: t.data.title,
+  cardCount: t.data.flashcards.length,
+  questionCount: t.data.questions.length,
+}));
+const totalTopics = allTopics.length;
+const totalQuestions = allTopics.reduce((n, t) => n + t.data.questions.length, 0);
+const totalCards = allTopics.reduce((n, t) => n + t.data.flashcards.length, 0);
+---
+<BaseLayout title="Home" landing>
+  <!-- ============ HERO: full-bleed, nav overlaid ============ -->
+  <section class="relative w-full bg-gradient-to-br from-[#007A29] via-[#009933] to-[#00B140] text-white overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-white/5" aria-hidden="true"></div>
+    <div class="absolute top-40 -left-32 w-80 h-80 rounded-full bg-black/5" aria-hidden="true"></div>
+    <div class="absolute -bottom-40 right-1/3 w-96 h-96 rounded-full bg-white/5" aria-hidden="true"></div>
+
+    <nav class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center">
+        <img src="/logo-dark.svg" alt="Quick Guide." class="h-9 w-auto" />
+      </a>
+      <div class="flex items-center gap-5 text-sm font-semibold text-emerald-50">
+        <a href="/mock-exam/ncee" class="hidden sm:inline hover:text-white transition">Mock Exam</a>
+        <a href="/review-queue" class="hidden sm:inline hover:text-white transition">Review Queue</a>
+        <a href="/progress" class="px-4 py-1.5 rounded-full bg-white text-[#007A29] hover:bg-emerald-50 transition">Report</a>
+      </div>
+    </nav>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-emerald-50 text-xs font-bold uppercase tracking-wider mb-4">
+        Year 4 • Year 5 • Year 6
+      </span>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1] mb-4 max-w-3xl">
+        Pass the Common Entrance with confidence.
+      </h1>
+      <p class="text-emerald-50/90 text-lg sm:text-xl max-w-2xl mb-8">
+        Free interactive flashcards and timed CBT practice, built around the Nigerian NCEE syllabus. Study, get quizzed, earn your badges.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#subjects" class="px-6 py-3.5 rounded-xl bg-white text-[#007A29] font-extrabold hover:bg-emerald-50 transition shadow-lg shadow-black/10">
+          Start Learning ↓
+        </a>
+        <a href="/mock-exam/ncee" class="px-6 py-3.5 rounded-xl border-2 border-white/40 text-white font-extrabold hover:bg-white/10 transition">
+          Take the Mock Exam
+        </a>
+      </div>
+      <p class="mt-6 text-emerald-100/80 text-sm">
+        {totalQuestions} exam-style questions • {totalCards} flashcards • Free forever, no sign-up.
+      </p>
+    </div>
+
+    <div class="relative z-10 border-t border-white/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 grid grid-cols-3 gap-4 text-center">
+        <div>
+          <div class="text-xl sm:text-2xl font-extrabold">6</div>
+          <div class="text-xs sm:text-sm text-emerald-100/80 font-semibold">NCEE Subjects</div>
+        </div>
+        <div>
+          <div class="text-xl sm:text-2xl font-extrabold">{totalTopics}</div>
+          <div class="text-xs sm:text-sm text-emerald-100/80 font-semibold">Topics</div>
+        </div>
+        <div>
+          <div class="text-xl sm:text-2xl font-extrabold">{totalQuestions}</div>
+          <div class="text-xs sm:text-sm text-emerald-100/80 font-semibold">Practice Questions</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <HomeDashboard client:load topics={topicSummaries} />
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="w-full bg-white border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+      <p class="eyebrow-tag mb-2">How it works</p>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-10">Pick a class. Study. Get quizzed.</h2>
+      <div class="grid sm:grid-cols-3 gap-8">
+        <div>
+          <div class="text-5xl font-extrabold text-[#009933]/20 mb-3">01</div>
+          <h3 class="font-bold text-slate-900 mb-2">Choose your class and subject.</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Year 4, 5 or 6 — then any of the six NCEE subjects, organised by school term.
+          </p>
+        </div>
+        <div>
+          <div class="text-5xl font-extrabold text-[#009933]/20 mb-3">02</div>
+          <h3 class="font-bold text-slate-900 mb-2">Study the flashcards.</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Flip, rate yourself honestly, and the deck keeps bringing back the ones you are still learning.
+          </p>
+        </div>
+        <div>
+          <div class="text-5xl font-extrabold text-[#009933]/20 mb-3">03</div>
+          <h3 class="font-bold text-slate-900 mb-2">Take the CBT quiz.</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Practice mode gives instant explanations; exam mode runs on a real countdown, just like the NCEE.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="w-full bg-[#009933] text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 text-center">
+      <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">Your NCEE prep starts today.</h2>
+      <p class="text-emerald-50/90 mb-8 max-w-xl mx-auto">
+        No sign-up, no data, no cost. Your progress is saved right on your device.
+      </p>
+      <a href="#subjects" class="inline-block px-8 py-4 rounded-xl bg-white text-[#007A29] font-extrabold hover:bg-emerald-50 transition">
+        Start Learning ↓
+      </a>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Technology in Everyday Life",
+  "slug": "technology-in-everyday-life",
+  "revisionSummary": "Technology is the use of knowledge, tools and machines to solve problems and make work easier — from simple machines like the wheelbarrow and inclined plane to modern devices like phones, computers and aeroplanes. Technology helps farming, health care and communication, but it can also cause pollution and loss of jobs.",
+  "flashcards": [
+    {
+      "id": "tie-1",
+      "front": "What is technology?",
+      "back": "Technology is the use of knowledge, tools and machines to solve problems and make work easier.",
+      "tag": "Technology"
+    },
+    {
+      "id": "tie-2",
+      "front": "Give three examples of simple machines.",
+      "back": "Lever (wheelbarrow, cutlass, seesaw), inclined plane (ramp), pulley (drawing water from a well), screw, and wheel and axle.",
+      "tag": "Simple Machines"
+    },
+    {
+      "id": "tie-3",
+      "front": "Give two benefits and one disadvantage of modern technology.",
+      "back": "Benefits: faster communication (phones, internet) and easier work (tractors, machines). Disadvantage: pollution, and machines may replace human workers.",
+      "tag": "Technology & Society"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tie-q1",
+      "prompt": "Technology is the use of knowledge and tools to ___.",
+      "options": ["Solve problems and make work easier", "Waste time", "Make people lazy only", "Spoil things"],
+      "correctIndex": 0,
+      "explanation": "Technology uses what we know to build tools and machines that solve problems and make work faster and easier."
+    },
+    {
+      "id": "tie-q2",
+      "prompt": "Which of these is a product of technology used for communication?",
+      "options": ["Cutlass", "Mobile phone", "Broom", "Bucket"],
+      "correctIndex": 1,
+      "explanation": "A mobile phone sends voices, messages and pictures over long distances, making communication easy."
+    },
+    {
+      "id": "tie-q3",
+      "prompt": "Which machine makes farming easier and faster than using a hoe alone?",
+      "options": ["Hoe", "Cutlass", "Tractor", "Basket"],
+      "correctIndex": 2,
+      "explanation": "A tractor can plough large farms quickly, doing work that would take many people days with hoes."
+    },
+    {
+      "id": "tie-q4",
+      "prompt": "Which of these is an information and communication technology (ICT) device?",
+      "options": ["Mortar", "Wheelbarrow", "Funnel", "Computer"],
+      "correctIndex": 3,
+      "explanation": "A computer stores, processes and sends information, so it is an ICT device."
+    },
+    {
+      "id": "tie-q5",
+      "prompt": "A sloping wooden plank used to roll a drum into a lorry is an example of a ___.",
+      "options": ["Screw", "Inclined plane", "Pulley", "Lever"],
+      "correctIndex": 1,
+      "explanation": "An inclined plane is a sloping surface that makes it easier to move heavy loads up or down."
+    },
+    {
+      "id": "tie-q6",
+      "prompt": "A wheelbarrow used by masons and farmers is an example of a ___.",
+      "options": ["Complex computer", "Weather instrument", "Simple machine (lever and wheel)", "Living thing"],
+      "correctIndex": 2,
+      "explanation": "A wheelbarrow is a simple machine — a lever with a wheel and axle — that helps us carry heavy loads."
+    },
+    {
+      "id": "tie-q7",
+      "prompt": "Which of these uses solar technology?",
+      "options": ["Solar lantern", "Kerosene lamp", "Firewood", "Candle"],
+      "correctIndex": 0,
+      "explanation": "A solar lantern charges with energy from sunlight during the day and gives light at night without kerosene."
+    },
+    {
+      "id": "tie-q8",
+      "prompt": "Modern technology has improved health care through ___.",
+      "options": ["More sickness", "Bigger mosquitoes", "Dirty water", "X-ray machines and laboratory tests"],
+      "correctIndex": 3,
+      "explanation": "Machines like X-rays, thermometers and laboratory testers help doctors find and treat diseases early."
+    },
+    {
+      "id": "tie-q9",
+      "prompt": "Which of these is a DISADVANTAGE of modern technology?",
+      "options": ["It makes work easier", "It can cause pollution, and machines may replace workers", "It saves time", "It helps communication"],
+      "correctIndex": 1,
+      "explanation": "Machines release smoke that pollutes the air, and when machines do people's work some workers lose their jobs."
+    },
+    {
+      "id": "tie-q10",
+      "prompt": "The internet is used mainly for ___.",
+      "options": ["Cooking rice", "Sweeping the floor", "Sending and receiving information all over the world", "Fetching water"],
+      "correctIndex": 2,
+      "explanation": "The internet connects computers and phones worldwide, so people can send messages, learn and do business quickly."
+    },
+    {
+      "id": "tie-q11",
+      "prompt": "Which of these is the OLDEST form of technology?",
+      "options": ["Stone tools like hoes and cutlasses", "Mobile phone", "Computer", "Drone"],
+      "correctIndex": 0,
+      "explanation": "Early humans made simple stone tools first; phones, computers and drones came much later."
+    },
+    {
+      "id": "tie-q12",
+      "prompt": "Which means of transport is a product of MODERN technology?",
+      "options": ["Trekking", "Donkey", "Traditional canoe", "Aeroplane"],
+      "correctIndex": 3,
+      "explanation": "An aeroplane, built with engines and advanced machines, carries people and goods across countries in hours."
+    }
+  ]
+}

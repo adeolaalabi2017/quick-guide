@@ -1,0 +1,59 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Number Analogies",
+  "slug": "number-analogies",
+  "revisionSummary": "A number analogy gives a complete pair, like '3 is to 9', and asks you to complete a second pair the same way. In NCEE Quantitative Aptitude, find the rule in the first pair (multiply, add, or square), then apply the same rule to the second pair.",
+  "flashcards": [
+    {
+      "id": "na-1",
+      "front": "What does '3 is to 9 as 5 is to ?' ask?",
+      "back": "Find how 3 becomes 9 (×3), then apply the same rule to 5: 5 × 3 = 15.",
+      "tag": "Basics"
+    },
+    {
+      "id": "na-2",
+      "front": "Which rules should you test first?",
+      "back": "Multiply (×2, ×3), add a fixed number (+3, +6), and square (n × n). Check the rule works on the first pair before applying it.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "na-3",
+      "front": "What if subtracting works on the first pair?",
+      "back": "Subtract the same amount from the second number, e.g. '10 is to 7' (−3), so '14 is to 11'.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "na-q1",
+      "prompt": "3 is to 9 as 5 is to ?",
+      "options": ["12", "14", "15", "18"],
+      "correctIndex": 2,
+      "explanation": "3 × 3 = 9, so apply the same rule: 5 × 3 = 15."
+    },
+    {
+      "id": "na-q2",
+      "prompt": "4 is to 16 as 7 is to ?",
+      "options": ["21", "28", "35", "49"],
+      "correctIndex": 3,
+      "explanation": "4 × 4 = 16 (the rule is 'square it'), so 7 × 7 = 49."
+    },
+    {
+      "id": "na-q3",
+      "prompt": "10 is to 7 as 14 is to ?",
+      "options": ["10", "11", "12", "17"],
+      "correctIndex": 1,
+      "explanation": "10 − 3 = 7, so the rule is 'subtract 3': 14 − 3 = 11."
+    },
+    {
+      "id": "na-q4",
+      "prompt": "6 is to 12 as 8 is to ?",
+      "options": ["14", "16", "18", "20"],
+      "correctIndex": 1,
+      "explanation": "6 × 2 = 12, so 8 × 2 = 16."
+    }
+  ]
+}

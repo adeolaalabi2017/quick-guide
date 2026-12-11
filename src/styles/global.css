@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-emerald: #16A34A;
+  --color-brand-emeraldDark: #15803D;
+  --color-brand-forest: #0B2117;
+  --color-brand-forestCard: #122E22;
+  --color-brand-mint: #E8F3EC;
+  --color-brand-mintLight: #F3F9F5;
+  --color-brand-neon: #4ADE80;
+  --color-brand-ink: #0A1912;
+  --color-brand-muted: #4B6356;
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    color: #0A1912;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-brand-emerald px-5 py-3 text-sm font-extrabold text-white border-b-4 border-brand-emeraldDark transition-all hover:bg-brand-emeraldDark active:border-b-0 active:translate-y-0.5;
+  }
+
+  .eyebrow-tag {
+    @apply text-[11px] font-extrabold uppercase tracking-widest text-brand-emerald;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}

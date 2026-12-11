@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nceeprep.ng/sitemap-index.xml

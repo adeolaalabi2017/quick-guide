@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Shapes and Patterns",
+  "slug": "shapes-and-patterns",
+  "revisionSummary": "Shape and pattern puzzles repeat or grow in a regular way. Find the part that repeats (or how the pattern grows each step), then continue it to find what comes next.",
+  "flashcards": [
+    {
+      "id": "sap-1",
+      "front": "How do you find what comes next in a repeating pattern?",
+      "back": "Find the block of items that repeats, then count how far you are into the next repeat of that block.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sap-2",
+      "front": "How do you solve a growing stick or tile pattern?",
+      "back": "Find how many are added each time the pattern grows, then keep adding that amount for each new step.",
+      "tag": "Patterns"
+    },
+    {
+      "id": "sap-3",
+      "front": "How do you count sides and corners of shapes?",
+      "back": "Triangle = 3 sides, square and rectangle = 4, pentagon = 5, hexagon = 6. Corners match the number of sides.",
+      "tag": "Shapes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sap-q1",
+      "prompt": "A pattern of shapes goes: triangle, square, triangle, square, triangle, ___. What comes next?",
+      "options": ["triangle", "square", "circle", "rectangle"],
+      "correctIndex": 1,
+      "explanation": "The pattern repeats every 2 shapes: triangle, square. After a triangle comes a square."
+    },
+    {
+      "id": "sap-q2",
+      "prompt": "Beads on a string follow the pattern: red, red, blue, red, red, blue, red, red, ___. What colour comes next?",
+      "options": ["red", "green", "white", "blue"],
+      "correctIndex": 3,
+      "explanation": "The pattern repeats every 3 beads: red, red, blue. After two reds comes a blue bead."
+    },
+    {
+      "id": "sap-q3",
+      "prompt": "A pattern goes: circle, star, star, circle, star, star, circle, ___. What comes next?",
+      "options": ["star", "circle", "triangle", "square"],
+      "correctIndex": 0,
+      "explanation": "The pattern repeats every 3 shapes: circle, star, star. After a circle come two stars, so the next shape is a star."
+    },
+    {
+      "id": "sap-q4",
+      "prompt": "A triangle has 3 sides, a square has 4 sides and a pentagon has 5 sides. How many sides does a hexagon have?",
+      "options": ["5", "7", "6", "8"],
+      "correctIndex": 2,
+      "explanation": "The pattern adds one side each time: 3, 4, 5, so the next shape has 6 sides. A hexagon has 6 sides."
+    },
+    {
+      "id": "sap-q5",
+      "prompt": "A growing pattern of squares in a row: 1 square uses 4 sticks, 2 joined squares use 7 sticks, 3 joined squares use 10 sticks. How many sticks do 4 joined squares use?",
+      "options": ["12", "13", "16", "14"],
+      "correctIndex": 1,
+      "explanation": "Each new square adds 3 sticks (it shares one side). 10 + 3 = 13 sticks."
+    },
+    {
+      "id": "sap-q6",
+      "prompt": "How many corners does a rectangle have?",
+      "options": ["4", "3", "5", "6"],
+      "correctIndex": 0,
+      "explanation": "A rectangle has 4 sides and 4 corners."
+    },
+    {
+      "id": "sap-q7",
+      "prompt": "Rows of dots follow the pattern: 1, 3, 5, 7 dots (2 more dots each time). How many dots are in the next row?",
+      "options": ["8", "10", "11", "9"],
+      "correctIndex": 3,
+      "explanation": "The pattern adds 2 dots each time, so 7 + 2 = 9 dots."
+    },
+    {
+      "id": "sap-q8",
+      "prompt": "Ngozi's tile pattern repeats: yellow, yellow, green, yellow, yellow, green, yellow, yellow, ___. What comes next?",
+      "options": ["yellow", "blue", "green", "white"],
+      "correctIndex": 2,
+      "explanation": "The pattern repeats every 3 tiles: yellow, yellow, green. After two yellows comes a green tile."
+    },
+    {
+      "id": "sap-q9",
+      "prompt": "A matchstick triangle pattern: 1 triangle uses 3 sticks, 2 triangles in a row use 5 sticks, 3 in a row use 7 sticks. How many sticks do 5 triangles in a row use?",
+      "options": ["9", "11", "15", "13"],
+      "correctIndex": 1,
+      "explanation": "Each extra triangle adds 2 sticks. 3 triangles use 7, so 4 use 9 and 5 use 7 + 4 = 11 sticks."
+    },
+    {
+      "id": "sap-q10",
+      "prompt": "Which of these shapes has no straight sides?",
+      "options": ["circle", "square", "triangle", "rectangle"],
+      "correctIndex": 0,
+      "explanation": "A circle is one smooth round curve with no straight sides or corners."
+    },
+    {
+      "id": "sap-q11",
+      "prompt": "A wall pattern repeats every 3 tiles: blue, white, red, blue, white, red, and so on. If the first tile is blue, what is the 10th tile?",
+      "options": ["white", "red", "green", "blue"],
+      "correctIndex": 3,
+      "explanation": "The pattern repeats every 3 tiles: positions 1, 4, 7, 10 are all blue. So the 10th tile is blue."
+    },
+    {
+      "id": "sap-q12",
+      "prompt": "A size pattern goes: small, medium, large, small, medium, ___. What comes next?",
+      "options": ["small", "medium", "large", "extra large"],
+      "correctIndex": 2,
+      "explanation": "The pattern repeats every 3 sizes: small, medium, large. After medium comes large."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Ratio and Proportion",
+  "slug": "ratio-and-proportion",
+  "revisionSummary": "A ratio compares two or more quantities. To share an amount in a ratio, add the parts, divide the amount by the total parts to find one part, then multiply. Ratios can be simplified by dividing both sides by the same number.",
+  "flashcards": [
+    {
+      "id": "rp-1",
+      "front": "How do you share an amount in the ratio a : b?",
+      "back": "Add a + b to get total parts, divide the amount by the total, then multiply each side by its part",
+      "tag": "Ratio"
+    },
+    {
+      "id": "rp-2",
+      "front": "Simplify the ratio 6 : 9",
+      "back": "2 : 3 (divide both sides by 3)",
+      "tag": "Ratio"
+    },
+    {
+      "id": "rp-3",
+      "front": "What is direct proportion?",
+      "back": "As one quantity increases, the other increases in the same ratio",
+      "tag": "Proportion"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rp-q1",
+      "prompt": "Ada and Emeka share ₦600 in the ratio 2 : 3. How much does Ada receive?",
+      "options": ["₦200", "₦240", "₦300", "₦360"],
+      "correctIndex": 1,
+      "explanation": "Total parts = 2 + 3 = 5. One part = ₦600 ÷ 5 = ₦120, so Ada gets 2 × ₦120 = ₦240."
+    },
+    {
+      "id": "rp-q2",
+      "prompt": "Simplify the ratio 12 : 18 to its simplest form.",
+      "options": ["2 : 3", "3 : 2", "4 : 6", "6 : 9"],
+      "correctIndex": 0,
+      "explanation": "Divide both sides by 6: 12 ÷ 6 = 2 and 18 ÷ 6 = 3, giving 2 : 3."
+    },
+    {
+      "id": "rp-q3",
+      "prompt": "A jollof rice recipe uses 2 cups of rice for every 3 cups of beans. If Ngozi uses 8 cups of rice, how many cups of beans does she need?",
+      "options": ["10 cups", "12 cups", "14 cups", "16 cups"],
+      "correctIndex": 1,
+      "explanation": "8 cups is 4 times 2 cups, so she needs 4 × 3 = 12 cups of beans."
+    },
+    {
+      "id": "rp-q4",
+      "prompt": "The ratio of boys to girls in a class is 3 : 2. There are 15 boys. How many girls are there?",
+      "options": ["8", "10", "12", "25"],
+      "correctIndex": 1,
+      "explanation": "15 boys = 3 parts, so one part = 15 ÷ 3 = 5. Girls = 2 × 5 = 10."
+    },
+    {
+      "id": "rp-q5",
+      "prompt": "Tunde and Bisi share 45 sweets in the ratio 4 : 5. How many sweets does Bisi get?",
+      "options": ["20", "45", "25", "36"],
+      "correctIndex": 2,
+      "explanation": "Total parts = 4 + 5 = 9. One part = 45 ÷ 9 = 5, so Bisi gets 5 × 5 = 25 sweets."
+    },
+    {
+      "id": "rp-q6",
+      "prompt": "Which ratio is equivalent to 4 : 6?",
+      "options": ["2 : 3", "3 : 4", "4 : 8", "6 : 4"],
+      "correctIndex": 0,
+      "explanation": "Divide both sides of 4 : 6 by 2 to get 2 : 3."
+    },
+    {
+      "id": "rp-q7",
+      "prompt": "A painter mixes 1 part paint to 4 parts water. How much water is needed for 5 litres of paint?",
+      "options": ["5 litres", "10 litres", "20 litres", "25 litres"],
+      "correctIndex": 2,
+      "explanation": "The water is 4 times the paint: 5 × 4 = 20 litres."
+    },
+    {
+      "id": "rp-q8",
+      "prompt": "In a class of 40 pupils, the ratio of girls to boys is 3 : 5. How many boys are in the class?",
+      "options": ["15", "20", "25", "24"],
+      "correctIndex": 2,
+      "explanation": "Total parts = 3 + 5 = 8. One part = 40 ÷ 8 = 5, so boys = 5 × 5 = 25."
+    },
+    {
+      "id": "rp-q9",
+      "prompt": "Simplify the ratio 15 : 25.",
+      "options": ["3 : 5", "5 : 3", "15 : 5", "1 : 2"],
+      "correctIndex": 0,
+      "explanation": "Divide both sides by 5: 15 ÷ 5 = 3 and 25 ÷ 5 = 5, giving 3 : 5."
+    },
+    {
+      "id": "rp-q10",
+      "prompt": "₦1,200 is shared among Chidi, Musa and Aisha in the ratio 1 : 2 : 3. What is the largest share?",
+      "options": ["₦200", "₦300", "₦400", "₦600"],
+      "correctIndex": 3,
+      "explanation": "Total parts = 6. One part = ₦1,200 ÷ 6 = ₦200, so the largest share is 3 × ₦200 = ₦600."
+    },
+    {
+      "id": "rp-q11",
+      "prompt": "On a farm, the ratio of goats to sheep is 5 : 3. There are 35 goats. How many sheep are there?",
+      "options": ["12", "15", "18", "21"],
+      "correctIndex": 3,
+      "explanation": "35 goats = 5 parts, so one part = 35 ÷ 5 = 7. Sheep = 3 × 7 = 21."
+    },
+    {
+      "id": "rp-q12",
+      "prompt": "Musa and Aisha share ₦800 in the ratio 3 : 5. How much does Aisha receive?",
+      "options": ["₦200", "₦300", "₦400", "₦500"],
+      "correctIndex": 3,
+      "explanation": "Total parts = 8. One part = ₦800 ÷ 8 = ₦100, so Aisha gets 5 × ₦100 = ₦500."
+    }
+  ]
+}

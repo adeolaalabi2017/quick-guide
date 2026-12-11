@@ -1,0 +1,31 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Circle Number Puzzles",
+  "slug": "circle-number-puzzles",
+  "revisionSummary": "Circle number puzzles relate outer numbers to a center number using consistent arithmetic operations.",
+  "flashcards": [
+    {
+      "id": "cnp-1",
+      "front": "How do you check your rule in a circle number puzzle?",
+      "back": "Verify that the exact same rule works on every sample circle before applying it to the question.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cnp-q1",
+      "prompt": "Rule: Center = (Top + Bottom) × 2. If Top = 6 and Bottom = 4, what is Center?",
+      "options": ["10", "16", "20", "24"],
+      "correctIndex": 2,
+      "explanation": "(6 + 4) × 2 = 10 × 2 = 20.",
+      "diagram": {
+        "type": "svg",
+        "alt": "Circle with 6 at top, 4 at bottom, and ? in center",
+        "svgInline": "<svg viewBox='0 0 140 140' class='w-32 h-32'><circle cx='70' cy='70' r='55' fill='#fff1f2' stroke='#e11d48' stroke-width='2.5'/><text x='65' y='36' font-size='15' fill='#1e293b'>6</text><text x='65' y='76' font-size='18' font-weight='bold' fill='#be123c'>?</text><text x='65' y='114' font-size='15' fill='#1e293b'>4</text></svg>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import CBTPlayer from '../../../../components/islands/CBTPlayer';
+
+export async function getStaticPaths() {
+  const topics = await getCollection('topics');
+  return topics.map((t) => ({
+    params: {
+      grade: t.data.grade,
+      subject: t.data.subject,
+      topic: t.data.slug,
+    },
+    props: { topic: t.data },
+  }));
+}
+
+const { topic } = Astro.props;
+const topicKey = `${topic.grade}/${topic.subject}/${topic.slug}`;
+---
+<BaseLayout title={`${topic.title} CBT`}>
+  <div class="mb-6 flex items-center justify-between">
+    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}`} class="text-sm font-semibold text-[#009933] hover:underline">
+      ← Topic Notes
+    </a>
+    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}/cards`} class="text-sm font-semibold text-[#009933] hover:underline">
+      Switch to Flashcards →
+    </a>
+  </div>
+
+  <CBTPlayer client:load topicKey={topicKey} topicTitle={topic.title} questions={topic.questions} />
+</BaseLayout>

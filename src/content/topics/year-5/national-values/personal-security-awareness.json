@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Personal Security Awareness",
+  "slug": "personal-security-awareness",
+  "revisionSummary": "Personal security means protecting yourself from danger: never accept gifts or rides from strangers, walk in groups, keep personal information private, and always tell a trusted adult when something feels wrong.",
+  "flashcards": [
+    {
+      "id": "psa-1",
+      "front": "What should you do if a stranger offers you a ride or a gift?",
+      "back": "Say NO firmly, move away quickly, and report the stranger to a trusted adult.",
+      "tag": "Security"
+    },
+    {
+      "id": "psa-2",
+      "front": "Why should you memorise your parents' phone numbers?",
+      "back": "So you can call them, or a trusted adult, when you are lost or in danger.",
+      "tag": "Security"
+    },
+    {
+      "id": "psa-3",
+      "front": "What is a family 'code word'?",
+      "back": "A secret word agreed with your parents, used to confirm that a message or messenger really comes from them.",
+      "tag": "Security"
+    }
+  ],
+  "questions": [
+    {
+      "id": "psa-q1",
+      "prompt": "A stranger asks you to show him the way in a lonely place. You should ___?",
+      "options": ["Follow him alone", "Say no and move to a safe, busy place", "Take his sweets first", "Keep it secret from your parents"],
+      "correctIndex": 0,
+      "explanation": "Never follow a stranger to a lonely place. Say no and stay where there are people you can trust."
+    },
+    {
+      "id": "psa-q2",
+      "prompt": "Walking to school is safer when you ___?",
+      "options": ["Walk alone through a bush path", "Walk in a group with friends", "Walk very late in the dark", "Take a lift from a stranger"],
+      "correctIndex": 1,
+      "explanation": "There is safety in numbers: walking in a group, with friends or an adult, makes it harder for bad people to attack you."
+    },
+    {
+      "id": "psa-q3",
+      "prompt": "If someone follows you on your way home, you should go to ___?",
+      "options": ["A quiet corner", "The nearest bush", "A crowded, safe place like a shop or school", "A river bank"],
+      "correctIndex": 2,
+      "explanation": "Move to a crowded or safe place where people can help you, and tell an adult what is happening."
+    },
+    {
+      "id": "psa-q4",
+      "prompt": "Which information should you NOT share with strangers or online?",
+      "options": ["Your favourite food", "Your home address and phone number", "The colour of your bag", "Your best subject"],
+      "correctIndex": 3,
+      "explanation": "Your home address, phone number, school, and your parents' movements are private. Strangers or online bad people can use them to harm you."
+    },
+    {
+      "id": "psa-q5",
+      "prompt": "When you are in danger, a good way to attract attention is to ___?",
+      "options": ["Whisper quietly", "Scream loudly and run towards people", "Freeze and say nothing", "Hide in a locked car"],
+      "correctIndex": 1,
+      "explanation": "In danger, scream loudly, make noise, and run towards people. Noise scares attackers and brings help."
+    },
+    {
+      "id": "psa-q6",
+      "prompt": "You get lost in a big market. What is the best thing to do?",
+      "options": ["Wander around till dark", "Follow any man with a car", "Go to a security officer or shopkeeper for help", "Sleep there until morning"],
+      "correctIndex": 2,
+      "explanation": "When lost, stay in one safe spot and ask a security officer, shopkeeper, or announcer for help instead of wandering about."
+    },
+    {
+      "id": "psa-q7",
+      "prompt": "Your parents are out and a stranger knocks, saying they sent him. You should ask him for the ___?",
+      "options": ["To come in quickly", "Family code word, keeping the door shut", "Money in the house", "Nothing; just open the door"],
+      "correctIndex": 1,
+      "explanation": "Never open the door for a stranger. Ask for the family code word and keep the door locked until your parents return."
+    },
+    {
+      "id": "psa-q8",
+      "prompt": "Before going out, you should always tell ___ where you are going?",
+      "options": ["Nobody", "Only your dog", "Your parents or guardian", "The stranger at the gate"],
+      "correctIndex": 3,
+      "explanation": "Always let your parents or guardian know where you are going and when you will return, so they can protect and find you easily."
+    },
+    {
+      "id": "psa-q9",
+      "prompt": "If someone touches you in a way that makes you uncomfortable, you should ___?",
+      "options": ["Keep it secret forever", "Say NO, move away, and tell a trusted adult at once", "Punish yourself", "Wait until you grow up to talk"],
+      "correctIndex": 0,
+      "explanation": "Your body belongs to you. Say NO loudly, move away, and report to a trusted adult immediately. Never keep such touches secret."
+    },
+    {
+      "id": "psa-q10",
+      "prompt": "Doors and gates at home should be ___?",
+      "options": ["Always wide open", "Locked, especially at night", "Removed completely", "Broken for easy running"],
+      "correctIndex": 1,
+      "explanation": "Locking doors and gates keeps thieves and intruders out, especially at night."
+    },
+    {
+      "id": "psa-q11",
+      "prompt": "Which of these is a SAFE route to school?",
+      "options": ["A lonely bush path", "A busy main road with no crossing rules", "Shortcuts through strangers' compounds", "A route your parents know and approve"],
+      "correctIndex": 2,
+      "explanation": "Use only routes your parents know and approve. Lonely bush paths and shortcuts through strangers' compounds are dangerous."
+    },
+    {
+      "id": "psa-q12",
+      "prompt": "If a classmate is being bullied or threatened, you should ___?",
+      "options": ["Laugh at him", "Join the bullies", "Fight them with stones", "Report to a teacher or trusted adult"],
+      "correctIndex": 3,
+      "explanation": "Never join or laugh at bullying. Report it quickly to a teacher or trusted adult so the victim can be protected."
+    }
+  ]
+}

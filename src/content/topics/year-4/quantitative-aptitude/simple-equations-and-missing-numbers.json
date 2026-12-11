@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Simple Equations and Missing Numbers",
+  "slug": "simple-equations-and-missing-numbers",
+  "revisionSummary": "Missing number puzzles give you a rule or a pattern, and you must find the number that completes it. Always check that your rule works on every example given before using it.",
+  "flashcards": [
+    {
+      "id": "semn-1",
+      "front": "How do you solve a number machine puzzle?",
+      "back": "Test the machine's rule on the sample input first, then apply the exact same rule to the new input.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "semn-2",
+      "front": "What do you check first in a sequence of numbers?",
+      "back": "Find the step between each pair of numbers - is it adding, subtracting, doubling or halving by the same amount every time?",
+      "tag": "Patterns"
+    },
+    {
+      "id": "semn-3",
+      "front": "How do you find a missing number in a sum like 3 + ___ = 12?",
+      "back": "Work backwards: 12 - 3 = 9, so the missing number is 9.",
+      "tag": "Missing Numbers"
+    }
+  ],
+  "questions": [
+    {
+      "id": "semn-q1",
+      "prompt": "In a number machine: IN 5 → OUT 11, rule: double and add 1. What is OUT for IN 7?",
+      "options": ["13", "15", "14", "17"],
+      "correctIndex": 1,
+      "explanation": "The rule is double and add 1. So (7 × 2) + 1 = 14 + 1 = 15."
+    },
+    {
+      "id": "semn-q2",
+      "prompt": "A number machine adds 5 to every number: IN 4 → OUT 9. What is OUT for IN 9?",
+      "options": ["9", "13", "19", "14"],
+      "correctIndex": 3,
+      "explanation": "The rule is add 5. So 9 + 5 = 14."
+    },
+    {
+      "id": "semn-q3",
+      "prompt": "Find the missing number: 2, 5, 8, 11, ___ (each number is 3 more than the one before).",
+      "options": ["14", "12", "15", "13"],
+      "correctIndex": 0,
+      "explanation": "Each number is 3 more than the one before, so 11 + 3 = 14."
+    },
+    {
+      "id": "semn-q4",
+      "prompt": "Find the missing number: 10, 20, 30, ___.",
+      "options": ["35", "38", "40", "45"],
+      "correctIndex": 2,
+      "explanation": "The numbers go up in 10s, so 30 + 10 = 40."
+    },
+    {
+      "id": "semn-q5",
+      "prompt": "Find the missing number: ___ − 6 = 8.",
+      "options": ["2", "14", "13", "15"],
+      "correctIndex": 1,
+      "explanation": "Work backwards: 8 + 6 = 14, and 14 − 6 = 8."
+    },
+    {
+      "id": "semn-q6",
+      "prompt": "Find the missing number: 3 + ___ = 12.",
+      "options": ["9", "8", "10", "7"],
+      "correctIndex": 0,
+      "explanation": "Work backwards: 12 − 3 = 9, and 3 + 9 = 12."
+    },
+    {
+      "id": "semn-q7",
+      "prompt": "Find the missing number: 7 × ___ = 35.",
+      "options": ["6", "4", "7", "5"],
+      "correctIndex": 3,
+      "explanation": "7 × 5 = 35, so the missing number is 5."
+    },
+    {
+      "id": "semn-q8",
+      "prompt": "Find the missing number: 1, 2, 4, 8, ___ (double each time).",
+      "options": ["10", "12", "16", "14"],
+      "correctIndex": 2,
+      "explanation": "Each number doubles the one before, so 8 × 2 = 16."
+    },
+    {
+      "id": "semn-q9",
+      "prompt": "Ada's number machine works like this: subtract 3, then double. Sample: IN 6 → OUT (6 − 3) × 2 = 6. What is OUT for IN 8?",
+      "options": ["13", "10", "11", "16"],
+      "correctIndex": 1,
+      "explanation": "First subtract 3: 8 − 3 = 5. Then double: 5 × 2 = 10."
+    },
+    {
+      "id": "semn-q10",
+      "prompt": "One orange costs ₦20. How many oranges can Tunde buy with ₦100?",
+      "options": ["5", "4", "6", "25"],
+      "correctIndex": 0,
+      "explanation": "100 ÷ 20 = 5, so Tunde can buy 5 oranges."
+    },
+    {
+      "id": "semn-q11",
+      "prompt": "Find the missing number: 12, ___, 8, 6, 4 (the numbers count down in 2s).",
+      "options": ["9", "11", "12", "10"],
+      "correctIndex": 3,
+      "explanation": "The numbers go down in 2s: 12, 10, 8, 6, 4. The missing number is 10."
+    },
+    {
+      "id": "semn-q12",
+      "prompt": "A number machine divides by 2: IN 18 → OUT 9. What is OUT for IN 16?",
+      "options": ["6", "32", "8", "10"],
+      "correctIndex": 2,
+      "explanation": "The rule is divide by 2, so 16 ÷ 2 = 8."
+    }
+  ]
+}

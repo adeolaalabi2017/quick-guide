@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Word Analogies and Relationships",
+  "slug": "word-analogies-and-relationships",
+  "revisionSummary": "Analogies at this level use relationships such as worker to tool, part to whole, cause to effect and baby animal to parent. Put both pairs into the same sentence — only the correct option makes both sentences true.",
+  "flashcards": [
+    {
+      "id": "wa-1",
+      "front": "What is the fastest way to test each option in an analogy?",
+      "back": "Put both pairs into the same sentence; only the correct option makes both sentences true.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "wa-2",
+      "front": "Herd is to Cattle as Swarm is to ___?",
+      "back": "Bees — herd is the collective noun for cattle; swarm is the collective noun for bees.",
+      "tag": "Analogies"
+    },
+    {
+      "id": "wa-3",
+      "front": "Cub is to Lion as Kid is to ___?",
+      "back": "Goat — a cub is a baby lion and a kid is a baby goat. (Kid can also mean a child, but the animal relationship is the one being tested.)",
+      "tag": "Analogies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "wa-q1",
+      "prompt": "Ship is to Captain as Aeroplane is to ___?",
+      "options": ["Passenger", "Engine", "Pilot", "Airport"],
+      "correctIndex": 2,
+      "explanation": "A captain commands a ship; a pilot flies an aeroplane. Both pairs match a vehicle with the person who controls it."
+    },
+    {
+      "id": "wa-q2",
+      "prompt": "Author is to Book as Composer is to ___?",
+      "options": ["Violin", "Concert", "Singer", "Music"],
+      "correctIndex": 3,
+      "explanation": "An author creates a book; a composer creates music. The relationship is creator to creation."
+    },
+    {
+      "id": "wa-q3",
+      "prompt": "Thermometer is to Temperature as Clock is to ___?",
+      "options": ["Weather", "Time", "Hour", "Wall"],
+      "correctIndex": 1,
+      "explanation": "A thermometer measures temperature; a clock measures (shows) time. Both pairs match an instrument with what it measures."
+    },
+    {
+      "id": "wa-q4",
+      "prompt": "Chisel is to Carpenter as Needle is to ___?",
+      "options": ["Tailor", "Blacksmith", "Doctor", "Farmer"],
+      "correctIndex": 0,
+      "explanation": "A carpenter works with a chisel; a tailor sews with a needle. Both pairs match a worker with the tool of the trade."
+    },
+    {
+      "id": "wa-q5",
+      "prompt": "Petal is to Flower as Brick is to ___?",
+      "options": ["Cement", "Wall", "Roof", "Window"],
+      "correctIndex": 1,
+      "explanation": "A petal is one of the units that make up a flower; a brick is one of the units that build up a wall."
+    },
+    {
+      "id": "wa-q6",
+      "prompt": "Hungry is to Eat as Thirsty is to ___?",
+      "options": ["Water", "Juice", "Swallow", "Drink"],
+      "correctIndex": 3,
+      "explanation": "When you are hungry, you eat; when you are thirsty, you drink. Water and juice are examples, but the relationship needs the action word."
+    },
+    {
+      "id": "wa-q7",
+      "prompt": "Cub is to Lion as Kid is to ___?",
+      "options": ["Child", "Goat", "Sheep", "Lamb"],
+      "correctIndex": 1,
+      "explanation": "A cub is a baby lion; a kid is a baby goat. Both pairs match a baby animal with the adult animal of its kind."
+    },
+    {
+      "id": "wa-q8",
+      "prompt": "Scissors is to Cut as Broom is to ___?",
+      "options": ["Wash", "Wipe", "Sweep", "Mop"],
+      "correctIndex": 2,
+      "explanation": "Scissors are used to cut; a broom is used to sweep. Both pairs match a tool with its main use."
+    },
+    {
+      "id": "wa-q9",
+      "prompt": "Warm is to Hot as Cool is to ___?",
+      "options": ["Cold", "Mild", "Freeze", "Ice"],
+      "correctIndex": 0,
+      "explanation": "Hot is a stronger degree of warm; cold is a stronger degree of cool. The relationship is about degrees of the same quality."
+    },
+    {
+      "id": "wa-q10",
+      "prompt": "Fish is to Water as Bird is to ___?",
+      "options": ["Nest", "Tree", "Worm", "Air"],
+      "correctIndex": 3,
+      "explanation": "A fish moves and lives in water; a bird flies and moves through the air. A nest is where a bird rests, not the medium it moves through."
+    },
+    {
+      "id": "wa-q11",
+      "prompt": "Seed is to Plant as Egg is to ___?",
+      "options": ["Bird", "Soil", "Feather", "Nest"],
+      "correctIndex": 0,
+      "explanation": "A seed grows into a plant; an egg hatches into a bird. Both pairs show a beginning and what it develops into."
+    },
+    {
+      "id": "wa-q12",
+      "prompt": "Word is to Sentence as Sentence is to ___?",
+      "options": ["Letter", "Book", "Paragraph", "Page"],
+      "correctIndex": 2,
+      "explanation": "Words build a sentence, and sentences build a paragraph. Both pairs show a smaller unit joining to form the next larger one."
+    }
+  ]
+}

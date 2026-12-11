@@ -1,0 +1,59 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Missing Numbers in Tables",
+  "slug": "missing-numbers-in-tables",
+  "revisionSummary": "NCEE tables give complete examples with one fixed rule (top = sum, difference, or a step-by-step change). Study the complete examples first, find the rule, then use it on the row with the missing number - forwards or backwards.",
+  "flashcards": [
+    {
+      "id": "mt-1",
+      "front": "In a top-box, the top is 20 with 12 and 8 below. What is the rule?",
+      "back": "Top number = sum of the two bottom numbers (12 + 8 = 20).",
+      "tag": "Basics"
+    },
+    {
+      "id": "mt-2",
+      "front": "How do you find a missing bottom number?",
+      "back": "Subtract the known bottom number from the top: top 35 with 15 below means 35 − 15 = 20.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "mt-3",
+      "front": "What if the rule is 'add 5 down the column'?",
+      "back": "Check the change between the complete examples, then apply the same change to the missing row - or subtract to work backwards.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mt-q1",
+      "prompt": "In each box, the top number is the sum of the two bottom numbers. One box has 35 on top, with ? and 15 below. Find the missing number.",
+      "options": ["15", "20", "25", "50"],
+      "correctIndex": 1,
+      "explanation": "Top − known bottom = missing number: 35 − 15 = 20."
+    },
+    {
+      "id": "mt-q2",
+      "prompt": "In each box, the top number is the sum of the two bottom numbers. One box has 48 on top, with 30 and ? below. Find the missing number.",
+      "options": ["16", "18", "28", "78"],
+      "correctIndex": 1,
+      "explanation": "48 − 30 = 18."
+    },
+    {
+      "id": "mt-q3",
+      "prompt": "In each box, the top number is the difference of the two bottom numbers (biggest minus smallest). One box has 12 on top, with 20 and ? below. Find the missing number.",
+      "options": ["6", "8", "10", "32"],
+      "correctIndex": 1,
+      "explanation": "20 − ? = 12, so ? = 20 − 12 = 8."
+    },
+    {
+      "id": "mt-q4",
+      "prompt": "In the table, the rule is 'add 5 down the column': [10 -> 15], [20 -> 25], [30 -> ?]. Find the missing number.",
+      "options": ["33", "34", "35", "36"],
+      "correctIndex": 2,
+      "explanation": "Each input gains 5: 10 + 5 = 15 and 20 + 5 = 25, so 30 + 5 = 35."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Nigerian History and Heroes",
+  "slug": "nigerian-history-and-heroes",
+  "revisionSummary": "Nigeria gained independence from Britain on October 1, 1960, and became a republic in 1963. Great Nigerians like Herbert Macaulay, Nnamdi Azikiwe, Tafawa Balewa, Obafemi Awolowo, Ahmadu Bello, and Funmilayo Ransome-Kuti fought for our freedom and development.",
+  "flashcards": [
+    {
+      "id": "nhh-1",
+      "front": "When did Nigeria gain independence, and from which country?",
+      "back": "October 1, 1960, from Britain.",
+      "tag": "History"
+    },
+    {
+      "id": "nhh-2",
+      "front": "Who was Nigeria's first Prime Minister?",
+      "back": "Alhaji Abubakar Tafawa Balewa (1960–1966), called the 'Golden Voice of Africa'.",
+      "tag": "History"
+    },
+    {
+      "id": "nhh-3",
+      "front": "Who is called the father of Nigerian nationalism?",
+      "back": "Herbert Macaulay, who founded Nigeria's first political party (NNDP, 1923).",
+      "tag": "History"
+    }
+  ],
+  "questions": [
+    {
+      "id": "nhh-q1",
+      "prompt": "Nigeria gained independence on ___?",
+      "options": ["October 1, 1960", "October 1, 1963", "May 27, 1967", "January 15, 1966"],
+      "correctIndex": 0,
+      "explanation": "Nigeria became independent from Britain on October 1, 1960. It became a republic on October 1, 1963."
+    },
+    {
+      "id": "nhh-q2",
+      "prompt": "Who was Nigeria's first President?",
+      "options": ["Obafemi Awolowo", "Nnamdi Azikiwe", "Ahmadu Bello", "Olusegun Obasanjo"],
+      "correctIndex": 1,
+      "explanation": "Dr Nnamdi Azikiwe ('Zik of Africa') became Nigeria's first President in 1963, while Tafawa Balewa was the Prime Minister."
+    },
+    {
+      "id": "nhh-q3",
+      "prompt": "Nigeria became a Republic in ___?",
+      "options": ["1960", "1966", "1963", "1979"],
+      "correctIndex": 2,
+      "explanation": "On October 1, 1963, Nigeria became a republic, fully cutting the remaining colonial ties with the British monarchy."
+    },
+    {
+      "id": "nhh-q4",
+      "prompt": "The Nigerian Civil War (Biafran War) was fought between ___?",
+      "options": ["1960 and 1963", "1914 and 1918", "1993 and 1999", "1967 and 1970"],
+      "correctIndex": 3,
+      "explanation": "The Civil War was fought from July 1967 to January 1970 between Nigeria and the secessionist state of Biafra."
+    },
+    {
+      "id": "nhh-q5",
+      "prompt": "Herbert Macaulay is remembered in Nigerian history as ___?",
+      "options": ["The father of Nigerian nationalism", "A famous musician", "The first military ruler", "The writer of the national anthem"],
+      "correctIndex": 0,
+      "explanation": "Herbert Macaulay founded Nigeria's first political party (NNDP) in 1923 and led early resistance against colonial rule."
+    },
+    {
+      "id": "nhh-q6",
+      "prompt": "Chief Obafemi Awolowo is famous for introducing ___ in the Western Region?",
+      "options": ["Free primary education", "The kobo currency", "Social media", "The army barracks system"],
+      "correctIndex": 1,
+      "explanation": "Awolowo, Premier of the Western Region, introduced free primary education and many firsts in Nigeria's development."
+    },
+    {
+      "id": "nhh-q7",
+      "prompt": "The 'Sardauna of Sokoto', Premier of the Northern Region, was ___?",
+      "options": ["Nnamdi Azikiwe", "M.K.O. Abiola", "Sir Ahmadu Bello", "J.T.U. Aguiyi-Ironsi"],
+      "correctIndex": 2,
+      "explanation": "Sir Ahmadu Bello, the Sardauna of Sokoto, led the Northern Region and worked for northern education and unity."
+    },
+    {
+      "id": "nhh-q8",
+      "prompt": "Who won the June 12, 1993 presidential election that was later annulled?",
+      "options": ["Ernest Shonekan", "Chief M.K.O. Abiola", "Ibrahim Babangida", "Sani Abacha"],
+      "correctIndex": 1,
+      "explanation": "Chief Moshood Kashimawo Abiola won the June 12, 1993 election, but the result was annulled. He is honoured every Democracy Day."
+    },
+    {
+      "id": "nhh-q9",
+      "prompt": "Nigeria's first military Head of State (1966) was ___?",
+      "options": ["Major-General J.T.U. Aguiyi-Ironsi", "Yakubu Gowon", "Murtala Mohammed", "Olusegun Obasanjo"],
+      "correctIndex": 0,
+      "explanation": "Major-General Johnson Aguiyi-Ironsi became Nigeria's first military Head of State after the January 1966 coup."
+    },
+    {
+      "id": "nhh-q10",
+      "prompt": "Funmilayo Ransome-Kuti is remembered as a great ___?",
+      "options": ["Footballer", "Women's rights activist and leader", "Judge", "Soldier"],
+      "correctIndex": 1,
+      "explanation": "Funmilayo Ransome-Kuti led the Abeokuta Women's Union and fought for women's rights and education in Nigeria."
+    },
+    {
+      "id": "nhh-q11",
+      "prompt": "The Northern and Southern Protectorates of Nigeria were amalgamated in 1914 by ___?",
+      "options": ["Queen Victoria", "Herbert Macaulay", "Lord Lugard", "Nnamdi Azikiwe"],
+      "correctIndex": 2,
+      "explanation": "Sir Frederick Lugard, the British colonial governor, joined the two protectorates into one Nigeria in 1914."
+    },
+    {
+      "id": "nhh-q12",
+      "prompt": "The famous Nigerian woman potter honoured with her picture on the ₦20 note is ___?",
+      "options": ["Margaret Ekpo", "Funmilayo Ransome-Kuti", "Hajia Gambo Sawaba", "Ladi Kwali"],
+      "correctIndex": 3,
+      "explanation": "Dr Ladi Kwali was a world-famous potter from Kwali, Abuja, whose picture appears on the twenty naira note."
+    }
+  ]
+}

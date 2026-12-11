@@ -1,0 +1,88 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { GRADES, SUBJECTS, getSubjectMeta } from '../../../lib/subjects';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const g of GRADES) {
+    for (const s of SUBJECTS) {
+      paths.push({ params: { grade: g.id, subject: s.id } });
+    }
+  }
+  return paths;
+}
+
+const { grade, subject } = Astro.params;
+const subjectMeta = getSubjectMeta(subject!);
+const gradeLabel = GRADES.find((g) => g.id === grade)?.label || grade;
+
+const topics = (await getCollection('topics')).filter(
+  (t) => t.data.grade === grade && t.data.subject === subject
+);
+
+const terms = ['term-1', 'term-2', 'term-3'] as const;
+---
+<BaseLayout title={`${gradeLabel} ${subjectMeta?.name || subject}`}>
+  <div class="mb-6">
+    <a href="/" class="text-sm font-semibold text-[#009933] hover:underline">← Back to Dashboard</a>
+  </div>
+
+  <div class="mb-8">
+    <span class="text-xs font-bold uppercase tracking-wider text-[#009933]">
+      {gradeLabel} • {subjectMeta?.paperLabel}
+    </span>
+    <h1 class="text-3xl font-extrabold text-slate-900 mt-1">{subjectMeta?.name}</h1>
+    <p class="text-slate-600 mt-1">{subjectMeta?.description}</p>
+  </div>
+
+  {topics.length === 0 ? (
+    <div class="bg-white p-8 rounded-2xl border border-slate-200 text-center text-slate-500">
+      Topics for {gradeLabel} {subjectMeta?.name} are coming soon.
+    </div>
+  ) : (
+    <div class="space-y-8">
+      {terms.map((term) => {
+        const termTopics = topics.filter((t) => t.data.term === term);
+        if (termTopics.length === 0) return null;
+        return (
+          <section>
+            <h2 class="text-lg font-bold text-slate-800 uppercase tracking-wide mb-3">
+              {term.replace('-', ' ')}
+            </h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+              {termTopics.map((t) => (
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                  <div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-1">{t.data.title}</h3>
+                    <p class="text-xs text-slate-600 mb-4 line-clamp-2">{t.data.revisionSummary}</p>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    <a
+                      href={`/${grade}/${subject}/${t.data.slug}`}
+                      class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold hover:bg-slate-200"
+                    >
+                      Notes
+                    </a>
+                    <a
+                      href={`/${grade}/${subject}/${t.data.slug}/cards`}
+                      class="px-3 py-1.5 rounded-lg bg-[#009933] text-white text-xs font-semibold hover:bg-[#007A29]"
+                    >
+                      Flashcards ({t.data.flashcards.length})
+                    </a>
+                    <a
+                      href={`/${grade}/${subject}/${t.data.slug}/cbt`}
+                      class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700"
+                    >
+                      CBT ({t.data.questions.length})
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  )}
+</BaseLayout>

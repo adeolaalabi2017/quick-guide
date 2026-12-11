@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import FlashcardDeck from '../../../../components/islands/FlashcardDeck';
+
+export async function getStaticPaths() {
+  const topics = await getCollection('topics');
+  return topics.map((t) => ({
+    params: {
+      grade: t.data.grade,
+      subject: t.data.subject,
+      topic: t.data.slug,
+    },
+    props: { topic: t.data },
+  }));
+}
+
+const { topic } = Astro.props;
+const topicKey = `${topic.grade}/${topic.subject}/${topic.slug}`;
+---
+<BaseLayout title={`${topic.title} Flashcards`}>
+  <div class="mb-6 flex items-center justify-between">
+    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}`} class="text-sm font-semibold text-[#009933] hover:underline">
+      ← Topic Notes
+    </a>
+    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}/cbt`} class="text-sm font-semibold text-emerald-600 hover:underline">
+      Switch to CBT →
+    </a>
+  </div>
+
+  <h1 class="text-2xl font-extrabold text-slate-900 mb-6 text-center">{topic.title} — Flashcards</h1>
+
+  <FlashcardDeck client:load topicKey={topicKey} topicTitle={topic.title} cards={topic.flashcards} />
+</BaseLayout>

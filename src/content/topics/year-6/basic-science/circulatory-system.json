@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "The Human Circulatory System",
+  "slug": "circulatory-system",
+  "revisionSummary": "The circulatory system transports oxygen, nutrients, and hormones throughout the body using the heart, blood vessels (arteries, veins, capillaries), and blood.",
+  "flashcards": [
+    {
+      "id": "cs-1",
+      "front": "What is the main difference between veins and arteries?",
+      "back": "Arteries carry blood away from the heart with thick elastic walls; veins carry blood back to the heart and have one-way valves.",
+      "hint": "A = Away from heart",
+      "tag": "Blood Vessels"
+    },
+    {
+      "id": "cs-2",
+      "front": "Which chamber of the heart pumps oxygenated blood into the aorta?",
+      "back": "The Left Ventricle.",
+      "hint": "It has the thickest muscular wall.",
+      "tag": "Heart"
+    },
+    {
+      "id": "cs-3",
+      "front": "What is the function of platelets in the blood?",
+      "back": "Platelets help blood clot at a wound to stop bleeding.",
+      "tag": "Blood Components"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs-q1",
+      "prompt": "Which blood vessel carries blood AWAY from the heart?",
+      "options": ["Vein", "Artery", "Capillary", "Valve"],
+      "correctIndex": 1,
+      "explanation": "Arteries carry blood away from the heart under high pressure."
+    },
+    {
+      "id": "cs-q2",
+      "prompt": "Which component of blood is responsible for clotting at a cut?",
+      "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma"],
+      "correctIndex": 2,
+      "explanation": "Platelets (thrombocytes) clump together to form a clot and stop bleeding."
+    },
+    {
+      "id": "cs-q3",
+      "prompt": "Which chamber of the heart pumps oxygenated blood to the rest of the body?",
+      "options": ["Right atrium", "Left atrium", "Right ventricle", "Left ventricle"],
+      "correctIndex": 3,
+      "explanation": "The left ventricle pumps oxygenated blood into the aorta to reach the whole body.",
+      "diagram": {
+        "type": "svg",
+        "src": "/heart-diagram.svg",
+        "alt": "Labelled diagram of the human heart showing the right atrium and ventricle, left atrium and ventricle, the aorta, pulmonary artery and vein, the superior and inferior vena cava, and the tricuspid and mitral valves"
+      }
+    }
+  ]
+}

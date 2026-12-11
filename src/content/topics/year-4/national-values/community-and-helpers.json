@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Community and Helpers",
+  "slug": "community-and-helpers",
+  "revisionSummary": "A community is a group of people living together in one place. Community helpers are people whose work helps everyone, like the teacher, doctor, farmer, police officer, and firefighter.",
+  "flashcards": [
+    {
+      "id": "cah-1",
+      "front": "Who is a community helper?",
+      "back": "A person whose job helps the people in a community, like a teacher, doctor, farmer, or police officer.",
+      "tag": "Community"
+    },
+    {
+      "id": "cah-2",
+      "front": "Which helper puts out fires?",
+      "back": "The firefighter (fireman), using water hoses and fire engines.",
+      "tag": "Community"
+    },
+    {
+      "id": "cah-3",
+      "front": "Which helper produces the food we eat?",
+      "back": "The farmer, who grows crops and keeps animals.",
+      "tag": "Community"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cah-q1",
+      "prompt": "Who teaches pupils in the school?",
+      "options": ["The teacher", "The doctor", "The tailor", "The baker"],
+      "correctIndex": 0,
+      "explanation": "The teacher teaches pupils knowledge, skills, and good character in the school."
+    },
+    {
+      "id": "cah-q2",
+      "prompt": "Who treats sick people in the hospital?",
+      "options": ["The mechanic", "The doctor", "The carpenter", "The mason"],
+      "correctIndex": 1,
+      "explanation": "The doctor examines and treats sick people. The nurse cares for patients and assists the doctor."
+    },
+    {
+      "id": "cah-q3",
+      "prompt": "A person who sews and mends clothes is a ___?",
+      "options": ["Plumber", "Welder", "Tailor", "Pilot"],
+      "correctIndex": 2,
+      "explanation": "A tailor sews clothes with a needle and thread. A plumber fits pipes and a welder joins metals."
+    },
+    {
+      "id": "cah-q4",
+      "prompt": "Who repairs cars and other vehicles?",
+      "options": ["The barber", "The baker", "The plumber", "The mechanic"],
+      "correctIndex": 3,
+      "explanation": "The mechanic repairs vehicles with tools. A barber cuts hair and a plumber repairs water pipes."
+    },
+    {
+      "id": "cah-q5",
+      "prompt": "Which helper protects people and catches criminals?",
+      "options": ["The police officer", "The market woman", "The tailor", "The driver"],
+      "correctIndex": 0,
+      "explanation": "Police officers protect lives and property, keep order, and arrest lawbreakers."
+    },
+    {
+      "id": "cah-q6",
+      "prompt": "Who fights and puts out fires?",
+      "options": ["The pilot", "The firefighter", "The nurse", "The carpenter"],
+      "correctIndex": 1,
+      "explanation": "Firefighters use water hoses and fire engines to put out fires and rescue people from danger."
+    },
+    {
+      "id": "cah-q7",
+      "prompt": "Who builds the walls of houses with blocks and cement?",
+      "options": ["The teacher", "The tailor", "The mason", "The nurse"],
+      "correctIndex": 2,
+      "explanation": "The mason builds with blocks, sand, and cement. The carpenter works with wood to make doors and furniture."
+    },
+    {
+      "id": "cah-q8",
+      "prompt": "Who makes wooden furniture like tables and chairs?",
+      "options": ["The welder", "The doctor", "The banker", "The carpenter"],
+      "correctIndex": 3,
+      "explanation": "The carpenter uses a saw, hammer, and nails to make wooden things like chairs, tables, and doors."
+    },
+    {
+      "id": "cah-q9",
+      "prompt": "Which tools does a farmer mainly use on the farm?",
+      "options": ["A cutlass and a hoe", "A needle", "A stethoscope", "A saw"],
+      "correctIndex": 0,
+      "explanation": "Farmers use a cutlass and hoe to clear the land and grow crops that give us food."
+    },
+    {
+      "id": "cah-q10",
+      "prompt": "Who bakes bread, cakes, and pastries?",
+      "options": ["The pilot", "The baker", "The mason", "The police officer"],
+      "correctIndex": 1,
+      "explanation": "The baker bakes bread and cakes in an oven. A pilot flies aeroplanes."
+    },
+    {
+      "id": "cah-q11",
+      "prompt": "A group of people living together in one place is called a ___?",
+      "options": ["Competition", "Company", "Community", "Colony"],
+      "correctIndex": 2,
+      "explanation": "A community is a group of people living together in one place, like a village or a street, helping one another."
+    },
+    {
+      "id": "cah-q12",
+      "prompt": "The nurse works with the ___ to care for sick people?",
+      "options": ["The tailor", "The farmer", "The barber", "The doctor"],
+      "correctIndex": 3,
+      "explanation": "Nurses work with doctors in hospitals: they give injections, check temperatures, and care for patients."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "My Body and Health",
+  "slug": "my-body-and-health",
+  "revisionSummary": "The body is made of organs that work together, such as the heart, lungs and kidneys. Good health comes from eating a balanced diet, exercising, resting and keeping clean habits like washing the hands with soap.",
+  "flashcards": [
+    {
+      "id": "mbh-1",
+      "front": "Name the five sense organs and their uses.",
+      "back": "Eyes (sight), ears (hearing), nose (smell), tongue (taste) and skin (touch).",
+      "tag": "Sense Organs"
+    },
+    {
+      "id": "mbh-2",
+      "front": "What are the three main food groups?",
+      "back": "Go (energy) foods like rice and yam; Grow (body-building) foods like fish, beans and eggs; Glow (protective) foods like fruits and vegetables.",
+      "tag": "Food Groups"
+    },
+    {
+      "id": "mbh-3",
+      "front": "Why should we wash our hands with soap before eating?",
+      "back": "To remove germs and dirt from the hands so that we do not swallow them and fall sick with diseases like cholera and stomach upset.",
+      "tag": "Personal Hygiene"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mbh-q1",
+      "prompt": "Which organ pumps blood around the body?",
+      "options": ["Lungs", "Stomach", "Heart", "Kidney"],
+      "correctIndex": 2,
+      "explanation": "The heart is a muscular organ that pumps blood carrying oxygen and food to every part of the body."
+    },
+    {
+      "id": "mbh-q2",
+      "prompt": "The organs used for breathing are the ___.",
+      "options": ["Kidneys", "Liver", "Bones", "Lungs"],
+      "correctIndex": 3,
+      "explanation": "We breathe air in and out using our lungs, taking in oxygen and giving out carbon dioxide."
+    },
+    {
+      "id": "mbh-q3",
+      "prompt": "Which part of the body protects the brain?",
+      "options": ["Skull", "Ribs", "Spine", "Skin"],
+      "correctIndex": 0,
+      "explanation": "The skull is the hard bone of the head that protects the delicate brain from injury."
+    },
+    {
+      "id": "mbh-q4",
+      "prompt": "Which sense organ do we use to see?",
+      "options": ["Eye", "Nose", "Tongue", "Ear"],
+      "correctIndex": 0,
+      "explanation": "The eye is the sense organ of sight; it lets light in so we can see things around us."
+    },
+    {
+      "id": "mbh-q5",
+      "prompt": "Which type of food builds the body and repairs worn-out tissues?",
+      "options": ["Sugary drinks", "Proteins such as fish, beans and eggs", "Ice blocks", "Chalk"],
+      "correctIndex": 1,
+      "explanation": "Protein foods like fish, beans, meat and eggs are body-building foods that help children grow."
+    },
+    {
+      "id": "mbh-q6",
+      "prompt": "How many times a day should we brush our teeth?",
+      "options": ["At least twice a day", "Never", "Once a week", "Only when it hurts"],
+      "correctIndex": 0,
+      "explanation": "We should brush our teeth at least twice a day, especially in the morning and before sleeping, to prevent tooth decay."
+    },
+    {
+      "id": "mbh-q7",
+      "prompt": "Which of these is a healthy habit?",
+      "options": ["Eating food that fell on the floor", "Sharing the same cup when sick", "Washing hands with soap before eating", "Drinking dirty water"],
+      "correctIndex": 2,
+      "explanation": "Washing the hands with soap and water before eating removes germs that cause sickness."
+    },
+    {
+      "id": "mbh-q8",
+      "prompt": "Which vitamin do we get mainly from sunlight?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "correctIndex": 3,
+      "explanation": "Our skin makes vitamin D when sunlight falls on it, and vitamin D helps the body build strong bones."
+    },
+    {
+      "id": "mbh-q9",
+      "prompt": "Which disease is spread by mosquito bites?",
+      "options": ["Cholera", "Malaria", "Toothache", "Common cold"],
+      "correctIndex": 1,
+      "explanation": "The female anopheles mosquito spreads malaria when it bites a person, so we should sleep under treated mosquito nets."
+    },
+    {
+      "id": "mbh-q10",
+      "prompt": "Which organ removes waste from the blood as urine?",
+      "options": ["Heart", "Lungs", "Kidneys", "Skin"],
+      "correctIndex": 2,
+      "explanation": "The kidneys filter the blood and remove waste, which passes out of the body as urine."
+    },
+    {
+      "id": "mbh-q11",
+      "prompt": "Before eating, we should always ___.",
+      "options": ["Blow on the food only", "Wash our hands with soap and water", "Rub the hands on our clothes", "Share spoons with a sick friend"],
+      "correctIndex": 1,
+      "explanation": "Washing the hands with soap and water before eating removes germs and keeps us healthy."
+    },
+    {
+      "id": "mbh-q12",
+      "prompt": "Which sense organ detects sound?",
+      "options": ["Eye", "Skin", "Nose", "Ear"],
+      "correctIndex": 3,
+      "explanation": "The ear is the sense organ of hearing; it catches sounds such as music, speech and the ringing of a bell."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "grade": "year-4",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Roman Numerals and Factors",
+  "slug": "roman-numerals-and-factors",
+  "revisionSummary": "Roman numerals use letters: I=1, V=5, X=10, L=50, C=100, D=500, M=1000. A factor divides a number exactly without a remainder.",
+  "flashcards": [
+    {
+      "id": "rnf-1",
+      "front": "What is 49 in Roman numerals?",
+      "back": "XLIX (40 + 9)",
+      "tag": "Roman Numerals"
+    },
+    {
+      "id": "rnf-2",
+      "front": "List all factors of 12.",
+      "back": "1, 2, 3, 4, 6, 12",
+      "tag": "Factors"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rnf-q1",
+      "prompt": "What is the value of XCIV?",
+      "options": ["84", "94", "96", "104"],
+      "correctIndex": 1,
+      "explanation": "XC = 90 and IV = 4, so XCIV = 94."
+    },
+    {
+      "id": "rnf-q2",
+      "prompt": "Which of the following is NOT a factor of 24?",
+      "options": ["4", "6", "8", "9"],
+      "correctIndex": 3,
+      "explanation": "24 ÷ 9 leaves a remainder of 6, so 9 is not a factor of 24."
+    }
+  ]
+}

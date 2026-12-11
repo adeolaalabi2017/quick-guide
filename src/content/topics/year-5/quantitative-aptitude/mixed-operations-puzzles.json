@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Mixed Operations Puzzles",
+  "slug": "mixed-operations-puzzles",
+  "revisionSummary": "Mixed operation puzzles use two or more steps, such as 'double then subtract' or 'add then multiply'. Always do the steps in the order stated, and check the rule on the sample before applying it.",
+  "flashcards": [
+    {
+      "id": "mop-1",
+      "front": "How do you solve a two-step number machine?",
+      "back": "Do the first operation on the input, then do the second operation on that result - in the exact order stated.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "mop-2",
+      "front": "How do you work backwards to find the input of a machine?",
+      "back": "Undo each step in reverse order: subtract what was added, then halve what was doubled.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "mop-3",
+      "front": "What do you check first in a mixed operations puzzle?",
+      "back": "Test the rule on the given sample so you know exactly which operations happen and in which order.",
+      "tag": "Puzzles"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mop-q1",
+      "prompt": "A number machine works: double the number, then subtract 3. Sample: IN 8 → OUT 13. What is OUT for IN 10?",
+      "options": ["20", "17", "23", "14"],
+      "correctIndex": 1,
+      "explanation": "Double first: 10 × 2 = 20. Then subtract 3: 20 − 3 = 17."
+    },
+    {
+      "id": "mop-q2",
+      "prompt": "A number machine works: add 4, then multiply by 2. Sample: IN 5 → OUT 18. What is OUT for IN 6?",
+      "options": ["16", "18", "10", "20"],
+      "correctIndex": 3,
+      "explanation": "Add first: 6 + 4 = 10. Then multiply: 10 × 2 = 20."
+    },
+    {
+      "id": "mop-q3",
+      "prompt": "A number machine multiplies by 3 and adds 1. Sample: IN 3 → OUT 10. What is OUT for IN 5?",
+      "options": ["16", "15", "18", "51"],
+      "correctIndex": 0,
+      "explanation": "Multiply first: 5 × 3 = 15. Then add 1: 15 + 1 = 16."
+    },
+    {
+      "id": "mop-q4",
+      "prompt": "Emeka buys 3 pens at ₦25 each and pays with ₦100. How much change does he get?",
+      "options": ["₦75", "₦50", "₦25", "₦65"],
+      "correctIndex": 2,
+      "explanation": "3 pens cost 3 × ₦25 = ₦75. Change = ₦100 − ₦75 = ₦25."
+    },
+    {
+      "id": "mop-q5",
+      "prompt": "A number machine divides by 2, then adds 5. Sample: IN 14 → OUT 12. What is OUT for IN 20?",
+      "options": ["10", "15", "12", "25"],
+      "correctIndex": 1,
+      "explanation": "Divide first: 20 ÷ 2 = 10. Then add 5: 10 + 5 = 15."
+    },
+    {
+      "id": "mop-q6",
+      "prompt": "A number machine doubles a number and adds 3. The OUT is 15. What was the IN?",
+      "options": ["6", "9", "12", "24"],
+      "correctIndex": 0,
+      "explanation": "Work backwards: 15 − 3 = 12, then 12 ÷ 2 = 6. Check: (6 × 2) + 3 = 15."
+    },
+    {
+      "id": "mop-q7",
+      "prompt": "In a number triangle, Top = (Left + Right) × 2. Sample: Left 5, Right 6 → Top 22. Find Top when Left = 7 and Right = 4.",
+      "options": ["11", "44", "18", "22"],
+      "correctIndex": 3,
+      "explanation": "Add first: 7 + 4 = 11. Then multiply: 11 × 2 = 22."
+    },
+    {
+      "id": "mop-q8",
+      "prompt": "4 boxes each hold 6 books. Tunde removes 2 books from each box. How many books are left in total?",
+      "options": ["22", "24", "16", "12"],
+      "correctIndex": 2,
+      "explanation": "Each box now has 6 − 2 = 4 books, and 4 boxes × 4 books = 16 books."
+    },
+    {
+      "id": "mop-q9",
+      "prompt": "Fatima has twice as many sweets as Musa. Together they have 24 sweets. How many sweets does Musa have?",
+      "options": ["16", "8", "12", "6"],
+      "correctIndex": 1,
+      "explanation": "Musa has 1 part and Fatima has 2 parts, so 3 parts = 24 and 1 part = 8. Musa has 8 sweets (Fatima has 16, and 8 + 16 = 24)."
+    },
+    {
+      "id": "mop-q10",
+      "prompt": "Start with 2. Add 3, then double the result, then subtract 1. What number do you finish with?",
+      "options": ["9", "10", "7", "11"],
+      "correctIndex": 0,
+      "explanation": "2 + 3 = 5, then 5 × 2 = 10, then 10 − 1 = 9."
+    },
+    {
+      "id": "mop-q11",
+      "prompt": "A number machine multiplies by 4 and adds 2. Sample: IN 7 → OUT 30. What is OUT for IN 6?",
+      "options": ["24", "28", "30", "26"],
+      "correctIndex": 3,
+      "explanation": "Multiply first: 6 × 4 = 24. Then add 2: 24 + 2 = 26."
+    },
+    {
+      "id": "mop-q12",
+      "prompt": "Half of a number plus 6 makes 11. What is the number?",
+      "options": ["5", "17", "10", "28"],
+      "correctIndex": 2,
+      "explanation": "Work backwards: 11 − 6 = 5, and 5 × 2 = 10. Check: half of 10 is 5, and 5 + 6 = 11."
+    }
+  ]
+}

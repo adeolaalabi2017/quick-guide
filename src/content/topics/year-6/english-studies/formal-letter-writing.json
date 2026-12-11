@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Formal Letter Writing",
+  "slug": "formal-letter-writing",
+  "revisionSummary": "A formal letter is written for official business, such as applying for admission. The writer's address and date go at the top right, the salutation is 'Dear Sir,' or 'Dear Madam,', the subject is brief and underlined, and the letter ends with 'Yours faithfully,' or 'Yours sincerely,' followed by the signature.",
+  "flashcards": [
+    {
+      "id": "flw-1",
+      "front": "Where does the writer's address go in a formal letter?",
+      "back": "At the top right-hand corner of the page, followed by the date.",
+      "tag": "Formal Letters"
+    },
+    {
+      "id": "flw-2",
+      "front": "What salutation is used in a formal letter?",
+      "back": "'Dear Sir,' or 'Dear Madam,' followed by the subject or title of the letter, underlined.",
+      "tag": "Formal Letters"
+    },
+    {
+      "id": "flw-3",
+      "front": "How does a formal letter end?",
+      "back": "'Yours faithfully,' (when you begin with Dear Sir/Madam) or 'Yours sincerely,' (when you know the person's name), then your signature and full name.",
+      "tag": "Formal Letters"
+    }
+  ],
+  "questions": [
+    {
+      "id": "flw-q1",
+      "prompt": "Where does the writer's address appear in a formal letter?",
+      "options": ["at the bottom of the letter", "at the top left-hand corner", "at the top right-hand corner", "after the signature"],
+      "correctIndex": 2,
+      "explanation": "The writer's address goes at the top right-hand corner, followed by the date on the next line."
+    },
+    {
+      "id": "flw-q2",
+      "prompt": "Which salutation is correct for a formal letter to a headmaster whose name you do not know?",
+      "options": ["Dear Sir,", "Hello Sir,", "Hi Headmaster,", "Dear Friend,"],
+      "correctIndex": 0,
+      "explanation": "Formal letters use 'Dear Sir,' or 'Dear Madam,' when the receiver's name is unknown."
+    },
+    {
+      "id": "flw-q3",
+      "prompt": "What comes immediately after the salutation in a formal letter?",
+      "options": ["the signature", "the first paragraph of the body", "the recipient's address", "the subject or title of the letter, underlined"],
+      "correctIndex": 3,
+      "explanation": "After 'Dear Sir,' comes the subject or title of the letter, which is brief and underlined."
+    },
+    {
+      "id": "flw-q4",
+      "prompt": "Which complimentary close best suits a formal letter that begins with 'Dear Madam,'?",
+      "options": ["Cheers,", "Yours faithfully,", "See you,", "With love,"],
+      "correctIndex": 1,
+      "explanation": "A letter that begins with 'Dear Sir' or 'Dear Madam' ends with 'Yours faithfully,'."
+    },
+    {
+      "id": "flw-q5",
+      "prompt": "In a formal letter, the recipient's address goes ___.",
+      "options": ["on the left-hand side, one line below the date", "at the top right-hand corner", "at the bottom of the page", "after your signature"],
+      "correctIndex": 0,
+      "explanation": "The recipient's address is written on the left-hand side, just below the date, before the salutation."
+    },
+    {
+      "id": "flw-q6",
+      "prompt": "Which sentence fits the introduction of a formal letter?",
+      "options": ["What's up? How are you doing?", "Guess what happened yesterday!", "I am writing to apply for admission into your school.", "Long time no see, my friend."],
+      "correctIndex": 2,
+      "explanation": "A formal letter opens by stating its purpose directly, for example 'I am writing to apply for...'"
+    },
+    {
+      "id": "flw-q7",
+      "prompt": "The subject (title) of a formal letter should be ___.",
+      "options": ["written in full sentences", "brief and underlined", "very long and detailed", "left out completely"],
+      "correctIndex": 1,
+      "explanation": "The subject tells the reader at a glance what the letter is about, so it is short and underlined."
+    },
+    {
+      "id": "flw-q8",
+      "prompt": "Which shows the correct order of the parts of a formal letter?",
+      "options": ["Body → Address → Date → Salutation", "Salutation → Address → Date → Body", "Close → Signature → Address → Body", "Writer's address → Date → Recipient's address → Salutation → Body → Close"],
+      "correctIndex": 3,
+      "explanation": "A formal letter follows a fixed order: writer's address, date, recipient's address, salutation, subject, body, close and signature."
+    },
+    {
+      "id": "flw-q9",
+      "prompt": "Which kind of language is most suitable in a formal letter?",
+      "options": ["slang", "short forms like 'pls' and 'u'", "formal English", "chatting expressions"],
+      "correctIndex": 2,
+      "explanation": "A formal letter uses polite, formal English with full words and no slang or abbreviations."
+    },
+    {
+      "id": "flw-q10",
+      "prompt": "In a formal letter, your address and the date are written ___.",
+      "options": ["one after the other at the top right-hand corner", "at the bottom left-hand corner", "in the middle of the letter", "after the body of the letter"],
+      "correctIndex": 0,
+      "explanation": "The writer's address comes first, with the date written directly under it, both at the top right."
+    },
+    {
+      "id": "flw-q11",
+      "prompt": "If you know the name of the person you are writing to (e.g., Mrs Balogun), how should the letter end?",
+      "options": ["Yours faithfully,", "Bye for now,", "Just 'Regards' with no name", "Yours sincerely,"],
+      "correctIndex": 3,
+      "explanation": "'Yours sincerely,' is used when you know the receiver's name; 'Yours faithfully,' is used when you do not."
+    },
+    {
+      "id": "flw-q12",
+      "prompt": "Which is the best way to make a request in a formal letter?",
+      "options": ["Give me the form now.", "I shall be grateful if you send me the form.", "Send the form to me at once.", "Please o, send me the form."],
+      "correctIndex": 1,
+      "explanation": "Requests in formal letters are polite and respectful, for example 'I shall be grateful if you...'"
+    }
+  ]
+}

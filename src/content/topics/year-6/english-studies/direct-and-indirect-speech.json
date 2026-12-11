@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Direct and Indirect Speech",
+  "slug": "direct-and-indirect-speech",
+  "revisionSummary": "Direct speech gives the exact words a speaker said inside quotation marks; indirect speech (reported speech) reports the meaning without them. When changing to indirect speech, present tenses usually become past tenses, pronouns change, and words like 'yesterday' become 'the previous day'.",
+  "flashcards": [
+    {
+      "id": "dis-1",
+      "front": "Change to indirect speech: He said, 'I am tired.'",
+      "back": "He said that he was tired.",
+      "tag": "Indirect Speech"
+    },
+    {
+      "id": "dis-2",
+      "front": "What happens to tenses in indirect speech?",
+      "back": "Present becomes past: 'am' becomes 'was', 'will' becomes 'would', 'can' becomes 'could'.",
+      "tag": "Indirect Speech"
+    },
+    {
+      "id": "dis-3",
+      "front": "How is direct speech punctuated?",
+      "back": "A comma comes before the quotation marks and the exact words go inside them: Mama said, 'Come here.'",
+      "tag": "Direct Speech"
+    }
+  ],
+  "questions": [
+    {
+      "id": "dis-q1",
+      "prompt": "Change to indirect speech: 'I am hungry,' Ada said.",
+      "options": ["Ada said that she is hungry.", "Ada said that she was hungry.", "Ada said that she were hungry.", "Ada said that she has been hungry."],
+      "correctIndex": 1,
+      "explanation": "In indirect speech, the present tense 'am' changes to the past tense 'was'."
+    },
+    {
+      "id": "dis-q2",
+      "prompt": "Change to indirect speech: 'I will come tomorrow,' Emeka said.",
+      "options": ["Emeka said that he will come the next day.", "Emeka said that he shall come the next day.", "Emeka said that he would come the next day.", "Emeka said that he will be coming the next day."],
+      "correctIndex": 2,
+      "explanation": "'Will' changes to 'would' in indirect speech, and 'tomorrow' becomes 'the next day'."
+    },
+    {
+      "id": "dis-q3",
+      "prompt": "Which sentence is in direct speech?",
+      "options": ["Mama said, 'I am going to the market.'", "Mama said that she was going to the market.", "Mama told me about the market.", "Mama said she had gone to the market."],
+      "correctIndex": 0,
+      "explanation": "Direct speech gives the speaker's exact words inside quotation marks."
+    },
+    {
+      "id": "dis-q4",
+      "prompt": "Change to indirect speech: 'Where do you live?' the teacher asked Tunde.",
+      "options": ["The teacher asked Tunde where does he live.", "The teacher asked Tunde where did he live.", "The teacher asked Tunde where he lives.", "The teacher asked Tunde where he lived."],
+      "correctIndex": 3,
+      "explanation": "In indirect questions, the word order returns to normal (where he lived) and the tense goes back to the past."
+    },
+    {
+      "id": "dis-q5",
+      "prompt": "Change to indirect speech: 'I can swim,' Fatima said.",
+      "options": ["Fatima said that she can swim.", "Fatima said that she could swim.", "Fatima said that she may swim.", "Fatima said that she should swim."],
+      "correctIndex": 1,
+      "explanation": "'Can' changes to 'could' when speech is reported."
+    },
+    {
+      "id": "dis-q6",
+      "prompt": "Change to indirect speech: 'Close the door,' the prefect said.",
+      "options": ["The prefect told me to close the door.", "The prefect told me close the door.", "The prefect told me closing the door.", "The prefect told me closed the door."],
+      "correctIndex": 0,
+      "explanation": "Commands in indirect speech use 'told' or 'ordered' plus 'to' and the plain verb: told me to close."
+    },
+    {
+      "id": "dis-q7",
+      "prompt": "Change to indirect speech: 'I saw a snake yesterday,' Tunde said.",
+      "options": ["Tunde said that he sees a snake that day.", "Tunde said that he had seen a snake the previous day.", "Tunde said that he saw a snake yesterday.", "Tunde said that he has seen a snake today."],
+      "correctIndex": 1,
+      "explanation": "The simple past 'saw' becomes the past perfect 'had seen', and 'yesterday' becomes 'the previous day'."
+    },
+    {
+      "id": "dis-q8",
+      "prompt": "Change to indirect speech: 'Do you like rice?' Ada asked me.",
+      "options": ["Ada asked me that I liked rice.", "Ada asked me did I like rice.", "Ada asked me what I liked rice.", "Ada asked me if I liked rice."],
+      "correctIndex": 3,
+      "explanation": "Yes/no questions are reported with 'if' (or 'whether') followed by normal word order."
+    },
+    {
+      "id": "dis-q9",
+      "prompt": "Change to indirect speech: 'We are late,' the pupils said.",
+      "options": ["The pupils said that they were late.", "The pupils said that they are late.", "The pupils said that they was late.", "The pupils said that they have been late."],
+      "correctIndex": 0,
+      "explanation": "'Are' changes to the past tense 'were', and the pronoun 'we' becomes 'they'."
+    },
+    {
+      "id": "dis-q10",
+      "prompt": "Change to indirect speech: 'I have finished my work,' Emeka said.",
+      "options": ["Emeka said that he has finished his work.", "Emeka said that he have finished his work.", "Emeka said that he had finished his work.", "Emeka said that he was finished his work."],
+      "correctIndex": 2,
+      "explanation": "The present perfect 'have finished' changes to the past perfect 'had finished' in indirect speech."
+    },
+    {
+      "id": "dis-q11",
+      "prompt": "Which change is CORRECT when turning direct speech into indirect speech?",
+      "options": ["Pronouns stay exactly the same.", "Word order in questions never changes.", "The question mark is kept inside quotation marks.", "Present tense verbs change to past tense verbs."],
+      "correctIndex": 3,
+      "explanation": "In indirect speech, tenses move back into the past; pronouns usually change, and questions lose their question word order."
+    },
+    {
+      "id": "dis-q12",
+      "prompt": "Change to indirect speech: 'Don't be late,' Mama warned Emeka.",
+      "options": ["Mama warned Emeka don't be late.", "Mama warned Emeka not to be late.", "Mama warned Emeka to not be late.", "Mama warned Emeka not being late."],
+      "correctIndex": 1,
+      "explanation": "Negative commands are reported with 'not to' plus the plain verb: warned him not to be late."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Energy and Its Uses",
+  "slug": "energy-and-its-uses",
+  "revisionSummary": "Energy is the ability to do work, and it exists in forms such as chemical, kinetic, potential, heat, light, sound and electrical energy. The sun, food, fuels like kerosene and firewood, wind and moving water are common sources of energy, and the sun is a renewable source that never runs out.",
+  "flashcards": [
+    {
+      "id": "eiu-1",
+      "front": "What is energy?",
+      "back": "Energy is the ability to do work. It is measured in joules (J).",
+      "tag": "Energy"
+    },
+    {
+      "id": "eiu-2",
+      "front": "Name three sources of energy.",
+      "back": "The sun (solar energy), food (chemical energy) and fuels like kerosene, petrol and firewood. Others are wind, moving water and batteries.",
+      "tag": "Energy Sources"
+    },
+    {
+      "id": "eiu-3",
+      "front": "What is the difference between kinetic and potential energy?",
+      "back": "Kinetic energy is the energy of a moving object; potential energy is energy stored in an object because of its position or state, e.g. a stretched catapult rubber.",
+      "tag": "Energy Types"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eiu-q1",
+      "prompt": "The ability to do work is called ___.",
+      "options": ["Weight", "Speed", "Energy", "Force"],
+      "correctIndex": 2,
+      "explanation": "Energy is the ability to do work; we need energy to walk, cook, read and even think."
+    },
+    {
+      "id": "eiu-q2",
+      "prompt": "Which of these is a source of energy?",
+      "options": ["The sun", "A stone", "A cup", "A book"],
+      "correctIndex": 0,
+      "explanation": "The sun gives us light and heat energy, which plants and solar panels use."
+    },
+    {
+      "id": "eiu-q3",
+      "prompt": "A moving car possesses which type of energy?",
+      "options": ["Chemical energy only", "Kinetic (motion) energy", "Light energy", "Sound energy"],
+      "correctIndex": 1,
+      "explanation": "Any object that is moving has kinetic energy, the energy of motion."
+    },
+    {
+      "id": "eiu-q4",
+      "prompt": "Food gives the body which type of energy?",
+      "options": ["Solar energy", "Electrical energy", "Nuclear energy", "Chemical energy"],
+      "correctIndex": 3,
+      "explanation": "Food contains chemical energy, which the body changes into energy for work, play and growth."
+    },
+    {
+      "id": "eiu-q5",
+      "prompt": "Solar panels change sunlight into ___.",
+      "options": ["Electrical energy", "Sound energy", "Kinetic energy", "Mechanical energy"],
+      "correctIndex": 0,
+      "explanation": "Solar panels (cells) convert sunlight directly into electrical energy that can light bulbs and charge phones."
+    },
+    {
+      "id": "eiu-q6",
+      "prompt": "A kerosene stove and firewood change their chemical energy mainly into ___.",
+      "options": ["Light only", "Heat (thermal) energy", "Electricity", "Sound"],
+      "correctIndex": 1,
+      "explanation": "Burning fuels releases chemical energy mainly as heat, which we use for cooking."
+    },
+    {
+      "id": "eiu-q7",
+      "prompt": "Which of these is a RENEWABLE source of energy?",
+      "options": ["Petrol, which can finish", "Coal", "The sun (sunlight)", "Diesel"],
+      "correctIndex": 2,
+      "explanation": "The sun's energy is renewable because it is renewed every day; petrol, diesel and coal can finish and are not renewable."
+    },
+    {
+      "id": "eiu-q8",
+      "prompt": "The energy stored in a stretched catapult rubber is ___.",
+      "options": ["Kinetic energy", "Light energy", "Sound energy", "Potential (stored) energy"],
+      "correctIndex": 3,
+      "explanation": "A stretched or raised object stores potential energy, which changes to kinetic energy when the catapult is released."
+    },
+    {
+      "id": "eiu-q9",
+      "prompt": "An electric bulb changes electrical energy into ___.",
+      "options": ["Heat and light energy", "Sound energy", "Kinetic energy", "Chemical energy"],
+      "correctIndex": 0,
+      "explanation": "A bulb gives out light, and it also becomes warm, so electricity is changed into light and heat energy."
+    },
+    {
+      "id": "eiu-q10",
+      "prompt": "Which energy source powers a torchlight?",
+      "options": ["The wind", "The dry cells (battery)", "A waterfall", "Firewood"],
+      "correctIndex": 1,
+      "explanation": "Dry cells (batteries) store chemical energy and change it to electrical energy that lights the torch bulb."
+    },
+    {
+      "id": "eiu-q11",
+      "prompt": "Why should we not waste energy such as electricity?",
+      "options": ["It makes us taller", "Wasting makes lights brighter", "Some sources are expensive and can finish, and burning fuels pollutes the environment", "Electricity is always free"],
+      "correctIndex": 2,
+      "explanation": "Saving energy saves money, keeps fuels from finishing and reduces pollution that harms the environment."
+    },
+    {
+      "id": "eiu-q12",
+      "prompt": "A radio changes electrical energy mainly into ___.",
+      "options": ["Light energy", "Heat energy only", "Rainfall", "Sound energy"],
+      "correctIndex": 3,
+      "explanation": "A radio changes electrical energy into sound energy through its loudspeaker."
+    }
+  ]
+}

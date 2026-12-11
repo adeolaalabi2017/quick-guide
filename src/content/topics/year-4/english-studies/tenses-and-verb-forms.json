@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Tenses and Verb Forms",
+  "slug": "tenses-and-verb-forms",
+  "revisionSummary": "Verbs change form to show when an action happens: the present tense shows habits and things happening now, the past tense shows finished actions, and the future tense uses 'will'. Many verbs have irregular past forms, such as go → went and eat → ate.",
+  "flashcards": [
+    {
+      "id": "tv-1",
+      "front": "What is the past tense of 'go'?",
+      "back": "Went (e.g., 'We went to Lagos last week.')",
+      "tag": "Past Tense"
+    },
+    {
+      "id": "tv-2",
+      "front": "Change to past tense: 'She sings well.'",
+      "back": "She sang well.",
+      "tag": "Past Tense"
+    },
+    {
+      "id": "tv-3",
+      "front": "Which helping word shows a future action?",
+      "back": "'Will' (e.g., 'Tunde will write the test tomorrow.')",
+      "tag": "Future Tense"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tv-q1",
+      "prompt": "Yesterday, Emeka ___ football with his friends.",
+      "options": ["play", "plays", "played", "playing"],
+      "correctIndex": 2,
+      "explanation": "The word 'yesterday' shows a finished action, so the past tense 'played' is needed."
+    },
+    {
+      "id": "tv-q2",
+      "prompt": "The past tense of 'eat' is ___.",
+      "options": ["ate", "eated", "eaten", "eats"],
+      "correctIndex": 0,
+      "explanation": "'Eat' is an irregular verb; its past tense is 'ate', not 'eated'."
+    },
+    {
+      "id": "tv-q3",
+      "prompt": "Tomorrow, the pupils ___ write their test.",
+      "options": ["wrote", "writes", "writed", "will write"],
+      "correctIndex": 3,
+      "explanation": "'Tomorrow' points to the future, so we use 'will' plus the plain verb: 'will write'."
+    },
+    {
+      "id": "tv-q4",
+      "prompt": "The past tense of 'run' is ___.",
+      "options": ["runned", "ran", "runs", "running"],
+      "correctIndex": 1,
+      "explanation": "'Run' is an irregular verb; its past tense is 'ran', not 'runned'."
+    },
+    {
+      "id": "tv-q5",
+      "prompt": "Every day, Ada ___ her mother in the kitchen.",
+      "options": ["helped", "helping", "helps", "help"],
+      "correctIndex": 2,
+      "explanation": "'Every day' shows a habit in the present tense, and a singular subject like 'Ada' takes the verb 'helps'."
+    },
+    {
+      "id": "tv-q6",
+      "prompt": "She ___ her homework yesterday evening.",
+      "options": ["did", "does", "doing", "do"],
+      "correctIndex": 0,
+      "explanation": "'Yesterday evening' shows a finished action, so the past tense 'did' is needed."
+    },
+    {
+      "id": "tv-q7",
+      "prompt": "The past tense of 'buy' is ___.",
+      "options": ["buyed", "bought", "buys", "buying"],
+      "correctIndex": 1,
+      "explanation": "'Buy' is an irregular verb; its past tense is 'bought', not 'buyed'."
+    },
+    {
+      "id": "tv-q8",
+      "prompt": "Last week, we ___ to Lagos by bus.",
+      "options": ["go", "goes", "going", "went"],
+      "correctIndex": 3,
+      "explanation": "'Last week' shows a finished action, so the irregular past form 'went' is needed."
+    },
+    {
+      "id": "tv-q9",
+      "prompt": "Look! The baby ___ now.",
+      "options": ["cried", "is crying", "cries", "cry"],
+      "correctIndex": 2,
+      "explanation": "'Look!' and 'now' show an action happening at this moment, so the present continuous 'is crying' is needed."
+    },
+    {
+      "id": "tv-q10",
+      "prompt": "The past tense of 'teach' is ___.",
+      "options": ["teached", "taught", "teaches", "teaching"],
+      "correctIndex": 1,
+      "explanation": "'Teach' is an irregular verb; its past tense is 'taught', not 'teached'."
+    },
+    {
+      "id": "tv-q11",
+      "prompt": "My father ___ a newspaper every morning.",
+      "options": ["reads", "readed", "reading", "read"],
+      "correctIndex": 0,
+      "explanation": "'Every morning' shows a habit, so the simple present 'reads' is used with the singular subject 'my father'."
+    },
+    {
+      "id": "tv-q12",
+      "prompt": "Next Sunday, we ___ visit our grandmother in Kano.",
+      "options": ["visited", "visits", "visiting", "will visit"],
+      "correctIndex": 3,
+      "explanation": "'Next Sunday' points to the future, so the future form 'will visit' is needed."
+    }
+  ]
+}

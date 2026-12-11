@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Money and Decimals",
+  "slug": "money-and-decimals",
+  "revisionSummary": "One naira is made up of 100 kobo, so ₦5.50 means 5 naira and 50 kobo. When adding or subtracting decimals, always line up the decimal points first.",
+  "flashcards": [
+    {
+      "id": "mnd-1",
+      "front": "₦1 = how many kobo?",
+      "back": "100 kobo (so 25 kobo = ₦0.25)",
+      "tag": "Money"
+    },
+    {
+      "id": "mnd-2",
+      "front": "How do you add decimals?",
+      "back": "Line up the decimal points, then add column by column",
+      "tag": "Decimals"
+    },
+    {
+      "id": "mnd-3",
+      "front": "Write ₦3 and 5 kobo as a decimal",
+      "back": "₦3.05 (the 5 kobo is 0.05, not 0.5)",
+      "tag": "Money"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mnd-q1",
+      "prompt": "Aisha buys a pen for ₦2.50 and an exercise book for ₦3.75. How much does she pay altogether?",
+      "options": ["₦5.25", "₦6.25", "₦6.15", "₦6.75"],
+      "correctIndex": 1,
+      "explanation": "₦2.50 + ₦3.75 = ₦6.25 (line up the decimal points and add)."
+    },
+    {
+      "id": "mnd-q2",
+      "prompt": "Tunde has ₦10.00 and buys groundnuts for ₦4.55. How much change does he receive?",
+      "options": ["₦5.35", "₦5.45", "₦5.55", "₦6.45"],
+      "correctIndex": 1,
+      "explanation": "₦10.00 - ₦4.55 = ₦5.45."
+    },
+    {
+      "id": "mnd-q3",
+      "prompt": "Write \"five naira and fifty kobo\" as a decimal amount.",
+      "options": ["₦55.0", "₦5.05", "₦5.50", "₦0.55"],
+      "correctIndex": 2,
+      "explanation": "Fifty kobo is 50/100 = 0.50 of a naira, so the amount is ₦5.50."
+    },
+    {
+      "id": "mnd-q4",
+      "prompt": "What is 0.7 + 0.4?",
+      "options": ["0.11", "0.3", "1.01", "1.1"],
+      "correctIndex": 3,
+      "explanation": "0.7 + 0.4 = 1.1, because 7 tenths plus 4 tenths is 11 tenths."
+    },
+    {
+      "id": "mnd-q5",
+      "prompt": "One pencil costs ₦15.50. How much do 4 pencils cost?",
+      "options": ["₦60.00", "₦61.00", "₦62.00", "₦620.00"],
+      "correctIndex": 2,
+      "explanation": "₦15.50 × 4 = ₦62.00 (15.50 × 4 = 62)."
+    },
+    {
+      "id": "mnd-q6",
+      "prompt": "Which of these decimals is the largest?",
+      "options": ["0.09", "0.5", "0.85", "0.9"],
+      "correctIndex": 3,
+      "explanation": "0.9 = 0.90, and 0.90 is greater than 0.85, 0.5 and 0.09."
+    },
+    {
+      "id": "mnd-q7",
+      "prompt": "Chidi gives the trader ₦100 for items costing ₦63.25. How much change should he get?",
+      "options": ["₦36.75", "₦37.25", "₦36.25", "₦46.75"],
+      "correctIndex": 0,
+      "explanation": "₦100.00 - ₦63.25 = ₦36.75."
+    },
+    {
+      "id": "mnd-q8",
+      "prompt": "Round ₦4.86 to the nearest naira.",
+      "options": ["₦4.80", "₦4.86", "₦4.90", "₦5.00"],
+      "correctIndex": 3,
+      "explanation": "The kobo digit 86 kobo is more than 50 kobo, so round up to ₦5.00."
+    },
+    {
+      "id": "mnd-q9",
+      "prompt": "Fatima pours 3.25 litres of water from one jug and 2.6 litres from another into a bowl. How many litres of water are in the bowl?",
+      "options": ["5.85", "5.31", "5.95", "5.085"],
+      "correctIndex": 0,
+      "explanation": "3.25 + 2.60 = 5.85 litres."
+    },
+    {
+      "id": "mnd-q10",
+      "prompt": "How many kobo are equal to ₦7.35?",
+      "options": ["73.5 kobo", "735 kobo", "700 kobo", "7,350 kobo"],
+      "correctIndex": 1,
+      "explanation": "₦1 = 100 kobo, so ₦7.35 = 7.35 × 100 = 735 kobo."
+    },
+    {
+      "id": "mnd-q11",
+      "prompt": "Bisi has ₦8.20 and Musa has ₦5.75. How much more money does Bisi have than Musa?",
+      "options": ["₦2.45", "₦3.45", "₦2.55", "₦13.95"],
+      "correctIndex": 0,
+      "explanation": "₦8.20 - ₦5.75 = ₦2.45."
+    },
+    {
+      "id": "mnd-q12",
+      "prompt": "Which decimal amount is equal to 25 kobo?",
+      "options": ["₦2.5", "₦0.52", "₦0.25", "₦25.0"],
+      "correctIndex": 2,
+      "explanation": "25 kobo is 25 out of 100 kobo, which is ₦0.25."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "grade": "year-5",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "States of Matter and Energy",
+  "slug": "states-of-matter-and-energy",
+  "revisionSummary": "Matter exists in three main states: solid (fixed shape and volume), liquid (fixed volume, takes container's shape), and gas (no fixed shape or volume).",
+  "flashcards": [
+    {
+      "id": "sme-1",
+      "front": "What is the process of a liquid changing into a gas at its boiling point?",
+      "back": "Boiling (or vaporization).",
+      "tag": "States of Matter"
+    },
+    {
+      "id": "sme-2",
+      "front": "What is the main source of energy for the Earth?",
+      "back": "The Sun (solar energy).",
+      "tag": "Energy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sme-q1",
+      "prompt": "Which state of matter has a fixed volume but takes the shape of its container?",
+      "options": ["Solid", "Liquid", "Gas", "Plasma"],
+      "correctIndex": 1,
+      "explanation": "Liquids have a definite volume but flow to take the shape of their container."
+    },
+    {
+      "id": "sme-q2",
+      "prompt": "What energy transformation occurs in an electric iron?",
+      "options": [
+        "Chemical to Sound",
+        "Electrical to Heat",
+        "Light to Mechanical",
+        "Heat to Electrical"
+      ],
+      "correctIndex": 1,
+      "explanation": "An electric iron converts electrical energy into heat energy."
+    }
+  ]
+}

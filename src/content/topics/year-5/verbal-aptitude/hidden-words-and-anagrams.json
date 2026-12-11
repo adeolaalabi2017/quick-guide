@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Hidden Words and Anagrams",
+  "slug": "hidden-words-and-anagrams",
+  "revisionSummary": "A hidden word sits inside a sentence, joining the end of one word to the start of the next. An anagram is a word whose letters have been mixed up; rearrange them and use the meaning clue to pick the one correct word.",
+  "flashcards": [
+    {
+      "id": "hwa-1",
+      "front": "What is an anagram?",
+      "back": "A word whose letters are rearranged to form another word, e.g., EARTH becomes HEART.",
+      "tag": "Anagrams"
+    },
+    {
+      "id": "hwa-2",
+      "front": "How do you spot a hidden word?",
+      "back": "Join the last letters of one word to the first letters of the next: 'goodS TRAIn' hides STRAIN.",
+      "tag": "Hidden Words"
+    },
+    {
+      "id": "hwa-3",
+      "front": "Two rearrangements of PLATE are both real words. How do you choose?",
+      "back": "Use the meaning clue in the question — only PETAL names the colourful part of a flower.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hwa-q1",
+      "prompt": "Rearrange the letters of TEAM to make a word meaning 'meat from animals, cooked as food'.",
+      "options": ["MATE", "TAME", "MEAT", "TEAM"],
+      "correctIndex": 2,
+      "explanation": "T-E-M-A rearranged gives M-E-A-T. MATE means a friend and TAME means not wild, so only MEAT matches the meaning."
+    },
+    {
+      "id": "hwa-q2",
+      "prompt": "Rearrange the letters of CHEAT to make a word meaning 'to show someone how to do something'.",
+      "options": ["CATCH", "TEACH", "TEETH", "CHEATS"],
+      "correctIndex": 1,
+      "explanation": "C-H-E-A-T rearranged gives T-E-A-C-H. CATCH and TEETH use the wrong letters, so TEACH is the only answer."
+    },
+    {
+      "id": "hwa-q3",
+      "prompt": "Rearrange the letters of NIGHT to make a word meaning 'a thing or object'.",
+      "options": ["THING", "NIGHT", "THIN", "GIANT"],
+      "correctIndex": 0,
+      "explanation": "N-I-G-H-T rearranged gives T-H-I-N-G. THIN and GIANT do not use all five letters, so THING is the answer."
+    },
+    {
+      "id": "hwa-q4",
+      "prompt": "Rearrange the letters of BELOW to make a word meaning 'the joint in the middle of your arm'.",
+      "options": ["ELBOW", "BOWEL", "LOWER", "GLOBE"],
+      "correctIndex": 0,
+      "explanation": "B-E-L-O-W rearranged gives E-L-B-O-W. BOWEL is also a rearrangement, but it means part of the body's inside, so the meaning picks ELBOW."
+    },
+    {
+      "id": "hwa-q5",
+      "prompt": "A word is hidden in this sentence: 'Stop and watch the goat.' What is the hidden word?",
+      "options": ["GOAT", "PANDA", "WATCH", "STOP"],
+      "correctIndex": 1,
+      "explanation": "Join the last letter of 'stoP', the word 'AND', and the first letter of 'wAtch': P-A-N-D-A spells PANDA. The hidden word is never the obvious word you can already see."
+    },
+    {
+      "id": "hwa-q6",
+      "prompt": "The name of a wild animal is hiding in the word 'battalion'. What is it?",
+      "options": ["BAT", "LION", "TAB", "RAT"],
+      "correctIndex": 1,
+      "explanation": "Reading batta-L-I-O-N, the letters L-I-O-N spell LION. The hidden word runs inside the longer word, not just its first letters."
+    },
+    {
+      "id": "hwa-q7",
+      "prompt": "Rearrange the letters of LAMP to make a word meaning 'the inner part of your hand'.",
+      "options": ["LIMP", "PLUM", "PALM", "LAMP"],
+      "correctIndex": 2,
+      "explanation": "L-A-M-P rearranged gives P-A-L-M. LIMP and PLUM use the wrong letters, so PALM is the only answer."
+    },
+    {
+      "id": "hwa-q8",
+      "prompt": "Rearrange the letters of EARTH to make a word meaning 'the organ that pumps blood'.",
+      "options": ["HATER", "HARE", "HEART", "PARTY"],
+      "correctIndex": 2,
+      "explanation": "E-A-R-T-H rearranged gives H-E-A-R-T. HATER is also a rearrangement, but it means someone who hates, so the meaning picks HEART."
+    },
+    {
+      "id": "hwa-q9",
+      "prompt": "Rearrange the letters of TEARS to make a word meaning 'to look fixedly at something'.",
+      "options": ["STARE", "RATES", "SEATS", "TEARS"],
+      "correctIndex": 0,
+      "explanation": "T-E-A-R-S rearranged gives S-T-A-R-E. RATES and SEATS are also rearrangements, but only STARE means to look fixedly."
+    },
+    {
+      "id": "hwa-q10",
+      "prompt": "A word is hidden in this phrase: 'the goodS TRAIn'. What is the hidden word?",
+      "options": ["GOODS", "TRAIN", "RATS", "STRAIN"],
+      "correctIndex": 3,
+      "explanation": "The last S of 'goods' joined to T-R-A-I-N from 'train' spells STRAIN. GOODS and TRAIN are the words you can already see, so they are not hidden."
+    },
+    {
+      "id": "hwa-q11",
+      "prompt": "Rearrange the letters of PLATE to make a word meaning 'the colourful part of a flower'.",
+      "options": ["PLEAT", "METAL", "LEAPT", "PETAL"],
+      "correctIndex": 3,
+      "explanation": "P-L-A-T-E rearranged gives P-E-T-A-L. PLEAT and LEAPT are also rearrangements, but only PETAL names a part of a flower."
+    },
+    {
+      "id": "hwa-q12",
+      "prompt": "Rearrange the letters of BEARD to make a word meaning 'baked food made from flour'.",
+      "options": ["BARED", "BREAD", "DEBAR", "BEARS"],
+      "correctIndex": 1,
+      "explanation": "B-E-A-R-D rearranged gives B-R-E-A-D. BARED and DEBAR are also rearrangements, but only BREAD matches the meaning."
+    }
+  ]
+}

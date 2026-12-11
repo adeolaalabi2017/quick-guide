@@ -1,0 +1,115 @@
+{
+  "grade": "year-4",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-2",
+  "title": "Sentence Completion",
+  "slug": "sentence-completion",
+  "revisionSummary": "In sentence completion, you choose the word that best fits the gap. Read the whole sentence with each option inside it, and let words like 'because', 'so' and 'but' guide your choice.",
+  "flashcards": [
+    {
+      "id": "sc-1",
+      "front": "What is the first step in a sentence-completion question?",
+      "back": "Read the whole sentence to the end, trying each option in the gap, before you choose.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sc-2",
+      "front": "How do signal words help in sentence completion?",
+      "back": "Words like 'because', 'so', 'although' and 'but' tell you how the missing word must connect to the rest of the sentence.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "sc-3",
+      "front": "The referee ___ the match when it began to rain heavily.",
+      "back": "Abandoned — heavy rain forced the referee to call the match off.",
+      "tag": "Sentence Completion"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sc-q1",
+      "prompt": "The hungry boy ate the whole ___ of rice.",
+      "options": ["plate", "ladder", "needle", "drum"],
+      "correctIndex": 0,
+      "explanation": "Food such as rice is served and eaten from a plate; the other words do not fit the sentence at all."
+    },
+    {
+      "id": "sc-q2",
+      "prompt": "We use a ___ to tell the time.",
+      "options": ["umbrella", "engine", "clock", "banana"],
+      "correctIndex": 2,
+      "explanation": "A clock shows the time of day, so it is the only word that completes the sentence correctly."
+    },
+    {
+      "id": "sc-q3",
+      "prompt": "Birds lay their eggs in a ___.",
+      "options": ["web", "kennel", "stable", "nest"],
+      "correctIndex": 3,
+      "explanation": "Birds build nests and lay their eggs in them; a web belongs to a spider and a kennel to a dog."
+    },
+    {
+      "id": "sc-q4",
+      "prompt": "A place where books are kept for people to read is a ___.",
+      "options": ["market", "library", "kitchen", "hospital"],
+      "correctIndex": 1,
+      "explanation": "Books are kept and read in a library; the other places serve different purposes."
+    },
+    {
+      "id": "sc-q5",
+      "prompt": "The ___ shines brightly in the sky during the day.",
+      "options": ["moon", "star", "cloud", "sun"],
+      "correctIndex": 3,
+      "explanation": "The sun shines in the daytime; the moon and stars are seen mainly at night."
+    },
+    {
+      "id": "sc-q6",
+      "prompt": "Adaeze cut the yam with a sharp ___.",
+      "options": ["spoon", "knife", "broom", "pencil"],
+      "correctIndex": 1,
+      "explanation": "Cutting needs a sharp blade, and a knife is the tool for cutting; a spoon has no edge for cutting."
+    },
+    {
+      "id": "sc-q7",
+      "prompt": "We go to the ___ to see a doctor when we are sick.",
+      "options": ["bakery", "barber's", "hospital", "market"],
+      "correctIndex": 2,
+      "explanation": "Doctors work in a hospital, so that is where we go when we are sick."
+    },
+    {
+      "id": "sc-q8",
+      "prompt": "It was very hot, so my ice cream began to ___.",
+      "options": ["melt", "freeze", "grow", "sleep"],
+      "correctIndex": 0,
+      "explanation": "Heat makes ice cream melt; freezing happens in the cold, which is the opposite of what the sentence says."
+    },
+    {
+      "id": "sc-q9",
+      "prompt": "She used a ___ to sweep the floor.",
+      "options": ["spade", "hammer", "ruler", "broom"],
+      "correctIndex": 3,
+      "explanation": "A broom is the tool for sweeping; a spade digs, a hammer drives nails and a ruler measures."
+    },
+    {
+      "id": "sc-q10",
+      "prompt": "A person who teaches pupils in a school is a ___.",
+      "options": ["farmer", "teacher", "nurse", "driver"],
+      "correctIndex": 1,
+      "explanation": "The sentence says the person teaches pupils, and a teacher is exactly that person."
+    },
+    {
+      "id": "sc-q11",
+      "prompt": "When the rain stopped, a beautiful ___ appeared in the sky.",
+      "options": ["rainbow", "shadow", "lightning", "flood"],
+      "correctIndex": 0,
+      "explanation": "A rainbow appears in the sky when the sun shines after rain; lightning comes with a storm, not after it stops."
+    },
+    {
+      "id": "sc-q12",
+      "prompt": "We wear shoes on our ___.",
+      "options": ["hands", "ears", "feet", "head"],
+      "correctIndex": 2,
+      "explanation": "Shoes are worn on the feet; shoes are too big and the wrong shape for the other body parts."
+    }
+  ]
+}

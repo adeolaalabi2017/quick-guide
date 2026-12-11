@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "verbal-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Advanced Word Relationships",
+  "slug": "word-relationships-advanced",
+  "revisionSummary": "NCEE analogies use subtler relationships: cause and effect, symbol to idea, maker to work, and young form to adult form. Name the relationship in a sentence, then apply it exactly to the second pair.",
+  "flashcards": [
+    {
+      "id": "wra-1",
+      "front": "Which relationship pairs should you watch for at NCEE level?",
+      "back": "Cause and effect, symbol to idea (dove : peace), part to whole, and maker to work (author : novel).",
+      "tag": "Analogies"
+    },
+    {
+      "id": "wra-2",
+      "front": "Dove is to Peace as Crown is to ___?",
+      "back": "Royalty — a dove stands for peace and a crown stands for royalty.",
+      "tag": "Analogies"
+    },
+    {
+      "id": "wra-3",
+      "front": "Tadpole is to Frog as Caterpillar is to ___?",
+      "back": "Butterfly — both pairs show a young form and the creature it grows into.",
+      "tag": "Analogies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "wra-q1",
+      "prompt": "Sculptor is to Chisel as Surgeon is to ___?",
+      "options": ["Hospital", "Scalpel", "Patient", "Bandage"],
+      "correctIndex": 1,
+      "explanation": "A sculptor carves with a chisel; a surgeon operates with a scalpel. Both pairs match a worker with the special tool of the trade."
+    },
+    {
+      "id": "wra-q2",
+      "prompt": "Ignorance is to Education as Darkness is to ___?",
+      "options": ["Night", "Lamp", "Light", "Shadow"],
+      "correctIndex": 2,
+      "explanation": "Education removes ignorance; light removes darkness. Both pairs show something and what drives it away."
+    },
+    {
+      "id": "wra-q3",
+      "prompt": "Chapter is to Book as Scene is to ___?",
+      "options": ["Actor", "Stage", "Play", "Cinema"],
+      "correctIndex": 2,
+      "explanation": "A book is made up of chapters; a play is made up of scenes. Both pairs show a section and the whole work it belongs to."
+    },
+    {
+      "id": "wra-q4",
+      "prompt": "Optimist is to Hopeful as Pessimist is to ___?",
+      "options": ["Cheerful", "Gloomy", "Careless", "Fearless"],
+      "correctIndex": 1,
+      "explanation": "An optimist is a hopeful person; a pessimist expects the worst and is gloomy. The pairs match a type of person with their outlook."
+    },
+    {
+      "id": "wra-q5",
+      "prompt": "Cathedral is to Architect as Painting is to ___?",
+      "options": ["Museum", "Gallery", "Painter", "Canvas"],
+      "correctIndex": 2,
+      "explanation": "An architect designs a cathedral; a painter makes a painting. Both pairs match a finished work with its maker."
+    },
+    {
+      "id": "wra-q6",
+      "prompt": "Menu is to Restaurant as Timetable is to ___?",
+      "options": ["Kitchen", "Hospital", "Market", "School"],
+      "correctIndex": 3,
+      "explanation": "A menu is the list of what a restaurant serves; a timetable is the list of lessons a school follows. Both pairs match a list with the place that uses it."
+    },
+    {
+      "id": "wra-q7",
+      "prompt": "Herd is to Cattle as Swarm is to ___?",
+      "options": ["Fish", "Bees", "Sheep", "Wolves"],
+      "correctIndex": 1,
+      "explanation": "A herd is a group of cattle; a swarm is a group of bees. Both pairs match a collective noun with the animal it describes."
+    },
+    {
+      "id": "wra-q8",
+      "prompt": "Speedometer is to Speed as Odometer is to ___?",
+      "options": ["Speed", "Fuel", "Engine", "Distance"],
+      "correctIndex": 3,
+      "explanation": "A speedometer shows speed; an odometer shows distance travelled. Both pairs match an instrument with what it displays."
+    },
+    {
+      "id": "wra-q9",
+      "prompt": "Tadpole is to Frog as Caterpillar is to ___?",
+      "options": ["Butterfly", "Worm", "Beetle", "Bird"],
+      "correctIndex": 0,
+      "explanation": "A tadpole develops into a frog; a caterpillar develops into a butterfly. Both pairs show a young form and what it grows into."
+    },
+    {
+      "id": "wra-q10",
+      "prompt": "Famine is to Food as Drought is to ___?",
+      "options": ["Sun", "Water", "Heat", "Crops"],
+      "correctIndex": 1,
+      "explanation": "A famine is a serious lack of food; a drought is a serious lack of water. Both pairs name a shortage and what is lacking."
+    },
+    {
+      "id": "wra-q11",
+      "prompt": "Symphony is to Composer as Novel is to ___?",
+      "options": ["Printer", "Reader", "Librarian", "Novelist"],
+      "correctIndex": 3,
+      "explanation": "A composer creates a symphony; a novelist creates a novel. Both pairs match a work with the person who wrote it."
+    },
+    {
+      "id": "wra-q12",
+      "prompt": "Dove is to Peace as Crown is to ___?",
+      "options": ["Royalty", "Victory", "Peace", "Wealth"],
+      "correctIndex": 0,
+      "explanation": "The dove is a symbol of peace; the crown is a symbol of royalty. Both pairs match a symbol with the idea it represents."
+    }
+  ]
+}

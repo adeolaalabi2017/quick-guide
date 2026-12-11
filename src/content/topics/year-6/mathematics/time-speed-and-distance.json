@@ -1,0 +1,115 @@
+{
+  "grade": "year-6",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Time, Speed and Distance",
+  "slug": "time-speed-and-distance",
+  "revisionSummary": "Speed tells us how far something travels in one unit of time: speed = distance ÷ time, distance = speed × time, and time = distance ÷ speed. Speeds are usually given in km/h or m/s.",
+  "flashcards": [
+    {
+      "id": "tsd-1",
+      "front": "What is the formula for distance?",
+      "back": "Distance = speed × time",
+      "tag": "Speed"
+    },
+    {
+      "id": "tsd-2",
+      "front": "What is the formula for speed?",
+      "back": "Speed = distance ÷ time",
+      "tag": "Speed"
+    },
+    {
+      "id": "tsd-3",
+      "front": "1½ hours = how many minutes?",
+      "back": "90 minutes (1 hour = 60 minutes, half an hour = 30 minutes)",
+      "tag": "Time"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tsd-q1",
+      "prompt": "A car travels 180 km in 3 hours. What is its average speed?",
+      "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+      "correctIndex": 2,
+      "explanation": "Speed = distance ÷ time = 180 ÷ 3 = 60 km/h."
+    },
+    {
+      "id": "tsd-q2",
+      "prompt": "A lorry moves at 80 km/h for 2½ hours. How far does it travel?",
+      "options": ["160 km", "200 km", "205 km", "220 km"],
+      "correctIndex": 1,
+      "explanation": "Distance = 80 × 2.5 = 200 km."
+    },
+    {
+      "id": "tsd-q3",
+      "prompt": "How long will a bus take to travel 240 km at a steady speed of 60 km/h?",
+      "options": ["3 hours", "4 hours", "5 hours", "6 hours"],
+      "correctIndex": 1,
+      "explanation": "Time = distance ÷ speed = 240 ÷ 60 = 4 hours."
+    },
+    {
+      "id": "tsd-q4",
+      "prompt": "A train covers 45 km every hour. How far does it travel in 4 hours?",
+      "options": ["160 km", "170 km", "180 km", "190 km"],
+      "correctIndex": 2,
+      "explanation": "Distance = 45 × 4 = 180 km."
+    },
+    {
+      "id": "tsd-q5",
+      "prompt": "How many minutes are in 1½ hours?",
+      "options": ["90 minutes", "75 minutes", "80 minutes", "100 minutes"],
+      "correctIndex": 0,
+      "explanation": "1 hour = 60 minutes and half an hour = 30 minutes, so 60 + 30 = 90 minutes."
+    },
+    {
+      "id": "tsd-q6",
+      "prompt": "A bus leaves Lagos at 8:00 am and arrives in Ibadan at 10:30 am. How long did the journey take?",
+      "options": ["1 hour 30 minutes", "2 hours", "2 hours 30 minutes", "3 hours"],
+      "correctIndex": 2,
+      "explanation": "From 8:00 am to 10:30 am is 2 hours 30 minutes."
+    },
+    {
+      "id": "tsd-q7",
+      "prompt": "A cyclist covers 30 km in 2 hours. What is her average speed?",
+      "options": ["10 km/h", "15 km/h", "20 km/h", "60 km/h"],
+      "correctIndex": 1,
+      "explanation": "Speed = 30 ÷ 2 = 15 km/h."
+    },
+    {
+      "id": "tsd-q8",
+      "prompt": "How long does a journey of 320 km take at a steady speed of 80 km/h?",
+      "options": ["40 hours", "3 hours", "32 hours", "4 hours"],
+      "correctIndex": 3,
+      "explanation": "Time = 320 ÷ 80 = 4 hours."
+    },
+    {
+      "id": "tsd-q9",
+      "prompt": "A car travels 150 km in 2 hours 30 minutes. What is its average speed?",
+      "options": ["60 km/h", "55 km/h", "65 km/h", "75 km/h"],
+      "correctIndex": 0,
+      "explanation": "2 hours 30 minutes = 2.5 hours, so speed = 150 ÷ 2.5 = 60 km/h."
+    },
+    {
+      "id": "tsd-q10",
+      "prompt": "Ngozi runs 400 m in 80 seconds. What is her speed in metres per second?",
+      "options": ["5 m/s", "8 m/s", "40 m/s", "50 m/s"],
+      "correctIndex": 0,
+      "explanation": "Speed = 400 ÷ 80 = 5 m/s."
+    },
+    {
+      "id": "tsd-q11",
+      "prompt": "A bus covers 210 km in 3 hours. At the same speed, how far will it travel in 5 hours?",
+      "options": ["280 km", "315 km", "345 km", "350 km"],
+      "correctIndex": 3,
+      "explanation": "Speed = 210 ÷ 3 = 70 km/h, so in 5 hours it covers 70 × 5 = 350 km."
+    },
+    {
+      "id": "tsd-q12",
+      "prompt": "An aero plane flies 900 km in 1 hour 30 minutes. What is its average speed?",
+      "options": ["300 km/h", "450 km/h", "500 km/h", "600 km/h"],
+      "correctIndex": 3,
+      "explanation": "1 hour 30 minutes = 1.5 hours, so speed = 900 ÷ 1.5 = 600 km/h."
+    }
+  ]
+}

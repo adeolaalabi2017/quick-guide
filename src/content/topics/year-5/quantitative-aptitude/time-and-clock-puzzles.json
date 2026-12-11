@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-3",
+  "title": "Time and Clock Puzzles",
+  "slug": "time-and-clock-puzzles",
+  "revisionSummary": "Clock puzzles test reading the clock face and adding or subtracting hours and minutes. Remember the whole clock face is 360°, each hour mark is 30° apart, and the minute hand sweeps 360° in 60 minutes.",
+  "flashcards": [
+    {
+      "id": "tcp-1",
+      "front": "How do you find the angle between the clock hands at 3:00?",
+      "back": "Each hour space is 360° ÷ 12 = 30°. At 3:00 the hands are 3 hour spaces apart, so 3 × 30° = 90°.",
+      "tag": "Clocks"
+    },
+    {
+      "id": "tcp-2",
+      "front": "How do you add time like 1 hour 45 minutes to 4:15?",
+      "back": "Add the minutes first (15 + 45 = 60 minutes = 1 hour), then add the hours: 4:15 + 1 h 45 min = 6:00.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "tcp-3",
+      "front": "How do you correct a watch that is running fast?",
+      "back": "Subtract the extra minutes from the time shown. A watch 15 minutes fast showing 2:35 means the real time is 2:20.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tcp-q1",
+      "prompt": "A clock shows exactly 3:00. What is the angle between the hour hand and the minute hand?",
+      "options": ["90°", "180°", "60°", "360°"],
+      "correctIndex": 0,
+      "explanation": "The hands are 3 hour spaces apart and each space is 30°, so 3 × 30° = 90°."
+    },
+    {
+      "id": "tcp-q2",
+      "prompt": "School starts at 8:00 and break begins at 10:30. How long is that?",
+      "options": ["2 hours", "3 hours", "2 hours 30 minutes", "1 hour 30 minutes"],
+      "correctIndex": 2,
+      "explanation": "From 8:00 to 10:30 is 2 hours 30 minutes."
+    },
+    {
+      "id": "tcp-q3",
+      "prompt": "A film starts at 4:15 pm and lasts 1 hour 45 minutes. What time does it end?",
+      "options": ["5:00 pm", "6:00 pm", "6:15 pm", "5:45 pm"],
+      "correctIndex": 1,
+      "explanation": "4:15 + 1 hour = 5:15, then 5:15 + 45 minutes = 6:00 pm."
+    },
+    {
+      "id": "tcp-q4",
+      "prompt": "A train leaves Lagos at 9:40 am and the journey takes 2 hours 50 minutes. What time does it arrive?",
+      "options": ["12:10 pm", "12:40 pm", "11:30 am", "12:30 pm"],
+      "correctIndex": 3,
+      "explanation": "9:40 + 2 hours = 11:40, then 11:40 + 50 minutes = 12:30 pm."
+    },
+    {
+      "id": "tcp-q5",
+      "prompt": "On a clock face, the hour hand points exactly at 4 and the minute hand points at 12. What time is it?",
+      "options": ["4:00", "12:04", "4:12", "10:00"],
+      "correctIndex": 0,
+      "explanation": "The hour hand on 4 and the minute hand on 12 mean exactly 4 o'clock, 4:00."
+    },
+    {
+      "id": "tcp-q6",
+      "prompt": "Ada's watch is 15 minutes fast. It shows 2:35. What is the actual time?",
+      "options": ["2:50", "2:35", "2:20", "2:45"],
+      "correctIndex": 2,
+      "explanation": "A fast watch shows too much time, so subtract: 2:35 − 15 minutes = 2:20."
+    },
+    {
+      "id": "tcp-q7",
+      "prompt": "How many minutes are there from 11:45 to 12:20?",
+      "options": ["25 minutes", "35 minutes", "45 minutes", "65 minutes"],
+      "correctIndex": 1,
+      "explanation": "11:45 to 12:00 is 15 minutes, and 12:00 to 12:20 is 20 minutes, so 15 + 20 = 35 minutes."
+    },
+    {
+      "id": "tcp-q8",
+      "prompt": "Tunde goes to sleep at 9:00 pm and wakes at 6:00 am. How many hours did he sleep?",
+      "options": ["10 hours", "8 hours", "15 hours", "9 hours"],
+      "correctIndex": 3,
+      "explanation": "9:00 pm to 12:00 midnight is 3 hours, and midnight to 6:00 am is 6 hours, so 3 + 6 = 9 hours."
+    },
+    {
+      "id": "tcp-q9",
+      "prompt": "A bus leaves the stop every 20 minutes. One bus leaves at 7:40. What time does the next bus leave?",
+      "options": ["8:00", "8:20", "7:60", "8:10"],
+      "correctIndex": 0,
+      "explanation": "Add 20 minutes to 7:40: 7:40 + 20 minutes = 8:00."
+    },
+    {
+      "id": "tcp-q10",
+      "prompt": "180 minutes is the same as how many hours?",
+      "options": ["2 hours", "4 hours", "3 hours", "30 hours"],
+      "correctIndex": 2,
+      "explanation": "There are 60 minutes in an hour, so 180 ÷ 60 = 3 hours."
+    },
+    {
+      "id": "tcp-q11",
+      "prompt": "An exam starts at 9:15 am and lasts 2 hours 30 minutes. What time does it end?",
+      "options": ["11:15 am", "11:45 am", "12:15 pm", "11:30 am"],
+      "correctIndex": 1,
+      "explanation": "9:15 + 2 hours = 11:15, then 11:15 + 30 minutes = 11:45 am."
+    },
+    {
+      "id": "tcp-q12",
+      "prompt": "The minute hand of a clock moves from pointing at 12 to pointing at 6. How many minutes have passed?",
+      "options": ["60 minutes", "6 minutes", "12 minutes", "30 minutes"],
+      "correctIndex": 3,
+      "explanation": "Each number on the clock is 5 minutes for the minute hand. From 12 to 6 is 6 spaces, so 6 × 5 = 30 minutes."
+    }
+  ]
+}

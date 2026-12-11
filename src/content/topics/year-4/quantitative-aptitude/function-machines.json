@@ -1,0 +1,59 @@
+{
+  "grade": "year-4",
+  "subject": "quantitative-aptitude",
+  "paper": "paper-2",
+  "term": "term-1",
+  "title": "Function Machines",
+  "slug": "function-machines",
+  "revisionSummary": "A function machine takes an input number, applies a fixed rule, and gives an output number. In NCEE Quantitative Aptitude, test each example pair to find the rule (try multiply, add, or two steps), then apply it to the missing pair.",
+  "flashcards": [
+    {
+      "id": "fm-1",
+      "front": "What is a function machine?",
+      "back": "A diagram like [ 3 -> 6 ] where the input number becomes the output number by one fixed rule.",
+      "tag": "Basics"
+    },
+    {
+      "id": "fm-2",
+      "front": "How do you find the rule of a function machine?",
+      "back": "Test each example pair: divide output by input (for ×), subtract input from output (for +), or combine both for two-step rules.",
+      "tag": "Strategy"
+    },
+    {
+      "id": "fm-3",
+      "front": "What if the output is missing and you know the rule?",
+      "back": "Apply the rule to the input. If the INPUT is missing, work backwards with the opposite operation: divide or subtract.",
+      "tag": "Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fm-q1",
+      "prompt": "Study the machine [ 3 -> 6 ], [ 5 -> 10 ], [ 7 -> 14 ] (rule: multiply by 2). Now find: [ 4 -> 8 ], [ 9 -> 18 ], [ 6 -> ? ]",
+      "options": ["10", "12", "14", "16"],
+      "correctIndex": 1,
+      "explanation": "The rule is ×2: 4 × 2 = 8 and 9 × 2 = 18, so 6 × 2 = 12."
+    },
+    {
+      "id": "fm-q2",
+      "prompt": "Using the machine [ 3 -> 6 ] (rule: ×2), find the missing INPUT: [ 2 -> 4 ], [ ? -> 16 ], [ 7 -> 14 ]",
+      "options": ["5", "6", "8", "9"],
+      "correctIndex": 2,
+      "explanation": "Work backwards: the output is 16, so the input is 16 ÷ 2 = 8. Check: 8 × 2 = 16."
+    },
+    {
+      "id": "fm-q3",
+      "prompt": "Study [ 3 -> 7 ], [ 5 -> 11 ], [ 7 -> 15 ]. The rule is ×2 then +1. What is the output for input 6?",
+      "options": ["11", "12", "13", "14"],
+      "correctIndex": 2,
+      "explanation": "Apply the rule: (6 × 2) + 1 = 12 + 1 = 13."
+    },
+    {
+      "id": "fm-q4",
+      "prompt": "In the machine [ 10 -> 20 ], [ 15 -> 30 ], find the missing input: [ ? -> 40 ]",
+      "options": ["15", "20", "25", "30"],
+      "correctIndex": 1,
+      "explanation": "The rule is ×2, so work backwards: 40 ÷ 2 = 20. Check: 20 × 2 = 40."
+    }
+  ]
+}

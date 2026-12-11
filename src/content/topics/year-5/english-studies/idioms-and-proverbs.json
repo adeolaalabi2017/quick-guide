@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Idioms and Proverbs",
+  "slug": "idioms-and-proverbs",
+  "revisionSummary": "An idiom is a phrase whose meaning is different from the ordinary meanings of its words, such as 'under the weather'. A proverb is a short wise saying that gives advice, such as 'Make hay while the sun shines'.",
+  "flashcards": [
+    {
+      "id": "ip-1",
+      "front": "What does 'once in a blue moon' mean?",
+      "back": "Very rarely.",
+      "tag": "Idioms"
+    },
+    {
+      "id": "ip-2",
+      "front": "Complete the proverb: 'A journey of a thousand miles begins with ___.",
+      "back": "A single step.",
+      "tag": "Proverbs"
+    },
+    {
+      "id": "ip-3",
+      "front": "What does 'put all your eggs in one basket' mean?",
+      "back": "To risk everything you have on one single plan or chance.",
+      "tag": "Idioms"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ip-q1",
+      "prompt": "What does the idiom 'raining cats and dogs' mean?",
+      "options": ["pets are falling from the sky", "a storm is coming tomorrow", "the sky is clear", "it is raining heavily"],
+      "correctIndex": 3,
+      "explanation": "The idiom simply means that it is raining very heavily; no animals are involved."
+    },
+    {
+      "id": "ip-q2",
+      "prompt": "Complete the proverb: 'Make hay while the sun ___.",
+      "options": ["shines", "sets", "rises", "sleeps"],
+      "correctIndex": 0,
+      "explanation": "The proverb means to use a good opportunity while it lasts."
+    },
+    {
+      "id": "ip-q3",
+      "prompt": "What does the idiom 'let sleeping dogs lie' mean?",
+      "options": ["wake the dog up", "sleep early", "avoid stirring up old trouble", "keep a pet dog"],
+      "correctIndex": 2,
+      "explanation": "The idiom advises us not to bring up an old problem that may cause trouble again."
+    },
+    {
+      "id": "ip-q4",
+      "prompt": "Complete the proverb: 'Half a loaf is ___ than no bread.'",
+      "options": ["worse", "better", "less", "sweeter"],
+      "correctIndex": 1,
+      "explanation": "The proverb teaches that getting some of what you want is better than getting nothing."
+    },
+    {
+      "id": "ip-q5",
+      "prompt": "If Emeka is 'under the weather', he is ___.",
+      "options": ["feeling ill", "standing in the rain", "very happy", "hiding outside"],
+      "correctIndex": 0,
+      "explanation": "'Under the weather' is an idiom that means slightly sick or unwell."
+    },
+    {
+      "id": "ip-q6",
+      "prompt": "What does the idiom 'burn the midnight oil' mean?",
+      "options": ["waste kerosene", "cook late at night", "sleep very early", "work or study late into the night"],
+      "correctIndex": 3,
+      "explanation": "Long ago people used oil lamps, so 'burning the midnight oil' means working or studying far into the night."
+    },
+    {
+      "id": "ip-q7",
+      "prompt": "Complete the proverb: 'The early bird catches the ___.",
+      "options": ["fish", "insect", "worm", "ball"],
+      "correctIndex": 2,
+      "explanation": "The proverb teaches that people who start early or act first succeed."
+    },
+    {
+      "id": "ip-q8",
+      "prompt": "If a new pupil 'breaks the ice' in class, he or she ___.",
+      "options": ["breaks a window", "starts a conversation to remove shyness", "swims in cold water", "arrives late"],
+      "correctIndex": 1,
+      "explanation": "To 'break the ice' is to do or say something that makes shy people relax and start talking."
+    },
+    {
+      "id": "ip-q9",
+      "prompt": "What does the idiom 'at the eleventh hour' mean?",
+      "options": ["exactly eleven o'clock", "very early", "for eleven minutes", "at the last possible moment"],
+      "correctIndex": 3,
+      "explanation": "'At the eleventh hour' means just in time, at the very last moment before it is too late."
+    },
+    {
+      "id": "ip-q10",
+      "prompt": "Complete the proverb: 'Where there is a will, there is a ___.",
+      "options": ["road", "way", "bridge", "gate"],
+      "correctIndex": 1,
+      "explanation": "The proverb teaches that a determined person will always find a way to succeed."
+    },
+    {
+      "id": "ip-q11",
+      "prompt": "What does the idiom 'in hot water' mean?",
+      "options": ["swimming", "in trouble", "very warm", "cooking"],
+      "correctIndex": 1,
+      "explanation": "To be 'in hot water' is to be in trouble, often with parents or teachers."
+    },
+    {
+      "id": "ip-q12",
+      "prompt": "Complete the proverb: 'Actions speak louder than ___.",
+      "options": ["drums", "music", "words", "noise"],
+      "correctIndex": 2,
+      "explanation": "The proverb teaches that what people do matters more than what they only say."
+    }
+  ]
+}

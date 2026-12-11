@@ -1,0 +1,115 @@
+{
+  "grade": "year-5",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-1",
+  "title": "Spelling and Homophones",
+  "slug": "spelling-and-homophones",
+  "revisionSummary": "Homophones are words that sound the same but have different spellings and meanings, such as 'there', 'their' and 'they're'. Careful spelling follows common rules, like 'i' before 'e' except after 'c' (believe, receive).",
+  "flashcards": [
+    {
+      "id": "sh-1",
+      "front": "What is the difference between 'their' and 'there'?",
+      "back": "'Their' shows possession (their books); 'there' points to a place (over there).",
+      "tag": "Homophones"
+    },
+    {
+      "id": "sh-2",
+      "front": "Which spelling rule helps with 'believe' and 'receive'?",
+      "back": "'I' before 'e' except after 'c': believe, but receive.",
+      "tag": "Spelling"
+    },
+    {
+      "id": "sh-3",
+      "front": "Which word shows possession: 'it's' or 'its'?",
+      "back": "'Its' shows possession (the goat hurt its leg); 'it's' means 'it is'.",
+      "tag": "Homophones"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh-q1",
+      "prompt": "Choose the correct word: 'The pupils left ___ books in the classroom.'",
+      "options": ["their", "there", "they're", "thier"],
+      "correctIndex": 0,
+      "explanation": "'Their' shows that the books belong to the pupils."
+    },
+    {
+      "id": "sh-q2",
+      "prompt": "Which word is spelt correctly?",
+      "options": ["recieve", "beleive", "believe", "acheive"],
+      "correctIndex": 2,
+      "explanation": "Follow the rule 'i' before 'e' except after 'c': believe. (After 'c' it becomes 'ei', as in receive.)"
+    },
+    {
+      "id": "sh-q3",
+      "prompt": "Choose the correct homophone: 'We could ___ the drums from our house.'",
+      "options": ["here", "hear", "hare", "heer"],
+      "correctIndex": 1,
+      "explanation": "'Hear' means to listen with the ears; 'here' means in this place."
+    },
+    {
+      "id": "sh-q4",
+      "prompt": "Choose the correct word: '___ going to the market with Mama.'",
+      "options": ["Their", "There", "Its", "They're"],
+      "correctIndex": 3,
+      "explanation": "'They're' is short for 'they are', which is what the sentence needs."
+    },
+    {
+      "id": "sh-q5",
+      "prompt": "Which word is spelt correctly?",
+      "options": ["freind", "frend", "friend", "firned"],
+      "correctIndex": 2,
+      "explanation": "Remember: 'i' before 'e' except after 'c', so it is spelled f-r-i-e-n-d."
+    },
+    {
+      "id": "sh-q6",
+      "prompt": "Choose the correct homophone: 'Please put the parcel over ___.",
+      "options": ["their", "hear", "there", "they're"],
+      "correctIndex": 2,
+      "explanation": "'There' points to a place; 'their' shows possession and 'they're' means 'they are'."
+    },
+    {
+      "id": "sh-q7",
+      "prompt": "Which word is spelt correctly?",
+      "options": ["necessary", "neccessary", "necesary", "nesessary"],
+      "correctIndex": 0,
+      "explanation": "'Necessary' has one 'c' and double 's': one collar and two sleeves."
+    },
+    {
+      "id": "sh-q8",
+      "prompt": "Choose the correct homophone: 'We shall ___ our new teacher tomorrow.'",
+      "options": ["meat", "mete", "mite", "meet"],
+      "correctIndex": 3,
+      "explanation": "'Meet' means to come face to face with someone; 'meat' is the food we eat."
+    },
+    {
+      "id": "sh-q9",
+      "prompt": "Which word is spelt correctly?",
+      "options": ["tommorrow", "tomorow", "tomorrow", "tommorow"],
+      "correctIndex": 2,
+      "explanation": "'Tomorrow' has one 'm', double 'r' and ends with 'ow': to-mor-row."
+    },
+    {
+      "id": "sh-q10",
+      "prompt": "Choose the correct homophone: 'After one ___, we shall write the test.'",
+      "options": ["weak", "week", "weeke", "wik"],
+      "correctIndex": 1,
+      "explanation": "A 'week' is a period of seven days; 'weak' means not strong."
+    },
+    {
+      "id": "sh-q11",
+      "prompt": "Choose the correct word: 'The goat hurt ___ leg.'",
+      "options": ["its", "it's", "its'", "it is"],
+      "correctIndex": 0,
+      "explanation": "'Its' shows that the leg belongs to the goat; 'it's' means 'it is'."
+    },
+    {
+      "id": "sh-q12",
+      "prompt": "Choose the correct homophone: 'Mama bought some ___ at the butcher's.'",
+      "options": ["meet", "mate", "mite", "meat"],
+      "correctIndex": 3,
+      "explanation": "'Meat' is food from animals, sold at the butcher's; 'meet' means to see someone."
+    }
+  ]
+}
