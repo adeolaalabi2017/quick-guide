@@ -84,6 +84,11 @@ export function getEarnedBadges(state: ProgressState): Badge[] {
   return BADGES.filter((b) => earned.includes(b.id));
 }
 
+export function getNewlyEarnedBadges(prev: ProgressState, next: ProgressState): Badge[] {
+  const prevIds = new Set(getEarnedBadges(prev).map((b) => b.id));
+  return getEarnedBadges(next).filter((b) => !prevIds.has(b.id));
+}
+
 export type BadgeTier = 'bronze' | 'silver' | 'gold';
 
 export interface Badge {

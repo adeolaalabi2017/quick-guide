@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'preact/hooks';
-import { decodeReport } from '../../lib/progressStore';
+import { decodeReport, encodeReportLink, loadProgress } from '../../lib/progressStore';
 
 export default function ReportViewer() {
   const [report, setReport] = useState<ReturnType<typeof decodeReport>>(null);
@@ -14,18 +14,39 @@ export default function ReportViewer() {
     setChecked(true);
   }, []);
 
+  function loadLocalReport() {
+    const state = loadProgress();
+    const url = encodeReportLink('Quick Guide Pupil', state);
+    const query = url.split('?report=')[1];
+    if (query) {
+      setReport(decodeReport(query));
+    }
+  }
+
   if (!checked) return <div class="text-center py-12 text-slate-500">Loading report...</div>;
 
   if (!report) {
     return (
-      <div class="max-w-lg mx-auto bg-white p-8 rounded-2xl border border-slate-200 text-center">
-        <h2 class="text-xl font-bold text-slate-900 mb-2">No Valid Report Found</h2>
-        <p class="text-sm text-slate-600 mb-4">
-          Ask the pupil to share their progress link from the NCEE Prep dashboard.
+      <div class="max-w-lg mx-auto bg-white p-8 rounded-2xl text-center shadow-sm">
+        <h1 class="text-xl font-bold text-slate-900 mb-2">Progress Report</h1>
+        <p class="text-sm text-slate-600 mb-6">
+          Open a shared link from a pupil, or view the progress saved on this device.
         </p>
-        <a href="/" class="text-[#009933] font-semibold hover:underline">
-          ← Back to Home
-        </a>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button
+            type="button"
+            onClick={loadLocalReport}
+            class="min-h-[44px] px-5 py-2.5 rounded-xl bg-brand-emerald text-white text-sm font-bold hover:bg-brand-emeraldDark cursor-pointer transition"
+          >
+            View My Device Progress
+          </button>
+          <a
+            href="/"
+            class="inline-flex items-center min-h-[44px] px-5 py-2.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-bold hover:bg-slate-200 transition"
+          >
+            ← Back to Home
+          </a>
+        </div>
       </div>
     );
   }
@@ -40,10 +61,10 @@ export default function ReportViewer() {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // Background & Border
+    // Background & Border (brand emerald + gold)
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, 900, 600);
-    ctx.strokeStyle = '#1d4ed8';
+    ctx.strokeStyle = '#007A29';
     ctx.lineWidth = 14;
     ctx.strokeRect(24, 24, 852, 552);
     ctx.strokeStyle = '#f59e0b';
@@ -51,7 +72,7 @@ export default function ReportViewer() {
     ctx.strokeRect(42, 42, 816, 516);
 
     // Text
-    ctx.fillStyle = '#009933';
+    ctx.fillStyle = '#0B2117';
     ctx.font = 'bold 36px sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText('QUICK GUIDE NIGERIA', 450, 120);
@@ -83,41 +104,46 @@ export default function ReportViewer() {
   }
 
   return (
-    <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+    <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-sm space-y-6">
+      <div class="flex items-center justify-between pb-2">
         <div>
-          <div class="text-xs font-bold uppercase tracking-wide text-[#009933]">
+          <div class="text-xs font-bold text-brand-emerald">
             Quick Guide Progress Report
           </div>
           <h1 class="text-2xl font-bold text-slate-900">{report.n}</h1>
-          <div class="text-sm text-slate-500 capitalize">Track: {report.g.replace('-', ' ')}</div>
+          <div class="text-sm text-slate-600 capitalize">Track: {report.g.replace('-', ' ')}</div>
         </div>
         <div class="text-right">
-          <div class="text-2xl font-extrabold text-amber-600">🔥 {report.s}d</div>
-          <div class="text-xs text-slate-500">Study Streak</div>
+          <div class="text-2xl font-extrabold text-amber-700">
+            <span aria-hidden="true">🔥 </span>{report.s}d
+          </div>
+          <div class="text-xs text-slate-600">Study Streak</div>
         </div>
       </div>
 
       <div class="grid grid-cols-2 gap-4">
         <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
-          <div class="text-2xl font-bold text-emerald-700">{report.m}</div>
-          <div class="text-xs font-medium text-emerald-800">Flashcards Mastered</div>
+          <div class="text-2xl font-bold text-emerald-800">{report.m}</div>
+          <div class="text-xs font-medium text-emerald-900">Flashcards Mastered</div>
         </div>
         <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
-          <div class="text-2xl font-bold text-amber-700">{report.l}</div>
-          <div class="text-xs font-medium text-amber-800">Cards Still Learning</div>
+          <div class="text-2xl font-bold text-amber-800">{report.l}</div>
+          <div class="text-xs font-medium text-amber-900">Cards Still Learning</div>
         </div>
       </div>
 
       {hasHighScore && (
         <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <div class="font-bold text-[#0D1F17] text-sm">🏅 80%+ Achievement Unlocked!</div>
-            <div class="text-xs text-[#007A29]">Download your printable NCEE Prep Certificate.</div>
+            <div class="font-bold text-brand-ink text-sm">
+              <span aria-hidden="true">🏅 </span>80%+ Achievement Unlocked!
+            </div>
+            <div class="text-xs text-brand-emerald">Download your printable NCEE Prep Certificate.</div>
           </div>
           <button
+            type="button"
             onClick={downloadCertificate}
-            class="px-4 py-2 rounded-xl bg-[#009933] text-white text-sm font-semibold hover:bg-[#007A29] cursor-pointer"
+            class="min-h-[44px] px-4 py-2 rounded-xl bg-brand-emerald text-white text-sm font-bold hover:bg-brand-emeraldDark cursor-pointer transition"
           >
             Download PNG Certificate
           </button>

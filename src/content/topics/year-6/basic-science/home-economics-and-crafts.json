@@ -1,0 +1,52 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Home Economics and Local Crafts",
+  "slug": "home-economics-and-crafts",
+  "revisionSummary": "Home Economics teaches practical skills for caring for ourselves, our clothes, and our homes. Knowing basic sewing tools (needle, thimble, tape measure), kitchen utensils, and traditional Nigerian crafts (pottery, weaving, tie-and-dye) is key for NCEE Vocational and Basic Science questions.",
+  "flashcards": [
+    {
+      "id": "hec-1",
+      "front": "What is a thimble used for in sewing?",
+      "back": "It is worn on the finger to protect it while pushing a needle through thick fabric.",
+      "tag": "Sewing Tools"
+    },
+    {
+      "id": "hec-2",
+      "front": "Name three common Nigerian local crafts.",
+      "back": "Pottery (clay pots), cloth weaving (e.g., Aso-Oke), and tie-and-dye (Adire).",
+      "tag": "Local Crafts"
+    },
+    {
+      "id": "hec-3",
+      "front": "Why should perishable foods like meat and milk be stored in a refrigerator?",
+      "back": "Cold temperatures slow down the growth of bacteria that cause food spoilage.",
+      "tag": "Home Management"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hec-q1",
+      "prompt": "Which sewing tool is used to take body measurements before cutting fabric?",
+      "options": ["Thimble", "Tape measure", "Seam ripper", "Pin cushion"],
+      "correctIndex": 1,
+      "explanation": "A tape measure is flexible and marked in centimetres/inches for taking body measurements."
+    },
+    {
+      "id": "hec-q2",
+      "prompt": "Which Nigerian craft involves tying fabric with string and dipping it into dye?",
+      "options": ["Pottery", "Blacksmithing", "Tie-and-dye (Adire)", "Wood carving"],
+      "correctIndex": 2,
+      "explanation": "Adire is a traditional Nigerian tie-and-dye textile craft."
+    },
+    {
+      "id": "hec-q3",
+      "prompt": "Which kitchen utensil is best for separating solid particles from liquid, such as pap or tea?",
+      "options": ["Grater", "Sieve / Strainer", "Rolling pin", "Mortar and pestle"],
+      "correctIndex": 1,
+      "explanation": "A sieve or strainer lets liquid pass through while holding back solid particles."
+    }
+  ]
+}

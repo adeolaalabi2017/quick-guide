@@ -1,0 +1,44 @@
+{
+  "grade": "year-5",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Reading Comprehension and Main Ideas",
+  "slug": "reading-comprehension-intermediate",
+  "revisionSummary": "At Year 5, comprehension goes beyond literal facts to identifying the main idea of a paragraph and understanding how characters feel based on their actions.",
+  "flashcards": [
+    {
+      "id": "rci-1",
+      "front": "Where is the main idea of a paragraph often found?",
+      "back": "Often in the first (topic) sentence or summed up in the last sentence.",
+      "tag": "Main Idea"
+    },
+    {
+      "id": "rci-2",
+      "front": "How can you tell how a character feels if the story does not say it?",
+      "back": "Look at what the character says and does (their actions and words).",
+      "tag": "Character Clues"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rci-q1",
+      "prompt": "Passage: 'Tunde smiled broadly, jumped up, and hugged his sister when he saw his exam results.' How did Tunde feel?",
+      "options": ["Disappointed", "Angry", "Very happy", "Tired"],
+      "correctIndex": 2,
+      "explanation": "Smiling broadly, jumping up, and hugging his sister show that Tunde was very happy."
+    },
+    {
+      "id": "rci-q2",
+      "prompt": "Passage: 'Washing your hands with soap before eating removes germs and keeps your stomach healthy.' What is this passage mainly about?",
+      "options": [
+        "How to cook healthy food",
+        "Why handwashing before eating is important",
+        "Where germs live in the kitchen",
+        "How to buy soap"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sentence explains the benefit of washing hands with soap before eating."
+    }
+  ]
+}

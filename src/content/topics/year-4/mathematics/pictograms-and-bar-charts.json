@@ -1,0 +1,39 @@
+{
+  "grade": "year-4",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Pictograms and Bar Charts",
+  "slug": "pictograms-and-bar-charts",
+  "revisionSummary": "Pictograms use pictures or symbols to show data—always check the key to see how many items each symbol stands for. Bar charts use rectangular bars whose heights show the frequency of each category.",
+  "flashcards": [
+    {
+      "id": "pbc-1",
+      "front": "What is the most important thing to check on a pictogram?",
+      "back": "The key, which tells you how many items each picture or symbol represents.",
+      "tag": "Pictograms"
+    },
+    {
+      "id": "pbc-2",
+      "front": "In a bar chart, what does the height of each bar show?",
+      "back": "The frequency (how many) for that category.",
+      "tag": "Bar Charts"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pbc-q1",
+      "prompt": "In a pictogram, 1 star = 5 pupils. How many pupils do 4 stars represent?",
+      "options": ["9", "15", "20", "25"],
+      "correctIndex": 2,
+      "explanation": "4 stars × 5 pupils per star = 20 pupils."
+    },
+    {
+      "id": "pbc-q2",
+      "prompt": "A bar chart shows favourite fruits: Mango = 12, Banana = 8, Orange = 15, Apple = 5. Which fruit is the most popular?",
+      "options": ["Mango", "Banana", "Orange", "Apple"],
+      "correctIndex": 2,
+      "explanation": "Orange has the highest number (15), so it is the most popular."
+    }
+  ]
+}

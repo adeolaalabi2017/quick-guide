@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Basic Algebra and Simple Equations",
+  "slug": "basic-algebra-and-equations",
+  "revisionSummary": "Algebra uses letters (like x or y) to represent unknown numbers. To solve an equation, perform the same inverse operation on both sides—undo addition with subtraction and multiplication with division—so the equation stays balanced.",
+  "flashcards": [
+    {
+      "id": "alg-1",
+      "front": "What is a variable in algebra?",
+      "back": "A letter (such as x, y, or n) that stands for an unknown number.",
+      "tag": "Algebra Basics"
+    },
+    {
+      "id": "alg-2",
+      "front": "How do you solve x + 9 = 17?",
+      "back": "Subtract 9 from both sides: x = 17 - 9 = 8.",
+      "tag": "Solving Equations"
+    },
+    {
+      "id": "alg-3",
+      "front": "How do you solve 4y = 28?",
+      "back": "Divide both sides by 4: y = 28 ÷ 4 = 7.",
+      "tag": "Solving Equations"
+    }
+  ],
+  "questions": [
+    {
+      "id": "alg-q1",
+      "prompt": "Find the value of x if x + 14 = 31.",
+      "options": ["15", "17", "19", "45"],
+      "correctIndex": 1,
+      "explanation": "Subtract 14 from both sides: x = 31 - 14 = 17."
+    },
+    {
+      "id": "alg-q2",
+      "prompt": "If 5n - 3 = 22, what is the value of n?",
+      "options": ["4", "5", "6", "7"],
+      "correctIndex": 1,
+      "explanation": "Add 3 to both sides: 5n = 25. Divide by 5: n = 5."
+    },
+    {
+      "id": "alg-q3",
+      "prompt": "Simplify the expression: 3a + 4b + 2a - b.",
+      "options": ["5a + 3b", "5a + 5b", "6a + 3b", "5a - 3b"],
+      "correctIndex": 0,
+      "explanation": "Group like terms: (3a + 2a) + (4b - b) = 5a + 3b."
+    },
+    {
+      "id": "alg-q4",
+      "prompt": "A number is multiplied by 3 and 7 is added to give 25. What is the number?",
+      "options": ["5", "6", "7", "8"],
+      "correctIndex": 1,
+      "explanation": "Let the number be x: 3x + 7 = 25, so 3x = 18, and x = 6."
+    }
+  ]
+}

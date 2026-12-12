@@ -1,18 +1,16 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ReviewQueueDeck from '../components/islands/ReviewQueueDeck';
-
-const allTopics = await getCollection('topics');
-const allCards = allTopics.flatMap((t) => {
-  const topicKey = `${t.data.grade}/${t.data.subject}/${t.data.slug}`;
-  return t.data.flashcards.map((c) => ({ ...c, topicKey }));
-});
 ---
 <BaseLayout title="Review Queue">
   <div class="mb-6">
-    <a href="/" class="text-sm font-semibold text-[#009933] hover:underline">← Back to Dashboard</a>
+    <a
+      href="/"
+      class="inline-flex items-center min-h-[44px] text-sm font-bold text-brand-emerald hover:underline"
+    >
+      ← Back to Dashboard
+    </a>
   </div>
   <h1 class="text-3xl font-extrabold text-slate-900 mb-6 text-center">Weak-Area Review Queue</h1>
-  <ReviewQueueDeck client:load allCards={allCards} />
+  <ReviewQueueDeck client:load />
 </BaseLayout>

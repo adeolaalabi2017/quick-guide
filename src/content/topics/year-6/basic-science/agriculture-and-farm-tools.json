@@ -1,0 +1,57 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Agriculture and Farm Tools",
+  "slug": "agriculture-and-farm-tools",
+  "revisionSummary": "Agriculture is the growing of crops and rearing of animals for food and raw materials. Farmers use simple tools like cutlasses, hoes, rakes, and watering cans, and classify crops into food crops (yam, maize) and cash crops (cocoa, oil palm).",
+  "flashcards": [
+    {
+      "id": "agr-1",
+      "front": "What is the difference between food crops and cash crops?",
+      "back": "Food crops (e.g. yam, rice, maize) are grown mainly to eat; cash crops (e.g. cocoa, cotton, oil palm) are grown mainly to sell.",
+      "tag": "Crops"
+    },
+    {
+      "id": "agr-2",
+      "front": "What is a hoe used for on the farm?",
+      "back": "Weeding, tilling the soil, and making ridges or heaps.",
+      "tag": "Farm Tools"
+    },
+    {
+      "id": "agr-3",
+      "front": "Which soil type is best for growing most crops?",
+      "back": "Loamy soil, because it holds enough water and nutrients while draining well.",
+      "tag": "Soil"
+    }
+  ],
+  "questions": [
+    {
+      "id": "agr-q1",
+      "prompt": "Which of the following is a cash crop?",
+      "options": ["Cassava", "Cocoa", "Spinach", "Tomato"],
+      "correctIndex": 1,
+      "explanation": "Cocoa is grown primarily for sale and export, making it a cash crop."
+    },
+    {
+      "id": "agr-q2",
+      "prompt": "Which farm tool is used for watering young seedlings in a nursery?",
+      "options": ["Cutlass", "Rake", "Watering can", "Spade"],
+      "correctIndex": 2,
+      "explanation": "A watering can sprinkles water gently on seedlings without washing away the soil."
+    },
+    {
+      "id": "agr-q3",
+      "prompt": "Why is loamy soil ideal for farming?",
+      "options": [
+        "It has no air spaces.",
+        "It drains too fast and holds no water.",
+        "It contains humus and balances water retention and drainage.",
+        "It is made only of large stones."
+      ],
+      "correctIndex": 2,
+      "explanation": "Loamy soil is rich in humus (organic matter) and holds moisture without becoming waterlogged."
+    }
+  ]
+}

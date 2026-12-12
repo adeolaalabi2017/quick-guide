@@ -1,34 +1,43 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-brand-emerald: #16A34A;
-  --color-brand-emeraldDark: #15803D;
+  --color-brand-emerald: #007A29;
+  --color-brand-emeraldDark: #006020;
+  --color-brand-emeraldBright: #009933;
   --color-brand-forest: #0B2117;
   --color-brand-forestCard: #122E22;
   --color-brand-mint: #E8F3EC;
-  --color-brand-mintLight: #F3F9F5;
+  --color-brand-mintLight: #F4FAF6;
   --color-brand-neon: #4ADE80;
   --color-brand-ink: #0A1912;
-  --color-brand-muted: #4B6356;
-  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --color-brand-muted: #475E52;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "Nunito", system-ui, sans-serif;
 }
 
 @layer base {
   html {
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    color: #0A1912;
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
     -webkit-font-smoothing: antialiased;
   }
-}
 
-@layer components {
-  .btn-primary {
-    @apply inline-flex items-center justify-center rounded-xl bg-brand-emerald px-5 py-3 text-sm font-extrabold text-white border-b-4 border-brand-emeraldDark transition-all hover:bg-brand-emeraldDark active:border-b-0 active:translate-y-0.5;
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
   }
 
-  .eyebrow-tag {
-    @apply text-[11px] font-extrabold uppercase tracking-widest text-brand-emerald;
+  ::selection {
+    background-color: var(--color-brand-mint);
+    color: var(--color-brand-forest);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  [tabindex="0"]:focus-visible {
+    outline: 2px solid var(--color-brand-emerald);
+    outline-offset: 2px;
   }
 }
 
@@ -44,5 +53,26 @@
   }
   .rotate-y-180 {
     transform: rotateY(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes badge-pop {
+    0% {
+      opacity: 0;
+      transform: scale(0.75) rotate(-4deg);
+    }
+    70% {
+      opacity: 1;
+      transform: scale(1.06) rotate(1.5deg);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(0deg);
+    }
+  }
+
+  .animate-badge-pop {
+    animation: badge-pop 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 }

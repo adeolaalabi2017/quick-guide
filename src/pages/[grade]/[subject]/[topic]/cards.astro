@@ -5,30 +5,54 @@ import FlashcardDeck from '../../../../components/islands/FlashcardDeck';
 
 export async function getStaticPaths() {
   const topics = await getCollection('topics');
-  return topics.map((t) => ({
-    params: {
-      grade: t.data.grade,
-      subject: t.data.subject,
-      topic: t.data.slug,
-    },
-    props: { topic: t.data },
-  }));
+  return topics.map((t) => {
+    const sameSubject = topics.filter(
+      (other) => other.data.grade === t.data.grade && other.data.subject === t.data.subject
+    );
+    const idx = sameSubject.findIndex((other) => other.data.slug === t.data.slug);
+    const next = idx >= 0 && idx + 1 < sameSubject.length ? sameSubject[idx + 1] : null;
+    return {
+      params: {
+        grade: t.data.grade,
+        subject: t.data.subject,
+        topic: t.data.slug,
+      },
+      props: {
+        topic: t.data,
+        nextTopicUrl: next ? `/${next.data.grade}/${next.data.subject}/${next.data.slug}/cards` : undefined,
+        nextTopicTitle: next?.data.title,
+      },
+    };
+  });
 }
 
-const { topic } = Astro.props;
+const { topic, nextTopicUrl, nextTopicTitle } = Astro.props;
 const topicKey = `${topic.grade}/${topic.subject}/${topic.slug}`;
 ---
 <BaseLayout title={`${topic.title} Flashcards`}>
-  <div class="mb-6 flex items-center justify-between">
-    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}`} class="text-sm font-semibold text-[#009933] hover:underline">
+  <div class="mb-6 flex items-center justify-between gap-2">
+    <a
+      href={`/${topic.grade}/${topic.subject}/${topic.slug}`}
+      class="inline-flex items-center min-h-[44px] text-sm font-bold text-brand-emerald hover:underline"
+    >
       ← Topic Notes
     </a>
-    <a href={`/${topic.grade}/${topic.subject}/${topic.slug}/cbt`} class="text-sm font-semibold text-emerald-600 hover:underline">
+    <a
+      href={`/${topic.grade}/${topic.subject}/${topic.slug}/cbt`}
+      class="inline-flex items-center min-h-[44px] text-sm font-bold text-brand-emerald hover:underline"
+    >
       Switch to CBT →
     </a>
   </div>
 
   <h1 class="text-2xl font-extrabold text-slate-900 mb-6 text-center">{topic.title} — Flashcards</h1>
 
-  <FlashcardDeck client:load topicKey={topicKey} topicTitle={topic.title} cards={topic.flashcards} />
+  <FlashcardDeck
+    client:load
+    topicKey={topicKey}
+    topicTitle={topic.title}
+    cards={topic.flashcards}
+    nextTopicUrl={nextTopicUrl}
+    nextTopicTitle={nextTopicTitle}
+  />
 </BaseLayout>

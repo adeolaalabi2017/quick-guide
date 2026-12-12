@@ -1,0 +1,74 @@
+{
+  "grade": "year-6",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Reading Comprehension and Inference",
+  "slug": "reading-comprehension",
+  "revisionSummary": "Comprehension tests how well you understand a passage. Look for the main idea (what the passage is mostly about), literal facts stated directly in the text, and inferences (clues that point to what is implied).",
+  "flashcards": [
+    {
+      "id": "rc-1",
+      "front": "What is the 'main idea' of a passage?",
+      "back": "The central message or most important point the writer is making.",
+      "tag": "Comprehension"
+    },
+    {
+      "id": "rc-2",
+      "front": "What does it mean to 'infer' from a passage?",
+      "back": "To figure out something not directly stated by using clues in the text and your own reasoning.",
+      "tag": "Inference"
+    },
+    {
+      "id": "rc-3",
+      "front": "How should you find the meaning of an unfamiliar word in a passage?",
+      "back": "Use context clues from the surrounding words and sentences.",
+      "tag": "Vocabulary in Context"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rc-q1",
+      "prompt": "Passage: 'Every morning before sunrise, Amina swept the compound, fetched water from the borehole, and still arrived at school before the first bell.' What can we infer about Amina?",
+      "options": [
+        "She lives very far from school.",
+        "She is hardworking and punctual.",
+        "She dislikes doing chores.",
+        "She often misses the first lesson."
+      ],
+      "correctIndex": 1,
+      "explanation": "Doing chores before sunrise and still arriving before the first bell shows she is hardworking and punctual."
+    },
+    {
+      "id": "rc-q2",
+      "prompt": "Passage: 'The dark clouds gathered quickly, and a cool wind began to blow across the market.' What is most likely about to happen?",
+      "options": [
+        "It is about to rain.",
+        "The market is closing for the night.",
+        "A bushfire is starting.",
+        "The sun is about to rise."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dark clouds and a cool wind are classic clues that rain is about to fall."
+    },
+    {
+      "id": "rc-q3",
+      "prompt": "Passage: 'Trees give us shade, clean the air we breathe, and hold the soil together so floods do not wash it away.' What is the main idea?",
+      "options": [
+        "Floods destroy farmland.",
+        "Trees are important and useful to people and the environment.",
+        "Shade is needed in hot weather.",
+        "People should not cut down any plants."
+      ],
+      "correctIndex": 1,
+      "explanation": "All three examples in the sentence explain why trees are valuable to people and the environment."
+    },
+    {
+      "id": "rc-q4",
+      "prompt": "In the sentence 'The generous trader gave extra mangoes to the children', what does 'generous' mean?",
+      "options": ["Greedy", "Angry", "Kind and willing to give", "Tired"],
+      "correctIndex": 2,
+      "explanation": "Giving extra mangoes to children shows kindness and willingness to share."
+    }
+  ]
+}

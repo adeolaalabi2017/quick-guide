@@ -7,7 +7,8 @@
     "typecheck": "bun check"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/three": "^0.187.0"
   },
   "peerDependencies": {
     "typescript": "^7"
@@ -19,6 +20,7 @@
     "astro": "^7.4.14",
     "lz-string": "^1.5.0",
     "preact": "^11.3.0",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
   }
 }

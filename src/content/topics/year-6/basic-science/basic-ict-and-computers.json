@@ -1,0 +1,52 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Basic ICT and Computer Studies",
+  "slug": "basic-ict-and-computers",
+  "revisionSummary": "A computer is an electronic machine that accepts data (input), processes it, and produces information (output). Hardware includes physical parts like the keyboard, mouse, monitor, and CPU, while software refers to the programs that tell the computer what to do.",
+  "flashcards": [
+    {
+      "id": "ict-1",
+      "front": "What are the two main types of computer components?",
+      "back": "Hardware (physical parts you can touch) and Software (programs and instructions).",
+      "tag": "Computer Basics"
+    },
+    {
+      "id": "ict-2",
+      "front": "Give two examples of input devices and two examples of output devices.",
+      "back": "Input: keyboard, mouse, scanner. Output: monitor, printer, speaker.",
+      "tag": "Devices"
+    },
+    {
+      "id": "ict-3",
+      "front": "What does CPU stand for, and what is its role?",
+      "back": "Central Processing Unit — it is the 'brain' of the computer that processes data.",
+      "tag": "Hardware"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ict-q1",
+      "prompt": "Which of the following is an input device?",
+      "options": ["Monitor", "Printer", "Keyboard", "Speaker"],
+      "correctIndex": 2,
+      "explanation": "A keyboard is used to enter text and commands into the computer, making it an input device."
+    },
+    {
+      "id": "ict-q2",
+      "prompt": "Which part of the computer is known as its 'brain' because it carries out instructions?",
+      "options": ["Mouse", "CPU", "Monitor", "Flash drive"],
+      "correctIndex": 1,
+      "explanation": "The Central Processing Unit (CPU) processes data and executes instructions."
+    },
+    {
+      "id": "ict-q3",
+      "prompt": "Which of the following is an example of computer software?",
+      "options": ["Microsoft Word", "USB cable", "Printer", "Mouse pad"],
+      "correctIndex": 0,
+      "explanation": "Microsoft Word is a program (software), whereas the others are physical hardware or accessories."
+    }
+  ]
+}

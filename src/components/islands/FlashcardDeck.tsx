@@ -1,5 +1,15 @@
 import { useState, useEffect, useMemo } from 'preact/hooks';
-import { loadProgress, setCardStatus, type CardStatus } from '../../lib/progressStore';
+import {
+  getNewlyEarnedBadges,
+  loadProgress,
+  setCardStatus,
+  type Badge,
+  type CardStatus,
+} from '../../lib/progressStore';
+import Mascot3D from './Mascot3D';
+import EarnedBadgesBanner from './EarnedBadgesBanner';
+import ConfettiBurst from './ConfettiBurst';
+import type { MascotMood } from '../../lib/mascotState';
 
 export interface FlashcardItem {
   id: string;
@@ -20,13 +30,24 @@ interface Props {
   topicKey: string;
   topicTitle: string;
   cards: FlashcardItem[];
+  nextTopicUrl?: string;
+  nextTopicTitle?: string;
 }
 
-export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
+export default function FlashcardDeck({
+  topicKey,
+  topicTitle,
+  cards,
+  nextTopicUrl,
+  nextTopicTitle,
+}: Props) {
   const [statuses, setStatuses] = useState<Record<string, CardStatus>>({});
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [completed, setCompleted] = useState(false);
+  const [sessionNewBadges, setSessionNewBadges] = useState<Badge[]>([]);
+  const [kobiMood, setKobiMood] = useState<MascotMood>('idle');
+  const [kobiNote, setKobiNote] = useState('Flip the card to test your memory!');
 
   useEffect(() => {
     const state = loadProgress();
@@ -81,8 +102,23 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
 
   function rateCard(status: 'learning' | 'mastered') {
     if (!current) return;
+    const prevState = loadProgress();
     const updated = setCardStatus(topicKey, current.id, status);
+    const unlocked = getNewlyEarnedBadges(prevState, updated);
+    if (unlocked.length > 0) {
+      setSessionNewBadges((prev) => {
+        const seen = new Set(prev.map((b) => b.id));
+        return [...prev, ...unlocked.filter((b) => !seen.has(b.id))];
+      });
+    }
     setStatuses({ ...updated.cards });
+    if (status === 'mastered') {
+      setKobiMood('happy');
+      setKobiNote('Awesome! Card mastered!');
+    } else {
+      setKobiMood('encourage');
+      setKobiNote('Added to your Review Queue — we will crack it!');
+    }
     nextCard();
   }
 
@@ -90,12 +126,18 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
     setIndex(0);
     setFlipped(false);
     setCompleted(false);
+    setSessionNewBadges([]);
+    setKobiMood('idle');
+    setKobiNote('Flip the card to test your memory!');
   }
 
   if (completed) {
     return (
       <div class="max-w-xl mx-auto bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-sm">
-        <div class="text-4xl mb-3">🎉</div>
+        <ConfettiBurst />
+        <div class="flex justify-center mb-2">
+          <Mascot3D mood="celebrate" size="md" interactive />
+        </div>
         <h2 class="text-2xl font-bold text-slate-900 mb-2">Deck Complete!</h2>
         <p class="text-slate-600 mb-6">
           You have mastered <span class="font-bold text-emerald-600">{masteredCount}</span> of{' '}
@@ -103,18 +145,28 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
         </p>
         <div class="flex flex-wrap justify-center gap-3">
           <button
+            type="button"
             onClick={restart}
-            class="px-5 py-2.5 rounded-xl bg-[#009933] text-white font-semibold hover:bg-[#007A29] transition cursor-pointer"
+            class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl bg-brand-emerald text-white font-bold hover:bg-brand-emeraldDark transition cursor-pointer"
           >
             Review Again
           </button>
           <a
             href="./cbt"
-            class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition"
+            class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl bg-brand-forest text-white font-bold hover:bg-brand-forestCard transition"
           >
             Take CBT Quiz →
           </a>
+          {nextTopicUrl && (
+            <a
+              href={nextTopicUrl}
+              class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl border border-slate-300 text-slate-800 font-bold hover:bg-slate-50 transition"
+            >
+              Next: {nextTopicTitle || 'Next Topic'} →
+            </a>
+          )}
         </div>
+        <EarnedBadgesBanner badges={sessionNewBadges} />
       </div>
     );
   }
@@ -126,46 +178,55 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
 
   return (
     <div class="max-w-2xl mx-auto">
-      {/* Progress & Mastery Bar */}
-      <div class="flex items-center justify-between text-sm text-slate-600 mb-2">
-        <span>
-          Card <strong class="text-slate-900">{index + 1}</strong> of {sortedCards.length}
-        </span>
-        <span>
-          Mastered: <strong class="text-emerald-600">{masteredCount}/{sortedCards.length}</strong>
-        </span>
-      </div>
-      <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden mb-6">
-        <div
-          class="h-full bg-[#009933] transition-all duration-300"
-          style={{ width: `${progressPct}%` }}
-        />
+      {/* Study Buddy + Progress Bar */}
+      <div class="flex items-center justify-between gap-4 mb-3">
+        <div class="flex-1">
+          <div class="flex items-center justify-between text-sm text-slate-600 mb-2">
+            <span>
+              Card <strong class="text-slate-900">{index + 1}</strong> of {sortedCards.length}
+            </span>
+            <span>
+              Mastered: <strong class="text-emerald-600">{masteredCount}/{sortedCards.length}</strong>
+            </span>
+          </div>
+          <div class="w-full h-2 bg-slate-200 rounded-sm overflow-hidden">
+            <div
+              class="h-full bg-brand-emerald transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+          <p class="mt-2 text-xs font-semibold text-emerald-800">{kobiNote}</p>
+        </div>
+        <Mascot3D mood={flipped ? 'thinking' : kobiMood} size="sm" interactive />
       </div>
 
-      {/* 3D Flip Card */}
-      <div
-        class="perspective-1000 w-full min-h-[280px] cursor-pointer mb-6"
+      {/* 3D Flip Card (keyboard-accessible button + CSS grid stacking to prevent clipping) */}
+      <button
+        type="button"
+        aria-pressed={flipped}
+        aria-label={flipped ? 'Show flashcard question' : 'Flip flashcard to reveal answer'}
+        class="perspective-1000 block w-full text-left cursor-pointer mb-6 rounded-2xl"
         onClick={() => setFlipped((f) => !f)}
       >
         <div
-          class={`relative w-full min-h-[280px] transition-transform duration-500 preserve-3d ${
+          class={`grid w-full transition-transform duration-500 preserve-3d ${
             flipped ? 'rotate-y-180' : ''
           }`}
         >
           {/* Front */}
-          <div class="absolute inset-0 backface-hidden bg-white rounded-2xl border-2 border-slate-200 p-6 sm:p-8 flex flex-col justify-between shadow-sm">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-semibold uppercase tracking-wide px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">
+          <div class="col-start-1 row-start-1 min-h-[280px] backface-hidden bg-white rounded-xl p-6 sm:p-8 flex flex-col justify-between shadow-sm">
+            <div class="flex items-center justify-between gap-2 text-xs font-semibold">
+              <span class="text-slate-600">
                 {current.tag}
               </span>
               <span
-                class={`text-xs font-semibold px-2.5 py-1 rounded-full ${
+                class={
                   currentStatus === 'mastered'
-                    ? 'bg-emerald-100 text-emerald-700'
+                    ? 'text-brand-emerald font-bold'
                     : currentStatus === 'learning'
-                    ? 'bg-amber-100 text-amber-700'
-                    : 'bg-emerald-100 text-[#007A29]'
-                }`}
+                    ? 'text-amber-800 font-bold'
+                    : 'text-slate-600'
+                }
               >
                 {currentStatus === 'mastered'
                   ? 'Mastered'
@@ -189,24 +250,26 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
                 <img
                   src={current.diagram.src}
                   alt={current.diagram.alt}
+                  loading="lazy"
+                  decoding="async"
                   class="mt-4 mx-auto max-h-36 object-contain"
                 />
               )}
             </div>
 
-            <div class="text-center text-xs text-slate-400">
-              Click card or press <kbd class="px-1.5 py-0.5 bg-slate-100 rounded">Space</kbd> to flip
+            <div class="text-center text-xs font-medium text-slate-600">
+              Click card or press <kbd class="px-1.5 py-0.5 bg-slate-100 text-slate-800 rounded">Space</kbd> to flip
             </div>
           </div>
 
           {/* Back */}
-          <div class="absolute inset-0 backface-hidden rotate-y-180 bg-emerald-50 rounded-2xl border-2 border-emerald-200 p-6 sm:p-8 flex flex-col justify-between shadow-sm">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-semibold uppercase tracking-wide text-[#007A29]">
+          <div class="col-start-1 row-start-1 min-h-[280px] backface-hidden rotate-y-180 bg-brand-mint rounded-xl p-6 sm:p-8 flex flex-col justify-between shadow-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-brand-emerald">
                 Answer
               </span>
               {current.hint && (
-                <span class="text-xs text-[#009933] italic">Hint: {current.hint}</span>
+                <span class="text-xs font-medium text-brand-emerald">Hint: {current.hint}</span>
               )}
             </div>
 
@@ -216,39 +279,43 @@ export default function FlashcardDeck({ topicKey, topicTitle, cards }: Props) {
               </p>
             </div>
 
-            <div class="text-center text-xs text-[#009933]">Rate yourself below to continue</div>
+            <div class="text-center text-xs font-semibold text-brand-emerald">Rate yourself below to continue</div>
           </div>
         </div>
-      </div>
+      </button>
 
       {/* Controls */}
       <div class="flex flex-wrap items-center justify-between gap-3">
         <button
+          type="button"
           onClick={prevCard}
           disabled={index === 0}
-          class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium disabled:opacity-40 hover:bg-slate-50 cursor-pointer"
+          class="min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold disabled:opacity-40 hover:bg-slate-50 cursor-pointer"
         >
           ← Prev
         </button>
 
         <div class="flex items-center gap-3">
           <button
+            type="button"
             onClick={() => rateCard('learning')}
-            class="px-4 py-2.5 rounded-xl bg-amber-100 text-amber-800 font-semibold hover:bg-amber-200 transition cursor-pointer"
+            class="min-h-[44px] px-4 py-2.5 rounded-xl bg-amber-100 text-amber-900 font-bold hover:bg-amber-200 transition cursor-pointer"
           >
             Still Learning
           </button>
           <button
+            type="button"
             onClick={() => rateCard('mastered')}
-            class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition cursor-pointer"
+            class="min-h-[44px] px-5 py-2.5 rounded-xl bg-brand-emerald text-white font-bold hover:bg-brand-emeraldDark transition cursor-pointer"
           >
             Got It! ✓
           </button>
         </div>
 
         <button
+          type="button"
           onClick={nextCard}
-          class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium hover:bg-slate-50 cursor-pointer"
+          class="min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold hover:bg-slate-50 cursor-pointer"
         >
           Next →
         </button>

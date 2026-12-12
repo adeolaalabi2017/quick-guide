@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { GRADES, SUBJECTS, getSubjectMeta } from '../../../lib/subjects';
+import TopicMasteryBadge from '../../../components/islands/TopicMasteryBadge';
 
 export async function getStaticPaths() {
   const paths = [];
@@ -29,7 +30,7 @@ const terms = ['term-1', 'term-2', 'term-3'] as const;
   </div>
 
   <div class="mb-8">
-    <span class="text-xs font-bold uppercase tracking-wider text-[#009933]">
+    <span class="text-xs font-bold text-brand-emerald">
       {gradeLabel} • {subjectMeta?.paperLabel}
     </span>
     <h1 class="text-3xl font-extrabold text-slate-900 mt-1">{subjectMeta?.name}</h1>
@@ -37,7 +38,7 @@ const terms = ['term-1', 'term-2', 'term-3'] as const;
   </div>
 
   {topics.length === 0 ? (
-    <div class="bg-white p-8 rounded-2xl border border-slate-200 text-center text-slate-500">
+    <div class="bg-white p-8 rounded-xl text-center text-slate-600">
       Topics for {gradeLabel} {subjectMeta?.name} are coming soon.
     </div>
   ) : (
@@ -47,32 +48,37 @@ const terms = ['term-1', 'term-2', 'term-3'] as const;
         if (termTopics.length === 0) return null;
         return (
           <section>
-            <h2 class="text-lg font-bold text-slate-800 uppercase tracking-wide mb-3">
+            <h2 class="text-lg font-bold text-slate-900 capitalize mb-3">
               {term.replace('-', ' ')}
             </h2>
             <div class="grid sm:grid-cols-2 gap-4">
               {termTopics.map((t) => (
-                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                <div class="bg-white p-5 rounded-xl shadow-sm flex flex-col justify-between">
                   <div>
                     <h3 class="text-lg font-bold text-slate-900 mb-1">{t.data.title}</h3>
-                    <p class="text-xs text-slate-600 mb-4 line-clamp-2">{t.data.revisionSummary}</p>
+                    <p class="text-xs text-slate-600 mb-3 line-clamp-2">{t.data.revisionSummary}</p>
+                    <TopicMasteryBadge
+                      client:idle
+                      topicKey={`${grade}/${subject}/${t.data.slug}`}
+                      totalCards={t.data.flashcards.length}
+                    />
                   </div>
                   <div class="flex flex-wrap gap-2">
                     <a
                       href={`/${grade}/${subject}/${t.data.slug}`}
-                      class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold hover:bg-slate-200"
+                      class="inline-flex items-center min-h-[44px] px-3.5 py-2 rounded-xl bg-slate-100 text-slate-800 text-xs font-bold hover:bg-slate-200 transition"
                     >
                       Notes
                     </a>
                     <a
                       href={`/${grade}/${subject}/${t.data.slug}/cards`}
-                      class="px-3 py-1.5 rounded-lg bg-[#009933] text-white text-xs font-semibold hover:bg-[#007A29]"
+                      class="inline-flex items-center min-h-[44px] px-3.5 py-2 rounded-xl bg-brand-emerald text-white text-xs font-bold hover:bg-brand-emeraldDark transition"
                     >
                       Flashcards ({t.data.flashcards.length})
                     </a>
                     <a
                       href={`/${grade}/${subject}/${t.data.slug}/cbt`}
-                      class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700"
+                      class="inline-flex items-center min-h-[44px] px-3.5 py-2 rounded-xl bg-brand-forest text-white text-xs font-bold hover:bg-brand-forestCard transition"
                     >
                       CBT ({t.data.questions.length})
                     </a>

@@ -13,10 +13,11 @@ export default function MockExamSimulator({ paper1Questions, paper2Questions }: 
     return (
       <div class="max-w-2xl mx-auto grid sm:grid-cols-2 gap-6">
         <button
+          type="button"
           onClick={() => setPaper('paper-1')}
-          class="p-6 rounded-2xl bg-white border-2 border-slate-200 hover:border-[#009933] text-left transition cursor-pointer shadow-sm"
+          class="p-6 rounded-xl bg-white hover:shadow-md text-left transition cursor-pointer shadow-sm"
         >
-          <div class="text-xs font-bold uppercase text-[#009933] mb-1">NCEE Paper I</div>
+          <div class="text-xs font-bold text-brand-emerald mb-1">NCEE Paper I</div>
           <h2 class="text-xl font-bold text-slate-900 mb-2">
             Maths, Basic Science, English &amp; National Values
           </h2>
@@ -24,10 +25,11 @@ export default function MockExamSimulator({ paper1Questions, paper2Questions }: 
         </button>
 
         <button
+          type="button"
           onClick={() => setPaper('paper-2')}
-          class="p-6 rounded-2xl bg-white border-2 border-slate-200 hover:border-indigo-500 text-left transition cursor-pointer shadow-sm"
+          class="p-6 rounded-xl bg-white hover:shadow-md text-left transition cursor-pointer shadow-sm"
         >
-          <div class="text-xs font-bold uppercase text-indigo-600 mb-1">NCEE Paper II</div>
+          <div class="text-xs font-bold text-indigo-700 mb-1">NCEE Paper II</div>
           <h2 class="text-xl font-bold text-slate-900 mb-2">
             Quantitative &amp; Verbal Aptitude
           </h2>

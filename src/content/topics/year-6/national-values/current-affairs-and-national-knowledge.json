@@ -1,0 +1,52 @@
+{
+  "grade": "year-6",
+  "subject": "national-values",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Current Affairs and National Knowledge",
+  "slug": "current-affairs-and-national-knowledge",
+  "revisionSummary": "Nigeria is a federation of 36 states and the Federal Capital Territory (Abuja). Knowing key national facts—such as major rivers (Niger and Benue), national institutions (CBN, INEC, NECO), and important dates like Independence Day (1st October) and Democracy Day (12th June)—is essential for NCEE General Knowledge.",
+  "flashcards": [
+    {
+      "id": "ca-1",
+      "front": "How many states and geopolitical zones does Nigeria have?",
+      "back": "36 states plus the Federal Capital Territory (Abuja), grouped into 6 geopolitical zones.",
+      "tag": "Geography"
+    },
+    {
+      "id": "ca-2",
+      "front": "Which two major rivers meet at Lokoja in Kogi State?",
+      "back": "River Niger and River Benue.",
+      "tag": "Geography"
+    },
+    {
+      "id": "ca-3",
+      "front": "What do the acronyms INEC and CBN stand for?",
+      "back": "INEC: Independent National Electoral Commission; CBN: Central Bank of Nigeria.",
+      "tag": "Institutions"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ca-q1",
+      "prompt": "When did Nigeria become a republic?",
+      "options": ["1st October 1960", "1st October 1963", "29th May 1999", "12th June 1993"],
+      "correctIndex": 1,
+      "explanation": "Nigeria gained independence on 1st October 1960 and became a republic on 1st October 1963."
+    },
+    {
+      "id": "ca-q2",
+      "prompt": "Which Nigerian city is known as the Confluence Town because River Niger and River Benue meet there?",
+      "options": ["Abuja", "Lokoja", "Onitsha", "Makurdi"],
+      "correctIndex": 1,
+      "explanation": "Lokoja, the capital of Kogi State, is where River Niger and River Benue meet."
+    },
+    {
+      "id": "ca-q3",
+      "prompt": "Which body is responsible for conducting the National Common Entrance Examination (NCEE) in Nigeria?",
+      "options": ["WAEC", "JAMB", "NECO", "UBEC"],
+      "correctIndex": 2,
+      "explanation": "The National Examinations Council (NECO) conducts the NCEE for admission into Federal Unity Colleges."
+    }
+  ]
+}

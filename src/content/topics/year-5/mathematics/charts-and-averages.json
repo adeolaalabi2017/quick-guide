@@ -1,0 +1,39 @@
+{
+  "grade": "year-5",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Charts, Tables, and Averages",
+  "slug": "charts-and-averages",
+  "revisionSummary": "Data in tables and bar charts can be compared by finding totals, differences, and the mean (average). To find the mean, add all values together and divide by the number of values.",
+  "flashcards": [
+    {
+      "id": "ca5-1",
+      "front": "How do you find the total from a frequency table?",
+      "back": "Add up all the frequencies in the table.",
+      "tag": "Tables"
+    },
+    {
+      "id": "ca5-2",
+      "front": "What is the mean of 10, 20, and 30?",
+      "back": "(10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20.",
+      "tag": "Mean"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ca5-q1",
+      "prompt": "A pupil scored 14, 16, 12, and 18 in four tests. What is her mean score?",
+      "options": ["14", "15", "16", "17"],
+      "correctIndex": 1,
+      "explanation": "Sum = 14 + 16 + 12 + 18 = 60. Mean = 60 ÷ 4 = 15."
+    },
+    {
+      "id": "ca5-q2",
+      "prompt": "A library recorded books borrowed: Monday 25, Tuesday 18, Wednesday 32. How many more books were borrowed on Wednesday than on Tuesday?",
+      "options": ["7", "14", "17", "50"],
+      "correctIndex": 1,
+      "explanation": "32 - 18 = 14 more books."
+    }
+  ]
+}

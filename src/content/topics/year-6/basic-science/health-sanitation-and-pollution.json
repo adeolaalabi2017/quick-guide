@@ -1,0 +1,57 @@
+{
+  "grade": "year-6",
+  "subject": "basic-science",
+  "paper": "paper-1",
+  "term": "term-2",
+  "title": "Health, Sanitation, and Pollution",
+  "slug": "health-sanitation-and-pollution",
+  "revisionSummary": "Good sanitation keeps our surroundings clean and prevents diseases like cholera, malaria, and typhoid. Pollution—whether air, water, or land—harms living things, so we must dispose of waste properly and drink safe, treated water.",
+  "flashcards": [
+    {
+      "id": "hsp-1",
+      "front": "Which insect transmits malaria?",
+      "back": "The female Anopheles mosquito.",
+      "tag": "Diseases"
+    },
+    {
+      "id": "hsp-2",
+      "front": "Name three common types of environmental pollution.",
+      "back": "Air pollution, water pollution, and land (soil) pollution.",
+      "tag": "Pollution"
+    },
+    {
+      "id": "hsp-3",
+      "front": "How can we make unsafe water safe for drinking at home?",
+      "back": "By boiling, filtering, or adding water-purifying tablets (chlorination).",
+      "tag": "Water Safety"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsp-q1",
+      "prompt": "Which of the following is a waterborne disease caused by drinking contaminated water?",
+      "options": ["Malaria", "Cholera", "Measles", "Ringworm"],
+      "correctIndex": 1,
+      "explanation": "Cholera is spread through contaminated water and poor sanitation."
+    },
+    {
+      "id": "hsp-q2",
+      "prompt": "What is the best way to prevent mosquitoes from breeding around the home?",
+      "options": [
+        "Leave stagnant water in open tins.",
+        "Clear bushes and drain stagnant water.",
+        "Burn plastic waste indoors.",
+        "Keep windows open all night without nets."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mosquitoes lay eggs in stagnant water, so draining it and clearing bushes stops them from breeding."
+    },
+    {
+      "id": "hsp-q3",
+      "prompt": "Smoke from factories and vehicle exhausts mainly causes which type of pollution?",
+      "options": ["Water pollution", "Land pollution", "Air pollution", "Noise pollution"],
+      "correctIndex": 2,
+      "explanation": "Smoke and exhaust fumes release harmful gases into the air, causing air pollution."
+    }
+  ]
+}

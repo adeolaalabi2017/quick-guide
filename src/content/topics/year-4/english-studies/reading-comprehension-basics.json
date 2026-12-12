@@ -1,0 +1,39 @@
+{
+  "grade": "year-4",
+  "subject": "english-studies",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Reading Comprehension Basics",
+  "slug": "reading-comprehension-basics",
+  "revisionSummary": "Reading comprehension starts with finding literal facts—who, what, where, and when—directly in a short story or passage. Always read the passage twice before choosing your answer.",
+  "flashcards": [
+    {
+      "id": "rcb-1",
+      "front": "What are 'literal questions' in comprehension?",
+      "back": "Questions whose answers are stated directly in the passage (who, what, where, when).",
+      "tag": "Literal Understanding"
+    },
+    {
+      "id": "rcb-2",
+      "front": "What is the first step when answering a comprehension passage?",
+      "back": "Read the passage carefully from start to finish to understand the story.",
+      "tag": "Reading Strategy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rcb-q1",
+      "prompt": "Passage: 'Kofi has a brown dog named Bingo. Every afternoon, Kofi takes Bingo to the park.' Where does Kofi take Bingo?",
+      "options": ["To school", "To the market", "To the park", "To the river"],
+      "correctIndex": 2,
+      "explanation": "The passage directly states: 'Kofi takes Bingo to the park.'"
+    },
+    {
+      "id": "rcb-q2",
+      "prompt": "Passage: 'Mama bought three pineapples and five oranges at the Mile 12 market.' How many pineapples did Mama buy?",
+      "options": ["Two", "Three", "Five", "Eight"],
+      "correctIndex": 1,
+      "explanation": "The passage says Mama bought three pineapples."
+    }
+  ]
+}

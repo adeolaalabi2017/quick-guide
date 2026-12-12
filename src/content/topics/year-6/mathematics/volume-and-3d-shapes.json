@@ -1,0 +1,59 @@
+{
+  "grade": "year-6",
+  "subject": "mathematics",
+  "paper": "paper-1",
+  "term": "term-3",
+  "title": "Volume and 3D Shapes",
+  "slug": "volume-and-3d-shapes",
+  "revisionSummary": "Volume measures the 3D space inside a solid object, written in cubic units (cm³ or m³). For a cuboid, Volume = length × width × height; for a cube, Volume = side × side × side; for a cylinder, Volume = πr²h.",
+  "flashcards": [
+    {
+      "id": "vol-1",
+      "front": "What is the formula for the volume of a cuboid?",
+      "back": "Volume = length × width × height (l × w × h).",
+      "tag": "Cuboids"
+    },
+    {
+      "id": "vol-2",
+      "front": "What is the volume of a cube with side 4 cm?",
+      "back": "4 × 4 × 4 = 64 cm³.",
+      "tag": "Cubes"
+    },
+    {
+      "id": "vol-3",
+      "front": "How many faces, edges, and vertices does a cube have?",
+      "back": "6 faces, 12 edges, and 8 vertices.",
+      "tag": "3D Properties"
+    }
+  ],
+  "questions": [
+    {
+      "id": "vol-q1",
+      "prompt": "Calculate the volume of a cuboid measuring 6 cm long, 4 cm wide, and 3 cm high.",
+      "options": ["13 cm³", "24 cm³", "48 cm³", "72 cm³"],
+      "correctIndex": 3,
+      "explanation": "Volume = 6 × 4 × 3 = 72 cm³."
+    },
+    {
+      "id": "vol-q2",
+      "prompt": "A cube has a volume of 125 cm³. What is the length of one side?",
+      "options": ["3 cm", "4 cm", "5 cm", "6 cm"],
+      "correctIndex": 2,
+      "explanation": "5 × 5 × 5 = 125, so each side is 5 cm."
+    },
+    {
+      "id": "vol-q3",
+      "prompt": "How many litres of water can a tank of volume 3,000 cm³ hold? (1,000 cm³ = 1 litre)",
+      "options": ["0.3 litres", "3 litres", "30 litres", "300 litres"],
+      "correctIndex": 1,
+      "explanation": "3,000 ÷ 1,000 = 3 litres."
+    },
+    {
+      "id": "vol-q4",
+      "prompt": "A cylinder has a base area of 25 cm² and a height of 8 cm. What is its volume?",
+      "options": ["33 cm³", "100 cm³", "200 cm³", "250 cm³"],
+      "correctIndex": 2,
+      "explanation": "Volume of a cylinder = base area × height = 25 × 8 = 200 cm³."
+    }
+  ]
+}
